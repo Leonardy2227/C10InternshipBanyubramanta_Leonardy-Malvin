@@ -1,7 +1,0 @@
-[0mCMake Error: CMAKE_CXX_COMPILER not set, after EnableLanguage[0m
-[31mCMake Error at /usr/share/cmake-3.28/Modules/CMakeTestCXXCompiler.cmake:49 (try_compile):
-  Failed to configure test project build system.
-Call Stack (most recent call first):
-  CMakeLists.txt:2 (project)
-
-[0m
