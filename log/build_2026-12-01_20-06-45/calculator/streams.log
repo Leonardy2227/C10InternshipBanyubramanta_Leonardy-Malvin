@@ -1,0 +1,43 @@
+[0.012s] Invoking command in '/home/leonardy/ros2_ws/build/calculator': AMENT_PREFIX_PATH=/home/leonardy/ros2_ws/install/interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/leonardy/ros2_ws/install/interfaces:/home/leonardy/ros2_ws/install/pubsub:/home/leonardy/vrx_ws/install/vrx_gz:/home/leonardy/vrx_ws/install/wamv_gazebo:/home/leonardy/vrx_ws/install/wamv_description:/home/leonardy/vrx_ws/install/vrx_ros:/home/leonardy/vrx_ws/install/vrx_gazebo:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/leonardy/ros2_ws/install/interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/leonardy/ros2_ws/install/interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /home/leonardy/ros2_ws/src/calculator -DCMAKE_INSTALL_PREFIX=/home/leonardy/ros2_ws/install/calculator
+[0.082s] -- The C compiler identification is GNU 13.3.0
+[0.155s] -- The CXX compiler identification is GNU 13.3.0
+[0.181s] -- Detecting C compiler ABI info
+[0.293s] -- Detecting C compiler ABI info - done
+[0.301s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.301s] -- Detecting C compile features
+[0.301s] -- Detecting C compile features - done
+[0.313s] -- Detecting CXX compiler ABI info
+[0.457s] -- Detecting CXX compiler ABI info - done
+[0.467s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.467s] -- Detecting CXX compile features
+[0.468s] -- Detecting CXX compile features - done
+[0.475s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.653s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.810s] -- Found rclcpp: 28.1.22 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.868s] -- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.910s] -- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.964s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.004s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.100s] -- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.105s] -- Found rmw_fastrtps_cpp: 8.4.4 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.222s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[1.241s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[1.265s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.346s] -- Found interfaces: 0.0.0 (/home/leonardy/ros2_ws/install/interfaces/share/interfaces/cmake)
+[1.453s] -- Configuring done (1.4s)
+[1.457s] [31mCMake Error at CMakeLists.txt:15 (add_executable):
+[1.457s]   Cannot find source file:
+[1.457s] 
+[1.458s]     src/client.cpp
+[1.458s] 
+[1.458s]   Tried extensions .c .C .c++ .cc .cpp .cxx .cu .mpp .m .M .mm .ixx .cppm
+[1.458s]   .ccm .cxxm .c++m .h .hh .h++ .hm .hpp .hxx .in .txx .f .F .for .f77 .f90
+[1.458s]   .f95 .f03 .hip .ispc
+[1.458s] 
+[1.458s] [0m
+[1.458s] [31mCMake Error at CMakeLists.txt:15 (add_executable):
+[1.458s]   No SOURCES given to target: client
+[1.458s] 
+[1.458s] [0m
+[1.458s] [0mCMake Generate step failed.  Build files cannot be regenerated correctly.[0m
+[1.468s] Invoked command in '/home/leonardy/ros2_ws/build/calculator' returned '1': AMENT_PREFIX_PATH=/home/leonardy/ros2_ws/install/interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/leonardy/ros2_ws/install/interfaces:/home/leonardy/ros2_ws/install/pubsub:/home/leonardy/vrx_ws/install/vrx_gz:/home/leonardy/vrx_ws/install/wamv_gazebo:/home/leonardy/vrx_ws/install/wamv_description:/home/leonardy/vrx_ws/install/vrx_ros:/home/leonardy/vrx_ws/install/vrx_gazebo:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/leonardy/ros2_ws/install/interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/leonardy/ros2_ws/install/interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /home/leonardy/ros2_ws/src/calculator -DCMAKE_INSTALL_PREFIX=/home/leonardy/ros2_ws/install/calculator

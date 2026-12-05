@@ -1,0 +1,16 @@
+/home/leonardy/ros2_ws/install/controller/lib/controller/controller
+/home/leonardy/ros2_ws/install/controller/share/ament_index/resource_index/package_run_dependencies/controller
+/home/leonardy/ros2_ws/install/controller/share/ament_index/resource_index/parent_prefix_path/controller
+/home/leonardy/ros2_ws/install/controller/share/controller/environment/ament_prefix_path.sh
+/home/leonardy/ros2_ws/install/controller/share/controller/environment/ament_prefix_path.dsv
+/home/leonardy/ros2_ws/install/controller/share/controller/environment/path.sh
+/home/leonardy/ros2_ws/install/controller/share/controller/environment/path.dsv
+/home/leonardy/ros2_ws/install/controller/share/controller/local_setup.bash
+/home/leonardy/ros2_ws/install/controller/share/controller/local_setup.sh
+/home/leonardy/ros2_ws/install/controller/share/controller/local_setup.zsh
+/home/leonardy/ros2_ws/install/controller/share/controller/local_setup.dsv
+/home/leonardy/ros2_ws/install/controller/share/controller/package.dsv
+/home/leonardy/ros2_ws/install/controller/share/ament_index/resource_index/packages/controller
+/home/leonardy/ros2_ws/install/controller/share/controller/cmake/controllerConfig.cmake
+/home/leonardy/ros2_ws/install/controller/share/controller/cmake/controllerConfig-version.cmake
+/home/leonardy/ros2_ws/install/controller/share/controller/package.xml

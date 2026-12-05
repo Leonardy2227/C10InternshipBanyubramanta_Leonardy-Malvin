@@ -1,0 +1,29 @@
+[0.025s] Invoking command in '/home/leonardy/ros2_ws/build/calculator': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/leonardy/ros2_ws/build/calculator -- -j16 -l16
+[0.174s] [ 25%] [32mBuilding CXX object CMakeFiles/server.dir/src/server.cpp.o[0m
+[0.175s] [ 50%] [32mBuilding CXX object CMakeFiles/client.dir/src/client.cpp.o[0m
+[4.790s] [100%] [32m[1mLinking CXX executable server[0m
+[5.000s] Built target server
+[5.235s] [32m[1mLinking CXX executable client[0m
+[5.407s] Built target client
+[5.423s] Invoked command in '/home/leonardy/ros2_ws/build/calculator' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/leonardy/ros2_ws/build/calculator -- -j16 -l16
+[5.424s] Invoking command in '/home/leonardy/ros2_ws/build/calculator': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/leonardy/ros2_ws/build/calculator
+[5.435s] -- Install configuration: ""
+[5.435s] -- Up-to-date: /home/leonardy/ros2_ws/install/calculator/lib/calculator/server
+[5.436s] -- Installing: /home/leonardy/ros2_ws/install/calculator/lib/calculator/client
+[5.437s] -- Set non-toolchain portion of runtime path of "/home/leonardy/ros2_ws/install/calculator/lib/calculator/client" to ""
+[5.438s] -- Up-to-date: /home/leonardy/ros2_ws/install/calculator/share/ament_index/resource_index/package_run_dependencies/calculator
+[5.438s] -- Up-to-date: /home/leonardy/ros2_ws/install/calculator/share/ament_index/resource_index/parent_prefix_path/calculator
+[5.438s] -- Up-to-date: /home/leonardy/ros2_ws/install/calculator/share/calculator/environment/ament_prefix_path.sh
+[5.438s] -- Up-to-date: /home/leonardy/ros2_ws/install/calculator/share/calculator/environment/ament_prefix_path.dsv
+[5.438s] -- Up-to-date: /home/leonardy/ros2_ws/install/calculator/share/calculator/environment/path.sh
+[5.439s] -- Up-to-date: /home/leonardy/ros2_ws/install/calculator/share/calculator/environment/path.dsv
+[5.439s] -- Up-to-date: /home/leonardy/ros2_ws/install/calculator/share/calculator/local_setup.bash
+[5.439s] -- Up-to-date: /home/leonardy/ros2_ws/install/calculator/share/calculator/local_setup.sh
+[5.439s] -- Up-to-date: /home/leonardy/ros2_ws/install/calculator/share/calculator/local_setup.zsh
+[5.439s] -- Up-to-date: /home/leonardy/ros2_ws/install/calculator/share/calculator/local_setup.dsv
+[5.439s] -- Installing: /home/leonardy/ros2_ws/install/calculator/share/calculator/package.dsv
+[5.439s] -- Up-to-date: /home/leonardy/ros2_ws/install/calculator/share/ament_index/resource_index/packages/calculator
+[5.439s] -- Up-to-date: /home/leonardy/ros2_ws/install/calculator/share/calculator/cmake/calculatorConfig.cmake
+[5.439s] -- Up-to-date: /home/leonardy/ros2_ws/install/calculator/share/calculator/cmake/calculatorConfig-version.cmake
+[5.439s] -- Up-to-date: /home/leonardy/ros2_ws/install/calculator/share/calculator/package.xml
+[5.441s] Invoked command in '/home/leonardy/ros2_ws/build/calculator' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/leonardy/ros2_ws/build/calculator

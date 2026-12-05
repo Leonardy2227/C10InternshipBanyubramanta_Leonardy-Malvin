@@ -1,0 +1,264 @@
+[0.268s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.269s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7dcdcfdac230>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7dcdcfd7f590>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7dcdcfd7f590>>)
+[0.362s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.363s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.363s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.363s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.363s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.363s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.364s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/leonardy/ros2_ws'
+[0.364s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.364s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.364s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.443s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.445s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.445s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.447s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.447s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.447s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.447s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.448s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.448s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.448s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.448s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.448s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.448s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.448s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.449s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.449s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.449s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.449s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.449s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.449s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.449s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.449s] Level 1:colcon.colcon_core.package_identification:_identify(src/calculator) by extensions ['ignore', 'ignore_ament_install']
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/calculator) by extension 'ignore'
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/calculator) by extension 'ignore_ament_install'
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/calculator) by extensions ['colcon_pkg']
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/calculator) by extension 'colcon_pkg'
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/calculator) by extensions ['colcon_meta']
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/calculator) by extension 'colcon_meta'
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/calculator) by extensions ['ros']
+[0.451s] Level 1:colcon.colcon_core.package_identification:_identify(src/calculator) by extension 'ros'
+[0.457s] DEBUG:colcon.colcon_core.package_identification:Package 'src/calculator' with type 'ros.ament_cmake' and name 'calculator'
+[0.457s] Level 1:colcon.colcon_core.package_identification:_identify(src/interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(src/interfaces) by extension 'ignore'
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(src/interfaces) by extension 'ignore_ament_install'
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(src/interfaces) by extensions ['colcon_pkg']
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(src/interfaces) by extension 'colcon_pkg'
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(src/interfaces) by extensions ['colcon_meta']
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(src/interfaces) by extension 'colcon_meta'
+[0.459s] Level 1:colcon.colcon_core.package_identification:_identify(src/interfaces) by extensions ['ros']
+[0.459s] Level 1:colcon.colcon_core.package_identification:_identify(src/interfaces) by extension 'ros'
+[0.460s] DEBUG:colcon.colcon_core.package_identification:Package 'src/interfaces' with type 'ros.ament_cmake' and name 'interfaces'
+[0.461s] Level 1:colcon.colcon_core.package_identification:_identify(src/pubsub) by extensions ['ignore', 'ignore_ament_install']
+[0.461s] Level 1:colcon.colcon_core.package_identification:_identify(src/pubsub) by extension 'ignore'
+[0.461s] Level 1:colcon.colcon_core.package_identification:_identify(src/pubsub) by extension 'ignore_ament_install'
+[0.461s] Level 1:colcon.colcon_core.package_identification:_identify(src/pubsub) by extensions ['colcon_pkg']
+[0.462s] Level 1:colcon.colcon_core.package_identification:_identify(src/pubsub) by extension 'colcon_pkg'
+[0.462s] Level 1:colcon.colcon_core.package_identification:_identify(src/pubsub) by extensions ['colcon_meta']
+[0.462s] Level 1:colcon.colcon_core.package_identification:_identify(src/pubsub) by extension 'colcon_meta'
+[0.462s] Level 1:colcon.colcon_core.package_identification:_identify(src/pubsub) by extensions ['ros']
+[0.462s] Level 1:colcon.colcon_core.package_identification:_identify(src/pubsub) by extension 'ros'
+[0.464s] DEBUG:colcon.colcon_core.package_identification:Package 'src/pubsub' with type 'ros.ament_cmake' and name 'pubsub'
+[0.464s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.464s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.464s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.464s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.464s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.508s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.509s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.514s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/leonardy/ros2_ws/install
+[0.515s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/leonardy/perception_ws/install
+[0.516s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 5 installed packages in /home/leonardy/vrx_ws/install
+[0.521s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 398 installed packages in /opt/ros/jazzy
+[0.525s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.660s] Level 5:colcon.colcon_core.verb:set package 'interfaces' build argument 'cmake_args' from command line to 'None'
+[0.660s] Level 5:colcon.colcon_core.verb:set package 'interfaces' build argument 'cmake_target' from command line to 'None'
+[0.660s] Level 5:colcon.colcon_core.verb:set package 'interfaces' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.660s] Level 5:colcon.colcon_core.verb:set package 'interfaces' build argument 'cmake_clean_cache' from command line to 'False'
+[0.661s] Level 5:colcon.colcon_core.verb:set package 'interfaces' build argument 'cmake_clean_first' from command line to 'False'
+[0.661s] Level 5:colcon.colcon_core.verb:set package 'interfaces' build argument 'cmake_force_configure' from command line to 'False'
+[0.661s] Level 5:colcon.colcon_core.verb:set package 'interfaces' build argument 'ament_cmake_args' from command line to 'None'
+[0.661s] Level 5:colcon.colcon_core.verb:set package 'interfaces' build argument 'catkin_cmake_args' from command line to 'None'
+[0.661s] Level 5:colcon.colcon_core.verb:set package 'interfaces' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.661s] DEBUG:colcon.colcon_core.verb:Building package 'interfaces' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/leonardy/ros2_ws/build/interfaces', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/leonardy/ros2_ws/install/interfaces', 'merge_install': False, 'path': '/home/leonardy/ros2_ws/src/interfaces', 'symlink_install': False, 'test_result_base': None}
+[0.662s] Level 5:colcon.colcon_core.verb:set package 'pubsub' build argument 'cmake_args' from command line to 'None'
+[0.662s] Level 5:colcon.colcon_core.verb:set package 'pubsub' build argument 'cmake_target' from command line to 'None'
+[0.662s] Level 5:colcon.colcon_core.verb:set package 'pubsub' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.662s] Level 5:colcon.colcon_core.verb:set package 'pubsub' build argument 'cmake_clean_cache' from command line to 'False'
+[0.662s] Level 5:colcon.colcon_core.verb:set package 'pubsub' build argument 'cmake_clean_first' from command line to 'False'
+[0.662s] Level 5:colcon.colcon_core.verb:set package 'pubsub' build argument 'cmake_force_configure' from command line to 'False'
+[0.662s] Level 5:colcon.colcon_core.verb:set package 'pubsub' build argument 'ament_cmake_args' from command line to 'None'
+[0.662s] Level 5:colcon.colcon_core.verb:set package 'pubsub' build argument 'catkin_cmake_args' from command line to 'None'
+[0.662s] Level 5:colcon.colcon_core.verb:set package 'pubsub' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.662s] DEBUG:colcon.colcon_core.verb:Building package 'pubsub' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/leonardy/ros2_ws/build/pubsub', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/leonardy/ros2_ws/install/pubsub', 'merge_install': False, 'path': '/home/leonardy/ros2_ws/src/pubsub', 'symlink_install': False, 'test_result_base': None}
+[0.663s] Level 5:colcon.colcon_core.verb:set package 'calculator' build argument 'cmake_args' from command line to 'None'
+[0.663s] Level 5:colcon.colcon_core.verb:set package 'calculator' build argument 'cmake_target' from command line to 'None'
+[0.663s] Level 5:colcon.colcon_core.verb:set package 'calculator' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.663s] Level 5:colcon.colcon_core.verb:set package 'calculator' build argument 'cmake_clean_cache' from command line to 'False'
+[0.663s] Level 5:colcon.colcon_core.verb:set package 'calculator' build argument 'cmake_clean_first' from command line to 'False'
+[0.663s] Level 5:colcon.colcon_core.verb:set package 'calculator' build argument 'cmake_force_configure' from command line to 'False'
+[0.663s] Level 5:colcon.colcon_core.verb:set package 'calculator' build argument 'ament_cmake_args' from command line to 'None'
+[0.664s] Level 5:colcon.colcon_core.verb:set package 'calculator' build argument 'catkin_cmake_args' from command line to 'None'
+[0.664s] Level 5:colcon.colcon_core.verb:set package 'calculator' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.664s] DEBUG:colcon.colcon_core.verb:Building package 'calculator' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/leonardy/ros2_ws/build/calculator', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/leonardy/ros2_ws/install/calculator', 'merge_install': False, 'path': '/home/leonardy/ros2_ws/src/calculator', 'symlink_install': False, 'test_result_base': None}
+[0.664s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.666s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.666s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/leonardy/ros2_ws/src/interfaces' with build type 'ament_cmake'
+[0.667s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/leonardy/ros2_ws/src/interfaces'
+[0.671s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.672s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.672s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.685s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/leonardy/ros2_ws/src/pubsub' with build type 'ament_cmake'
+[0.685s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/leonardy/ros2_ws/src/pubsub'
+[0.686s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.686s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.705s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/leonardy/ros2_ws/build/interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/leonardy/ros2_ws/src/interfaces -DCMAKE_INSTALL_PREFIX=/home/leonardy/ros2_ws/install/interfaces
+[0.718s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/leonardy/ros2_ws/build/pubsub': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/leonardy/ros2_ws/build/pubsub -- -j16 -l16
+[0.961s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/leonardy/ros2_ws/build/pubsub' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/leonardy/ros2_ws/build/pubsub -- -j16 -l16
+[1.018s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/leonardy/ros2_ws/build/pubsub': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/leonardy/ros2_ws/build/pubsub
+[1.072s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(pubsub)
+[1.073s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/leonardy/ros2_ws/build/pubsub' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/leonardy/ros2_ws/build/pubsub
+[1.081s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/ros2_ws/install/pubsub' for CMake module files
+[1.082s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/ros2_ws/install/pubsub' for CMake config files
+[1.083s] Level 1:colcon.colcon_core.shell:create_environment_hook('pubsub', 'cmake_prefix_path')
+[1.083s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/leonardy/ros2_ws/install/pubsub/share/pubsub/hook/cmake_prefix_path.ps1'
+[1.085s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/leonardy/ros2_ws/install/pubsub/share/pubsub/hook/cmake_prefix_path.dsv'
+[1.086s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/leonardy/ros2_ws/install/pubsub/share/pubsub/hook/cmake_prefix_path.sh'
+[1.089s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/ros2_ws/install/pubsub/lib'
+[1.089s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/ros2_ws/install/pubsub/bin'
+[1.089s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/ros2_ws/install/pubsub/lib/pkgconfig/pubsub.pc'
+[1.090s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/ros2_ws/install/pubsub/lib/python3.12/site-packages'
+[1.091s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/ros2_ws/install/pubsub/bin'
+[1.091s] INFO:colcon.colcon_core.shell:Creating package script '/home/leonardy/ros2_ws/install/pubsub/share/pubsub/package.ps1'
+[1.093s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/leonardy/ros2_ws/install/pubsub/share/pubsub/package.dsv'
+[1.094s] INFO:colcon.colcon_core.shell:Creating package script '/home/leonardy/ros2_ws/install/pubsub/share/pubsub/package.sh'
+[1.095s] INFO:colcon.colcon_core.shell:Creating package script '/home/leonardy/ros2_ws/install/pubsub/share/pubsub/package.bash'
+[1.097s] INFO:colcon.colcon_core.shell:Creating package script '/home/leonardy/ros2_ws/install/pubsub/share/pubsub/package.zsh'
+[1.098s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/leonardy/ros2_ws/install/pubsub/share/colcon-core/packages/pubsub)
+[1.100s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(pubsub)
+[1.100s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/ros2_ws/install/pubsub' for CMake module files
+[1.101s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/ros2_ws/install/pubsub' for CMake config files
+[1.102s] Level 1:colcon.colcon_core.shell:create_environment_hook('pubsub', 'cmake_prefix_path')
+[1.102s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/leonardy/ros2_ws/install/pubsub/share/pubsub/hook/cmake_prefix_path.ps1'
+[1.103s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/leonardy/ros2_ws/install/pubsub/share/pubsub/hook/cmake_prefix_path.dsv'
+[1.104s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/leonardy/ros2_ws/install/pubsub/share/pubsub/hook/cmake_prefix_path.sh'
+[1.105s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/ros2_ws/install/pubsub/lib'
+[1.105s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/ros2_ws/install/pubsub/bin'
+[1.105s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/ros2_ws/install/pubsub/lib/pkgconfig/pubsub.pc'
+[1.106s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/ros2_ws/install/pubsub/lib/python3.12/site-packages'
+[1.107s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/ros2_ws/install/pubsub/bin'
+[1.107s] INFO:colcon.colcon_core.shell:Creating package script '/home/leonardy/ros2_ws/install/pubsub/share/pubsub/package.ps1'
+[1.109s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/leonardy/ros2_ws/install/pubsub/share/pubsub/package.dsv'
+[1.110s] INFO:colcon.colcon_core.shell:Creating package script '/home/leonardy/ros2_ws/install/pubsub/share/pubsub/package.sh'
+[1.111s] INFO:colcon.colcon_core.shell:Creating package script '/home/leonardy/ros2_ws/install/pubsub/share/pubsub/package.bash'
+[1.112s] INFO:colcon.colcon_core.shell:Creating package script '/home/leonardy/ros2_ws/install/pubsub/share/pubsub/package.zsh'
+[1.113s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/leonardy/ros2_ws/install/pubsub/share/colcon-core/packages/pubsub)
+[9.223s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/leonardy/ros2_ws/build/interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/leonardy/ros2_ws/src/interfaces -DCMAKE_INSTALL_PREFIX=/home/leonardy/ros2_ws/install/interfaces
+[9.224s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/leonardy/ros2_ws/build/interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/leonardy/ros2_ws/build/interfaces -- -j16 -l16
+[11.670s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/leonardy/ros2_ws/build/interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/leonardy/ros2_ws/build/interfaces -- -j16 -l16
+[11.671s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/leonardy/ros2_ws/build/interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/leonardy/ros2_ws/build/interfaces
+[11.768s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(interfaces)
+[11.769s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/leonardy/ros2_ws/build/interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/leonardy/ros2_ws/build/interfaces
+[11.769s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/ros2_ws/install/interfaces' for CMake module files
+[11.771s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/ros2_ws/install/interfaces' for CMake config files
+[11.771s] Level 1:colcon.colcon_core.shell:create_environment_hook('interfaces', 'cmake_prefix_path')
+[11.772s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/leonardy/ros2_ws/install/interfaces/share/interfaces/hook/cmake_prefix_path.ps1'
+[11.773s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/leonardy/ros2_ws/install/interfaces/share/interfaces/hook/cmake_prefix_path.dsv'
+[11.773s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/leonardy/ros2_ws/install/interfaces/share/interfaces/hook/cmake_prefix_path.sh'
+[11.774s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/ros2_ws/install/interfaces/lib'
+[11.774s] Level 1:colcon.colcon_core.shell:create_environment_hook('interfaces', 'ld_library_path_lib')
+[11.774s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/leonardy/ros2_ws/install/interfaces/share/interfaces/hook/ld_library_path_lib.ps1'
+[11.775s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/leonardy/ros2_ws/install/interfaces/share/interfaces/hook/ld_library_path_lib.dsv'
+[11.777s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/leonardy/ros2_ws/install/interfaces/share/interfaces/hook/ld_library_path_lib.sh'
+[11.779s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/ros2_ws/install/interfaces/bin'
+[11.779s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/ros2_ws/install/interfaces/lib/pkgconfig/interfaces.pc'
+[11.779s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/ros2_ws/install/interfaces/lib/python3.12/site-packages'
+[11.780s] Level 1:colcon.colcon_core.shell:create_environment_hook('interfaces', 'pythonpath')
+[11.780s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/leonardy/ros2_ws/install/interfaces/share/interfaces/hook/pythonpath.ps1'
+[11.780s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/leonardy/ros2_ws/install/interfaces/share/interfaces/hook/pythonpath.dsv'
+[11.781s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/leonardy/ros2_ws/install/interfaces/share/interfaces/hook/pythonpath.sh'
+[11.781s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/ros2_ws/install/interfaces/bin'
+[11.781s] INFO:colcon.colcon_core.shell:Creating package script '/home/leonardy/ros2_ws/install/interfaces/share/interfaces/package.ps1'
+[11.782s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/leonardy/ros2_ws/install/interfaces/share/interfaces/package.dsv'
+[11.782s] INFO:colcon.colcon_core.shell:Creating package script '/home/leonardy/ros2_ws/install/interfaces/share/interfaces/package.sh'
+[11.783s] INFO:colcon.colcon_core.shell:Creating package script '/home/leonardy/ros2_ws/install/interfaces/share/interfaces/package.bash'
+[11.783s] INFO:colcon.colcon_core.shell:Creating package script '/home/leonardy/ros2_ws/install/interfaces/share/interfaces/package.zsh'
+[11.783s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/leonardy/ros2_ws/install/interfaces/share/colcon-core/packages/interfaces)
+[11.784s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(interfaces)
+[11.784s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/ros2_ws/install/interfaces' for CMake module files
+[11.785s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/ros2_ws/install/interfaces' for CMake config files
+[11.785s] Level 1:colcon.colcon_core.shell:create_environment_hook('interfaces', 'cmake_prefix_path')
+[11.785s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/leonardy/ros2_ws/install/interfaces/share/interfaces/hook/cmake_prefix_path.ps1'
+[11.786s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/leonardy/ros2_ws/install/interfaces/share/interfaces/hook/cmake_prefix_path.dsv'
+[11.786s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/leonardy/ros2_ws/install/interfaces/share/interfaces/hook/cmake_prefix_path.sh'
+[11.786s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/ros2_ws/install/interfaces/lib'
+[11.787s] Level 1:colcon.colcon_core.shell:create_environment_hook('interfaces', 'ld_library_path_lib')
+[11.787s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/leonardy/ros2_ws/install/interfaces/share/interfaces/hook/ld_library_path_lib.ps1'
+[11.787s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/leonardy/ros2_ws/install/interfaces/share/interfaces/hook/ld_library_path_lib.dsv'
+[11.787s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/leonardy/ros2_ws/install/interfaces/share/interfaces/hook/ld_library_path_lib.sh'
+[11.788s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/ros2_ws/install/interfaces/bin'
+[11.788s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/ros2_ws/install/interfaces/lib/pkgconfig/interfaces.pc'
+[11.788s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/ros2_ws/install/interfaces/lib/python3.12/site-packages'
+[11.788s] Level 1:colcon.colcon_core.shell:create_environment_hook('interfaces', 'pythonpath')
+[11.788s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/leonardy/ros2_ws/install/interfaces/share/interfaces/hook/pythonpath.ps1'
+[11.788s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/leonardy/ros2_ws/install/interfaces/share/interfaces/hook/pythonpath.dsv'
+[11.789s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/leonardy/ros2_ws/install/interfaces/share/interfaces/hook/pythonpath.sh'
+[11.789s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/ros2_ws/install/interfaces/bin'
+[11.789s] INFO:colcon.colcon_core.shell:Creating package script '/home/leonardy/ros2_ws/install/interfaces/share/interfaces/package.ps1'
+[11.790s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/leonardy/ros2_ws/install/interfaces/share/interfaces/package.dsv'
+[11.790s] INFO:colcon.colcon_core.shell:Creating package script '/home/leonardy/ros2_ws/install/interfaces/share/interfaces/package.sh'
+[11.791s] INFO:colcon.colcon_core.shell:Creating package script '/home/leonardy/ros2_ws/install/interfaces/share/interfaces/package.bash'
+[11.791s] INFO:colcon.colcon_core.shell:Creating package script '/home/leonardy/ros2_ws/install/interfaces/share/interfaces/package.zsh'
+[11.791s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/leonardy/ros2_ws/install/interfaces/share/colcon-core/packages/interfaces)
+[11.792s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/leonardy/ros2_ws/src/calculator' with build type 'ament_cmake'
+[11.792s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/leonardy/ros2_ws/src/calculator'
+[11.792s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[11.792s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[11.810s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/leonardy/ros2_ws/build/calculator': AMENT_PREFIX_PATH=/home/leonardy/ros2_ws/install/interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/leonardy/ros2_ws/install/interfaces:/home/leonardy/ros2_ws/install/pubsub:/home/leonardy/vrx_ws/install/vrx_gz:/home/leonardy/vrx_ws/install/wamv_gazebo:/home/leonardy/vrx_ws/install/wamv_description:/home/leonardy/vrx_ws/install/vrx_ros:/home/leonardy/vrx_ws/install/vrx_gazebo:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/leonardy/ros2_ws/install/interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/leonardy/ros2_ws/install/interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /home/leonardy/ros2_ws/src/calculator -DCMAKE_INSTALL_PREFIX=/home/leonardy/ros2_ws/install/calculator
+[12.182s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/leonardy/ros2_ws/build/calculator' returned '1': AMENT_PREFIX_PATH=/home/leonardy/ros2_ws/install/interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/leonardy/ros2_ws/install/interfaces:/home/leonardy/ros2_ws/install/pubsub:/home/leonardy/vrx_ws/install/vrx_gz:/home/leonardy/vrx_ws/install/wamv_gazebo:/home/leonardy/vrx_ws/install/wamv_description:/home/leonardy/vrx_ws/install/vrx_ros:/home/leonardy/vrx_ws/install/vrx_gazebo:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/leonardy/ros2_ws/install/interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/leonardy/ros2_ws/install/interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /home/leonardy/ros2_ws/src/calculator -DCMAKE_INSTALL_PREFIX=/home/leonardy/ros2_ws/install/calculator
+[12.200s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(calculator)
+[12.200s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/ros2_ws/install/calculator' for CMake module files
+[12.201s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/ros2_ws/install/calculator' for CMake config files
+[12.201s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/ros2_ws/install/calculator/bin'
+[12.201s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/ros2_ws/install/calculator/lib/pkgconfig/calculator.pc'
+[12.201s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/ros2_ws/install/calculator/lib/python3.12/site-packages'
+[12.202s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/ros2_ws/install/calculator/bin'
+[12.202s] INFO:colcon.colcon_core.shell:Creating package script '/home/leonardy/ros2_ws/install/calculator/share/calculator/package.ps1'
+[12.203s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/leonardy/ros2_ws/install/calculator/share/calculator/package.dsv'
+[12.203s] INFO:colcon.colcon_core.shell:Creating package script '/home/leonardy/ros2_ws/install/calculator/share/calculator/package.sh'
+[12.203s] INFO:colcon.colcon_core.shell:Creating package script '/home/leonardy/ros2_ws/install/calculator/share/calculator/package.bash'
+[12.204s] INFO:colcon.colcon_core.shell:Creating package script '/home/leonardy/ros2_ws/install/calculator/share/calculator/package.zsh'
+[12.204s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/leonardy/ros2_ws/install/calculator/share/colcon-core/packages/calculator)
+[12.214s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[12.214s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[12.215s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '1'
+[12.215s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[12.222s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[12.223s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[12.223s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[12.240s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[12.240s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/leonardy/ros2_ws/install/local_setup.ps1'
+[12.242s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/leonardy/ros2_ws/install/_local_setup_util_ps1.py'
+[12.243s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/leonardy/ros2_ws/install/setup.ps1'
+[12.244s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/leonardy/ros2_ws/install/local_setup.sh'
+[12.245s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/leonardy/ros2_ws/install/_local_setup_util_sh.py'
+[12.245s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/leonardy/ros2_ws/install/setup.sh'
+[12.246s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/leonardy/ros2_ws/install/local_setup.bash'
+[12.247s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/leonardy/ros2_ws/install/setup.bash'
+[12.249s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/leonardy/ros2_ws/install/local_setup.zsh'
+[12.249s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/leonardy/ros2_ws/install/setup.zsh'

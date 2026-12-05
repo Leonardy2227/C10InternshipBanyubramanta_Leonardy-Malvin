@@ -1,0 +1,25 @@
+[ 25%] [32mBuilding CXX object CMakeFiles/server.dir/src/server.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/client.dir/src/client.cpp.o[0m
+[100%] [32m[1mLinking CXX executable server[0m
+Built target server
+[32m[1mLinking CXX executable client[0m
+Built target client
+-- Install configuration: ""
+-- Up-to-date: /home/leonardy/ros2_ws/install/calculator/lib/calculator/server
+-- Installing: /home/leonardy/ros2_ws/install/calculator/lib/calculator/client
+-- Set non-toolchain portion of runtime path of "/home/leonardy/ros2_ws/install/calculator/lib/calculator/client" to ""
+-- Up-to-date: /home/leonardy/ros2_ws/install/calculator/share/ament_index/resource_index/package_run_dependencies/calculator
+-- Up-to-date: /home/leonardy/ros2_ws/install/calculator/share/ament_index/resource_index/parent_prefix_path/calculator
+-- Up-to-date: /home/leonardy/ros2_ws/install/calculator/share/calculator/environment/ament_prefix_path.sh
+-- Up-to-date: /home/leonardy/ros2_ws/install/calculator/share/calculator/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/leonardy/ros2_ws/install/calculator/share/calculator/environment/path.sh
+-- Up-to-date: /home/leonardy/ros2_ws/install/calculator/share/calculator/environment/path.dsv
+-- Up-to-date: /home/leonardy/ros2_ws/install/calculator/share/calculator/local_setup.bash
+-- Up-to-date: /home/leonardy/ros2_ws/install/calculator/share/calculator/local_setup.sh
+-- Up-to-date: /home/leonardy/ros2_ws/install/calculator/share/calculator/local_setup.zsh
+-- Up-to-date: /home/leonardy/ros2_ws/install/calculator/share/calculator/local_setup.dsv
+-- Installing: /home/leonardy/ros2_ws/install/calculator/share/calculator/package.dsv
+-- Up-to-date: /home/leonardy/ros2_ws/install/calculator/share/ament_index/resource_index/packages/calculator
+-- Up-to-date: /home/leonardy/ros2_ws/install/calculator/share/calculator/cmake/calculatorConfig.cmake
+-- Up-to-date: /home/leonardy/ros2_ws/install/calculator/share/calculator/cmake/calculatorConfig-version.cmake
+-- Up-to-date: /home/leonardy/ros2_ws/install/calculator/share/calculator/package.xml

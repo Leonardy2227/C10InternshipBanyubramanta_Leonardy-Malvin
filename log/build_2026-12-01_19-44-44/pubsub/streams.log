@@ -1,0 +1,60 @@
+[0.038s] Invoking command in '/home/leonardy/ros2_ws/build/pubsub': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/leonardy/ros2_ws/src/pubsub -DCMAKE_INSTALL_PREFIX=/home/leonardy/ros2_ws/install/pubsub
+[0.364s] -- The C compiler identification is GNU 13.3.0
+[0.601s] -- The CXX compiler identification is GNU 13.3.0
+[0.659s] -- Detecting C compiler ABI info
+[0.974s] -- Detecting C compiler ABI info - done
+[0.997s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.998s] -- Detecting C compile features
+[1.000s] -- Detecting C compile features - done
+[1.034s] -- Detecting CXX compiler ABI info
+[1.332s] -- Detecting CXX compiler ABI info - done
+[1.356s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.356s] -- Detecting CXX compile features
+[1.358s] -- Detecting CXX compile features - done
+[1.388s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.874s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[2.318s] -- Found rclcpp: 28.1.22 (/opt/ros/jazzy/share/rclcpp/cmake)
+[2.543s] -- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[2.617s] -- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[2.697s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.786s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.142s] -- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[3.162s] -- Found rmw_fastrtps_cpp: 8.4.4 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[3.503s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[3.573s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[3.642s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[3.981s] -- Found std_msgs: 5.3.8 (/opt/ros/jazzy/share/std_msgs/cmake)
+[4.287s] -- Configuring done (4.2s)
+[4.332s] -- Generating done (0.0s)
+[4.346s] -- Build files have been written to: /home/leonardy/ros2_ws/build/pubsub
+[4.370s] Invoked command in '/home/leonardy/ros2_ws/build/pubsub' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/leonardy/ros2_ws/src/pubsub -DCMAKE_INSTALL_PREFIX=/home/leonardy/ros2_ws/install/pubsub
+[4.374s] Invoking command in '/home/leonardy/ros2_ws/build/pubsub': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/leonardy/ros2_ws/build/pubsub -- -j16 -l16
+[4.536s] [ 50%] [32mBuilding CXX object CMakeFiles/pub.dir/src/pub.cpp.o[0m
+[4.537s] [ 50%] [32mBuilding CXX object CMakeFiles/sub.dir/src/sub.cpp.o[0m
+[10.945s] [ 75%] [32m[1mLinking CXX executable pub[0m
+[11.166s] [ 75%] Built target pub
+[14.097s] [100%] [32m[1mLinking CXX executable sub[0m
+[14.374s] [100%] Built target sub
+[14.393s] Invoked command in '/home/leonardy/ros2_ws/build/pubsub' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/leonardy/ros2_ws/build/pubsub -- -j16 -l16
+[14.405s] Invoking command in '/home/leonardy/ros2_ws/build/pubsub': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/leonardy/ros2_ws/build/pubsub
+[14.415s] -- Install configuration: ""
+[14.415s] -- Installing: /home/leonardy/ros2_ws/install/pubsub/lib/pubsub/pub
+[14.416s] -- Set non-toolchain portion of runtime path of "/home/leonardy/ros2_ws/install/pubsub/lib/pubsub/pub" to ""
+[14.416s] -- Installing: /home/leonardy/ros2_ws/install/pubsub/lib/pubsub/sub
+[14.420s] -- Set non-toolchain portion of runtime path of "/home/leonardy/ros2_ws/install/pubsub/lib/pubsub/sub" to ""
+[14.421s] -- Installing: /home/leonardy/ros2_ws/install/pubsub/share/ament_index/resource_index/package_run_dependencies/pubsub
+[14.421s] -- Installing: /home/leonardy/ros2_ws/install/pubsub/share/ament_index/resource_index/parent_prefix_path/pubsub
+[14.421s] -- Installing: /home/leonardy/ros2_ws/install/pubsub/share/pubsub/environment/ament_prefix_path.sh
+[14.421s] -- Installing: /home/leonardy/ros2_ws/install/pubsub/share/pubsub/environment/ament_prefix_path.dsv
+[14.421s] -- Installing: /home/leonardy/ros2_ws/install/pubsub/share/pubsub/environment/path.sh
+[14.422s] -- Installing: /home/leonardy/ros2_ws/install/pubsub/share/pubsub/environment/path.dsv
+[14.422s] -- Installing: /home/leonardy/ros2_ws/install/pubsub/share/pubsub/local_setup.bash
+[14.422s] -- Installing: /home/leonardy/ros2_ws/install/pubsub/share/pubsub/local_setup.sh
+[14.422s] -- Installing: /home/leonardy/ros2_ws/install/pubsub/share/pubsub/local_setup.zsh
+[14.422s] -- Installing: /home/leonardy/ros2_ws/install/pubsub/share/pubsub/local_setup.dsv
+[14.422s] -- Installing: /home/leonardy/ros2_ws/install/pubsub/share/pubsub/package.dsv
+[14.422s] -- Installing: /home/leonardy/ros2_ws/install/pubsub/share/ament_index/resource_index/packages/pubsub
+[14.422s] -- Installing: /home/leonardy/ros2_ws/install/pubsub/share/pubsub/cmake/pubsubConfig.cmake
+[14.422s] -- Installing: /home/leonardy/ros2_ws/install/pubsub/share/pubsub/cmake/pubsubConfig-version.cmake
+[14.422s] -- Installing: /home/leonardy/ros2_ws/install/pubsub/share/pubsub/package.xml
+[14.424s] Invoked command in '/home/leonardy/ros2_ws/build/pubsub' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/leonardy/ros2_ws/build/pubsub

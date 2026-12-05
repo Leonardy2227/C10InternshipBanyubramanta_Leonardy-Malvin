@@ -1,0 +1,24 @@
+[0.036s] Invoking command in '/home/leonardy/ros2_ws/build/pubsub': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/leonardy/ros2_ws/build/pubsub -- -j16 -l16
+[0.204s] [ 50%] Built target sub
+[0.226s] [100%] Built target pub
+[0.260s] Invoked command in '/home/leonardy/ros2_ws/build/pubsub' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/leonardy/ros2_ws/build/pubsub -- -j16 -l16
+[0.297s] Invoking command in '/home/leonardy/ros2_ws/build/pubsub': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/leonardy/ros2_ws/build/pubsub
+[0.325s] -- Install configuration: ""
+[0.325s] -- Up-to-date: /home/leonardy/ros2_ws/install/pubsub/lib/pubsub/pub
+[0.327s] -- Up-to-date: /home/leonardy/ros2_ws/install/pubsub/lib/pubsub/sub
+[0.327s] -- Up-to-date: /home/leonardy/ros2_ws/install/pubsub/share/ament_index/resource_index/package_run_dependencies/pubsub
+[0.327s] -- Up-to-date: /home/leonardy/ros2_ws/install/pubsub/share/ament_index/resource_index/parent_prefix_path/pubsub
+[0.328s] -- Up-to-date: /home/leonardy/ros2_ws/install/pubsub/share/pubsub/environment/ament_prefix_path.sh
+[0.328s] -- Up-to-date: /home/leonardy/ros2_ws/install/pubsub/share/pubsub/environment/ament_prefix_path.dsv
+[0.329s] -- Up-to-date: /home/leonardy/ros2_ws/install/pubsub/share/pubsub/environment/path.sh
+[0.329s] -- Up-to-date: /home/leonardy/ros2_ws/install/pubsub/share/pubsub/environment/path.dsv
+[0.329s] -- Up-to-date: /home/leonardy/ros2_ws/install/pubsub/share/pubsub/local_setup.bash
+[0.330s] -- Up-to-date: /home/leonardy/ros2_ws/install/pubsub/share/pubsub/local_setup.sh
+[0.330s] -- Up-to-date: /home/leonardy/ros2_ws/install/pubsub/share/pubsub/local_setup.zsh
+[0.330s] -- Up-to-date: /home/leonardy/ros2_ws/install/pubsub/share/pubsub/local_setup.dsv
+[0.330s] -- Installing: /home/leonardy/ros2_ws/install/pubsub/share/pubsub/package.dsv
+[0.330s] -- Up-to-date: /home/leonardy/ros2_ws/install/pubsub/share/ament_index/resource_index/packages/pubsub
+[0.331s] -- Up-to-date: /home/leonardy/ros2_ws/install/pubsub/share/pubsub/cmake/pubsubConfig.cmake
+[0.331s] -- Up-to-date: /home/leonardy/ros2_ws/install/pubsub/share/pubsub/cmake/pubsubConfig-version.cmake
+[0.331s] -- Up-to-date: /home/leonardy/ros2_ws/install/pubsub/share/pubsub/package.xml
+[0.335s] Invoked command in '/home/leonardy/ros2_ws/build/pubsub' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/leonardy/ros2_ws/build/pubsub

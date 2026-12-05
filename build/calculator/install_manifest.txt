@@ -1,0 +1,17 @@
+/home/leonardy/ros2_ws/install/calculator/lib/calculator/server
+/home/leonardy/ros2_ws/install/calculator/lib/calculator/client
+/home/leonardy/ros2_ws/install/calculator/share/ament_index/resource_index/package_run_dependencies/calculator
+/home/leonardy/ros2_ws/install/calculator/share/ament_index/resource_index/parent_prefix_path/calculator
+/home/leonardy/ros2_ws/install/calculator/share/calculator/environment/ament_prefix_path.sh
+/home/leonardy/ros2_ws/install/calculator/share/calculator/environment/ament_prefix_path.dsv
+/home/leonardy/ros2_ws/install/calculator/share/calculator/environment/path.sh
+/home/leonardy/ros2_ws/install/calculator/share/calculator/environment/path.dsv
+/home/leonardy/ros2_ws/install/calculator/share/calculator/local_setup.bash
+/home/leonardy/ros2_ws/install/calculator/share/calculator/local_setup.sh
+/home/leonardy/ros2_ws/install/calculator/share/calculator/local_setup.zsh
+/home/leonardy/ros2_ws/install/calculator/share/calculator/local_setup.dsv
+/home/leonardy/ros2_ws/install/calculator/share/calculator/package.dsv
+/home/leonardy/ros2_ws/install/calculator/share/ament_index/resource_index/packages/calculator
+/home/leonardy/ros2_ws/install/calculator/share/calculator/cmake/calculatorConfig.cmake
+/home/leonardy/ros2_ws/install/calculator/share/calculator/cmake/calculatorConfig-version.cmake
+/home/leonardy/ros2_ws/install/calculator/share/calculator/package.xml

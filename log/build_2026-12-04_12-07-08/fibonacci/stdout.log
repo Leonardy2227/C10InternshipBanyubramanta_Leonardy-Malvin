@@ -1,0 +1,25 @@
+[ 50%] Built target client
+[ 50%] Built target server
+[100%] Built target action_server
+[100%] Built target action_client
+-- Install configuration: ""
+-- Up-to-date: /home/leonardy/ros2_ws/install/fibonacci/lib/fibonacci/server
+-- Up-to-date: /home/leonardy/ros2_ws/install/fibonacci/lib/libaction_server.so
+-- Up-to-date: /home/leonardy/ros2_ws/install/fibonacci/lib/fibonacci/client
+-- Up-to-date: /home/leonardy/ros2_ws/install/fibonacci/lib/libaction_client.so
+-- Up-to-date: /home/leonardy/ros2_ws/install/fibonacci/share/ament_index/resource_index/package_run_dependencies/fibonacci
+-- Up-to-date: /home/leonardy/ros2_ws/install/fibonacci/share/ament_index/resource_index/parent_prefix_path/fibonacci
+-- Up-to-date: /home/leonardy/ros2_ws/install/fibonacci/share/fibonacci/environment/ament_prefix_path.sh
+-- Up-to-date: /home/leonardy/ros2_ws/install/fibonacci/share/fibonacci/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/leonardy/ros2_ws/install/fibonacci/share/fibonacci/environment/path.sh
+-- Up-to-date: /home/leonardy/ros2_ws/install/fibonacci/share/fibonacci/environment/path.dsv
+-- Up-to-date: /home/leonardy/ros2_ws/install/fibonacci/share/fibonacci/local_setup.bash
+-- Up-to-date: /home/leonardy/ros2_ws/install/fibonacci/share/fibonacci/local_setup.sh
+-- Up-to-date: /home/leonardy/ros2_ws/install/fibonacci/share/fibonacci/local_setup.zsh
+-- Up-to-date: /home/leonardy/ros2_ws/install/fibonacci/share/fibonacci/local_setup.dsv
+-- Installing: /home/leonardy/ros2_ws/install/fibonacci/share/fibonacci/package.dsv
+-- Up-to-date: /home/leonardy/ros2_ws/install/fibonacci/share/ament_index/resource_index/packages/fibonacci
+-- Up-to-date: /home/leonardy/ros2_ws/install/fibonacci/share/ament_index/resource_index/rclcpp_components/fibonacci
+-- Up-to-date: /home/leonardy/ros2_ws/install/fibonacci/share/fibonacci/cmake/fibonacciConfig.cmake
+-- Up-to-date: /home/leonardy/ros2_ws/install/fibonacci/share/fibonacci/cmake/fibonacciConfig-version.cmake
+-- Up-to-date: /home/leonardy/ros2_ws/install/fibonacci/share/fibonacci/package.xml

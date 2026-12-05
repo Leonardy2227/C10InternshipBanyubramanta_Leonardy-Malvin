@@ -1,0 +1,73 @@
+[0.016s] Invoking command in '/home/leonardy/ros2_ws/build/fibonacci': CMAKE_PREFIX_PATH=/home/leonardy/ros2_ws/install/interfaces:/home/leonardy/ros2_ws/install/calculator:/home/leonardy/ros2_ws/install/pubsub:/home/leonardy/vrx_ws/install/vrx_gz:/home/leonardy/vrx_ws/install/wamv_gazebo:/home/leonardy/vrx_ws/install/wamv_description:/home/leonardy/vrx_ws/install/vrx_ros:/home/leonardy/vrx_ws/install/vrx_gazebo:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/leonardy/ros2_ws/src/fibonacci -DCMAKE_INSTALL_PREFIX=/home/leonardy/ros2_ws/install/fibonacci
+[0.082s] -- The C compiler identification is GNU 13.3.0
+[0.140s] -- The CXX compiler identification is GNU 13.3.0
+[0.160s] -- Detecting C compiler ABI info
+[0.261s] -- Detecting C compiler ABI info - done
+[0.269s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.269s] -- Detecting C compile features
+[0.270s] -- Detecting C compile features - done
+[0.280s] -- Detecting CXX compiler ABI info
+[0.391s] -- Detecting CXX compiler ABI info - done
+[0.399s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.399s] -- Detecting CXX compile features
+[0.400s] -- Detecting CXX compile features - done
+[0.407s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.623s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.759s] -- Found interfaces: 0.0.0 (/home/leonardy/ros2_ws/install/interfaces/share/interfaces/cmake)
+[0.823s] -- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.842s] -- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.865s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.887s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.994s] -- Found rclcpp: 28.1.22 (/opt/ros/jazzy/share/rclcpp/cmake)
+[1.055s] -- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.060s] -- Found rmw_fastrtps_cpp: 8.4.4 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.175s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[1.196s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[1.222s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.310s] -- Found rclcpp_action: 28.1.22 (/opt/ros/jazzy/share/rclcpp_action/cmake)
+[1.331s] -- Found rclcpp_components: 28.1.22 (/opt/ros/jazzy/share/rclcpp_components/cmake)
+[1.469s] -- Configuring done (1.4s)
+[1.490s] -- Generating done (0.0s)
+[1.496s] -- Build files have been written to: /home/leonardy/ros2_ws/build/fibonacci
+[1.509s] Invoked command in '/home/leonardy/ros2_ws/build/fibonacci' returned '0': CMAKE_PREFIX_PATH=/home/leonardy/ros2_ws/install/interfaces:/home/leonardy/ros2_ws/install/calculator:/home/leonardy/ros2_ws/install/pubsub:/home/leonardy/vrx_ws/install/vrx_gz:/home/leonardy/vrx_ws/install/wamv_gazebo:/home/leonardy/vrx_ws/install/wamv_description:/home/leonardy/vrx_ws/install/vrx_ros:/home/leonardy/vrx_ws/install/vrx_gazebo:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/leonardy/ros2_ws/src/fibonacci -DCMAKE_INSTALL_PREFIX=/home/leonardy/ros2_ws/install/fibonacci
+[1.510s] Invoking command in '/home/leonardy/ros2_ws/build/fibonacci': CMAKE_PREFIX_PATH=/home/leonardy/ros2_ws/install/interfaces:/home/leonardy/ros2_ws/install/calculator:/home/leonardy/ros2_ws/install/pubsub:/home/leonardy/vrx_ws/install/vrx_gz:/home/leonardy/vrx_ws/install/wamv_gazebo:/home/leonardy/vrx_ws/install/wamv_description:/home/leonardy/vrx_ws/install/vrx_ros:/home/leonardy/vrx_ws/install/vrx_gazebo:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/leonardy/ros2_ws/build/fibonacci -- -j16 -l16
+[1.570s] [ 50%] [32mBuilding CXX object CMakeFiles/action_server.dir/src/server.cpp.o[0m
+[1.570s] [ 50%] [32mBuilding CXX object CMakeFiles/client.dir/rclcpp_components/node_main_client.cpp.o[0m
+[1.570s] [ 50%] [32mBuilding CXX object CMakeFiles/server.dir/rclcpp_components/node_main_server.cpp.o[0m
+[1.570s] [ 50%] [32mBuilding CXX object CMakeFiles/action_client.dir/src/client.cpp.o[0m
+[4.760s] [ 62%] [32m[1mLinking CXX executable client[0m
+[4.803s] [ 75%] [32m[1mLinking CXX executable server[0m
+[4.918s] [ 75%] Built target client
+[4.954s] [ 75%] Built target server
+[5.660s] [ 87%] [32m[1mLinking CXX shared library libaction_server.so[0m
+[5.901s] [ 87%] Built target action_server
+[6.322s] [100%] [32m[1mLinking CXX shared library libaction_client.so[0m
+[6.497s] [100%] Built target action_client
+[6.512s] Invoked command in '/home/leonardy/ros2_ws/build/fibonacci' returned '0': CMAKE_PREFIX_PATH=/home/leonardy/ros2_ws/install/interfaces:/home/leonardy/ros2_ws/install/calculator:/home/leonardy/ros2_ws/install/pubsub:/home/leonardy/vrx_ws/install/vrx_gz:/home/leonardy/vrx_ws/install/wamv_gazebo:/home/leonardy/vrx_ws/install/wamv_description:/home/leonardy/vrx_ws/install/vrx_ros:/home/leonardy/vrx_ws/install/vrx_gazebo:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/leonardy/ros2_ws/build/fibonacci -- -j16 -l16
+[6.513s] Invoking command in '/home/leonardy/ros2_ws/build/fibonacci': CMAKE_PREFIX_PATH=/home/leonardy/ros2_ws/install/interfaces:/home/leonardy/ros2_ws/install/calculator:/home/leonardy/ros2_ws/install/pubsub:/home/leonardy/vrx_ws/install/vrx_gz:/home/leonardy/vrx_ws/install/wamv_gazebo:/home/leonardy/vrx_ws/install/wamv_description:/home/leonardy/vrx_ws/install/vrx_ros:/home/leonardy/vrx_ws/install/vrx_gazebo:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/leonardy/ros2_ws/build/fibonacci
+[6.522s] -- Install configuration: ""
+[6.522s] -- Installing: /home/leonardy/ros2_ws/install/fibonacci/lib/fibonacci/server
+[6.523s] -- Set non-toolchain portion of runtime path of "/home/leonardy/ros2_ws/install/fibonacci/lib/fibonacci/server" to ""
+[6.523s] -- Installing: /home/leonardy/ros2_ws/install/fibonacci/lib/libaction_server.so
+[6.524s] -- Set non-toolchain portion of runtime path of "/home/leonardy/ros2_ws/install/fibonacci/lib/libaction_server.so" to ""
+[6.524s] -- Installing: /home/leonardy/ros2_ws/install/fibonacci/lib/fibonacci/client
+[6.525s] -- Set non-toolchain portion of runtime path of "/home/leonardy/ros2_ws/install/fibonacci/lib/fibonacci/client" to ""
+[6.525s] -- Installing: /home/leonardy/ros2_ws/install/fibonacci/lib/libaction_client.so
+[6.526s] -- Set non-toolchain portion of runtime path of "/home/leonardy/ros2_ws/install/fibonacci/lib/libaction_client.so" to ""
+[6.526s] -- Installing: /home/leonardy/ros2_ws/install/fibonacci/share/ament_index/resource_index/package_run_dependencies/fibonacci
+[6.527s] -- Installing: /home/leonardy/ros2_ws/install/fibonacci/share/ament_index/resource_index/parent_prefix_path/fibonacci
+[6.527s] -- Installing: /home/leonardy/ros2_ws/install/fibonacci/share/fibonacci/environment/ament_prefix_path.sh
+[6.527s] -- Installing: /home/leonardy/ros2_ws/install/fibonacci/share/fibonacci/environment/ament_prefix_path.dsv
+[6.527s] -- Installing: /home/leonardy/ros2_ws/install/fibonacci/share/fibonacci/environment/path.sh
+[6.527s] -- Installing: /home/leonardy/ros2_ws/install/fibonacci/share/fibonacci/environment/path.dsv
+[6.528s] -- Installing: /home/leonardy/ros2_ws/install/fibonacci/share/fibonacci/local_setup.bash
+[6.528s] -- Installing: /home/leonardy/ros2_ws/install/fibonacci/share/fibonacci/local_setup.sh
+[6.528s] -- Installing: /home/leonardy/ros2_ws/install/fibonacci/share/fibonacci/local_setup.zsh
+[6.528s] -- Installing: /home/leonardy/ros2_ws/install/fibonacci/share/fibonacci/local_setup.dsv
+[6.528s] -- Installing: /home/leonardy/ros2_ws/install/fibonacci/share/fibonacci/package.dsv
+[6.528s] -- Installing: /home/leonardy/ros2_ws/install/fibonacci/share/ament_index/resource_index/packages/fibonacci
+[6.528s] -- Installing: /home/leonardy/ros2_ws/install/fibonacci/share/ament_index/resource_index/rclcpp_components/fibonacci
+[6.528s] -- Installing: /home/leonardy/ros2_ws/install/fibonacci/share/fibonacci/cmake/fibonacciConfig.cmake
+[6.528s] -- Installing: /home/leonardy/ros2_ws/install/fibonacci/share/fibonacci/cmake/fibonacciConfig-version.cmake
+[6.528s] -- Installing: /home/leonardy/ros2_ws/install/fibonacci/share/fibonacci/package.xml
+[6.531s] Invoked command in '/home/leonardy/ros2_ws/build/fibonacci' returned '0': CMAKE_PREFIX_PATH=/home/leonardy/ros2_ws/install/interfaces:/home/leonardy/ros2_ws/install/calculator:/home/leonardy/ros2_ws/install/pubsub:/home/leonardy/vrx_ws/install/vrx_gz:/home/leonardy/vrx_ws/install/wamv_gazebo:/home/leonardy/vrx_ws/install/wamv_description:/home/leonardy/vrx_ws/install/vrx_ros:/home/leonardy/vrx_ws/install/vrx_gazebo:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/leonardy/ros2_ws/build/fibonacci
