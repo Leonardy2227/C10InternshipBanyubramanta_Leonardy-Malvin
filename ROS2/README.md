@@ -32,6 +32,9 @@ Sambungkan terlebih dahulu stik xbox360 ke laptop/pc lalu lakukan:
     ```bash
     ros2 topic echo /cmd_vel
     ```
+    Tampilan terminal saat dicoba dan berhasil:
+   <img width="1528" height="614" alt="Screenshot from 2026-12-05 15-06-22" src="https://github.com/user-attachments/assets/9468846e-32ff-42b0-bc07-2efd5db3d7ea" />
+
 ## SOURCE BASE CODE:
 Disini saya menggunakan kode yang sudah diberikan di github sebagai base code atau skeleton code berupa:
 - pub.cpp
