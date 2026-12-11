@@ -1,13 +1,19 @@
 <root BTCPP_format="4" main_tree_to_execute="TurtlePatrol">
   <BehaviorTree ID="TurtlePatrol">
-    <Sequence name="Mission">
-      <SetPenColor r="0" g="255" b="0" width="3" />
+    <ReactiveFallback name="Mission">
+
+      <ReactiveSequence name="EmergencyStop">
+        <IsEmergencyStop/>
+        <DriveForward speed="0.0" />
+        <SetPenColor r="255" g="255" b="0" width="3" />
+      </ReactiveSequence>
+
       <KeepRunningUntilFailure>
         <Fallback name="PatrolOrRecover">
 
           <!-- Branch 1: Cruise safely while path inside geofence is clear -->
           <ReactiveSequence name="SafePatrol">
-            <CheckInsideBounds margin="1.0" escape_theta="{escape_theta}" />
+            <CheckInsideBounds margin="2.0" escape_theta="{escape_theta}" />
             <Sequence name="CruiseStep">
               <DriveForward speed="5.0" />
               <Sleep msec="200" />
@@ -25,6 +31,6 @@
 
         </Fallback>
       </KeepRunningUntilFailure>
-    </Sequence>
+    </ReactiveFallback>
   </BehaviorTree>
 </root>
