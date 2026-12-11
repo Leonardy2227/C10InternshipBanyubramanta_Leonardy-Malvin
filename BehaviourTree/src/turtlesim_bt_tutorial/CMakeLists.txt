@@ -17,6 +17,7 @@ find_package(ament_index_cpp REQUIRED)
 find_package(behaviortree_cpp REQUIRED)
 find_package(behaviortree_ros2 REQUIRED)
 find_package(geometry_msgs REQUIRED)
+find_package(std_msgs REQUIRED)
 find_package(turtlesim REQUIRED)
 
 add_executable(basic_bt src/basic_bt.cpp)
@@ -33,6 +34,7 @@ ament_target_dependencies(turtle_bt PUBLIC
   geometry_msgs
   rclcpp
   rclcpp_action
+  std_msgs
   turtlesim
 )
 

@@ -4,33 +4,64 @@
 
       <ReactiveSequence name="EmergencyStop">
         <IsEmergencyStop/>
-        <DriveForward speed="0.0" />
-        <SetPenColor r="255" g="255" b="0" width="3" />
+        <DriveForward speed="0.0"/>
+        <SetPenColor r="255" g="255" b="0" width="3"/>
       </ReactiveSequence>
 
-      <KeepRunningUntilFailure>
-        <Fallback name="PatrolOrRecover">
+      <ReactiveSequence name="LowBatteryRTH">
+        <IsBatteryLow max_level="20.0"/>
+        <ReactiveFallback name="GoHomeOrIdle">
 
-          <!-- Branch 1: Cruise safely while path inside geofence is clear -->
-          <ReactiveSequence name="SafePatrol">
-            <CheckInsideBounds margin="2.0" escape_theta="{escape_theta}" />
-            <Sequence name="CruiseStep">
-              <DriveForward speed="5.0" />
-              <Sleep msec="200" />
+          <!-- Masih jauh dari home: hitung heading, putar, lalu maju sebentar -->
+          <ReactiveSequence name="GoHome">
+            <Returntohome home_x="5.5" home_y="5.5" tol="0.5" home_theta="{home_theta}"/>
+            <SetPenColor r="0" g="120" b="255" width="3"/>
+            <Sequence name="TurnThenDrive">
+              <ForceSuccess>
+                <Timeout msec="3000"> <!-- decorator wajib (contoh) -->
+                  <RotateTurtle theta="{home_theta}"/>
+                </Timeout>
+              </ForceSuccess>
+              <DriveForward speed="2.0"/>
+              <Sleep msec="100"/>
             </Sequence>
           </ReactiveSequence>
 
-          <!-- Branch 2: Stop cleanly and turn 90 deg (or inward) at boundary -->
-          <Sequence name="BoundaryRecovery">
-            <DriveForward speed="0.0" />
-            <SetPenColor r="255" g="0" b="0" width="4" />
-            <Sleep msec="100" />
-            <RotateTurtle theta="{escape_theta}" />
-            <SetPenColor r="0" g="255" b="0" width="3" />
+          <!-- Sudah dekat home (< 0.5): berhenti idle -->
+          <Sequence name="HomeIdle">
+            <DriveForward speed="0.0"/>
+            <SetPenColor r="0" g="120" b="255" width="3"/>
           </Sequence>
 
-        </Fallback>
-      </KeepRunningUntilFailure>
+        </ReactiveFallback>
+      </ReactiveSequence>
+
+      <Fallback name="PatrolOrRecover">
+
+        <!-- Branch 1: Cruise safely while path inside geofence is clear -->
+        <ReactiveSequence name="SafePatrol">
+          <CheckInsideBounds margin="2.0" escape_theta="{escape_theta}"/>
+          <Sequence name="CruiseStep">
+            <SetPenColor r="0" g="255" b="0" width="3"/>
+            <DriveForward speed="5.0"/>
+            <Sleep msec="200"/>
+          </Sequence>
+        </ReactiveSequence>
+
+        <!-- Branch 2: Stop cleanly and turn 90 deg (or inward) at boundary -->
+        <Sequence name="BoundaryRecovery">
+          <DriveForward speed="0.0"/>
+          <SetPenColor r="255" g="0" b="0" width="4"/>
+          <Sleep msec="100"/>
+          <ForceSuccess>
+            <Timeout msec="3000">
+              <RotateTurtle theta="{escape_theta}"/>
+            </Timeout>
+          </ForceSuccess>
+        </Sequence>
+
+      </Fallback>
+
     </ReactiveFallback>
   </BehaviorTree>
 </root>
