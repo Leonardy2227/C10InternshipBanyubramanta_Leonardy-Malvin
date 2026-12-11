@@ -15,8 +15,8 @@
           <!-- Masih jauh dari home: hitung heading, putar, lalu maju sebentar -->
           <ReactiveSequence name="GoHome">
             <Returntohome home_x="5.5" home_y="5.5" tol="0.5" home_theta="{home_theta}"/>
-            <SetPenColor r="0" g="120" b="255" width="3"/>
             <Sequence name="TurnThenDrive">
+              <SetPenColor r="0" g="120" b="255" width="3"/>
               <ForceSuccess>
                 <Timeout msec="3000"> <!-- decorator wajib (contoh) -->
                   <RotateTurtle theta="{home_theta}"/>
