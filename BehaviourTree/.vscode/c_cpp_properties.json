@@ -1,0 +1,24 @@
+{
+  "configurations": [
+    {
+      "browse": {
+        "databaseFilename": "${workspaceFolder}/.vscode/browse.vc.db",
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "includePath": [
+        "/home/gryd/Dev/Modul_Oprec_Crew10/BehaviourTree/install/behaviortree_ros2/include/**",
+        "/home/gryd/Dev/Modul_Oprec_Crew10/BehaviourTree/install/btcpp_ros2_interfaces/include/**",
+        "/opt/ros/jazzy/include/**",
+        "/home/gryd/Dev/Modul_Oprec_Crew10/BehaviourTree/src/BehaviorTree.ROS2/behaviortree_ros2/include/**",
+        "/home/gryd/Dev/Modul_Oprec_Crew10/BehaviourTree/src/turtlesim_bt_tutorial/include/**",
+        "/usr/include/**"
+      ],
+      "name": "ros2",
+      "intelliSenseMode": "gcc-x64",
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "gnu11",
+      "cppStandard": "c++17"
+    }
+  ],
+  "version": 4
+}
