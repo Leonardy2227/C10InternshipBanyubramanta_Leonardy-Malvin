@@ -1,169 +1,114 @@
-# Behavior Tree
+## IDENTITY:
+Nama: Leonardy Malvin <br>
+NRP: 5024261039 <br>
+Departemen: Teknik Komputer <br>
 
-Behavior Tree merupakan sebuah library yang menjadi framework yang mudah diintegrasikan dengan sistem kita, ROS 2.
+## HOW TO RUN:
+1. Lakukan git clone terlebih dahulu untuk mengcopy folder pada repository
+    ```bash
+    git clone https://github.com/Leonardy2227/C10InternshipBanyubramanta_Leonardy-Malvin.git
+    ```
+2. Masuk ke dalam folder tersebut dan masuk ke behavior tree
+    ```bash
+    cd ~/C10InternshipBanyubramanta_Leonardy-Malvin/BehaviourTree/
+    ```
+3. lakukan colcon build dan source setup bash
+    ```bash
+    colcon build
+    source install/setup.bash
+    ```
+4. Jalankan behavior tree di terminal pertama
+    ```bash
+    ros2 run turtlesim_bt_tutorial auv_mission_bt
+    ```
+5. Jalankan turtlesim di terminal kedua
+    ```bash
+    ros2 run turtlesim turtlesim_node
+    ```
+6. Jalankan testing misi di terminal 3
+    ```bash
+    # 1. Uji Geofence Recovery (teleport ke dekat dinding)
+    ros2 service call /turtle1/teleport_absolute turtlesim/srv/TeleportAbsolute "{x: 10.2, y: 5.5, theta: 0.0}"
 
-## Struktur Workspace
+    # 2. Uji Low Battery -> Return-to-Home (pena biru, menuju 5.5, 5.5)
+    ros2 topic pub --once /battery_level std_msgs/msg/Float32 "{data: 15.0}"
 
-Direktori `BehaviourTree/` adalah ROS 2 colcon workspace yang berisi:
+    # 3. Uji Emergency Stop saat sedang bergerak/berputar (berhenti instan, pena kuning)
+    ros2 topic pub --once /emergency_stop std_msgs/msg/Bool "{data: true}"
 
-- `src/BehaviorTree.ROS2/` — Git submodule resmi [BehaviorTree/BehaviorTree.ROS2](https://github.com/BehaviorTree/BehaviorTree.ROS2) (`behaviortree_ros2`, `btcpp_ros2_interfaces`, `btcpp_ros2_samples`).
-- `src/turtlesim_bt_tutorial/` — Paket tutorial sederhana BehaviorTree.CPP v4 + Turtlesim + Groot2 untuk ROS 2 Jazzy:
-  - `basic_bt` (`src/basic_bt.cpp` + `trees/basic_tree.xml`) — Tutorial resmi pertama BehaviorTree.CPP (tanpa ROS/Turtlesim).
-  - `turtle_bt` (`src/turtle_bt.cpp` + `trees/patrol_tree.xml`) — Misi *Geofence Patrol & Recovery* dengan 4 wrapper `BehaviorTree.ROS2` pada Turtlesim.
-
-## Instalasi & Build
-
-**1. Inisialisasi Submodule `BehaviorTree.ROS2`**
-
-Jika baru melakukan clone repository ini, jalankan perintah berikut dari root repository (`Modul_Oprec_Crew10/`):
-
+    # 4. Uji Resume setelah Emergency Stop dilepas & baterai terisi kembali
+    ros2 topic pub --once /emergency_stop std_msgs/msg/Bool "{data: false}"
+    ros2 topic pub --once /battery_level std_msgs/msg/Float32 "{data: 80.0}"
+    ```
+## CODE EXPLAINE
+### BehaviorTree
+- Emergency Stop
 ```bash
-git submodule update --init --recursive
+ <ReactiveSequence name="EmergencyStop">
+    <IsEmergencyStop/>
+    <DriveForward speed="0.0"/>
+    <SetPenColor r="255" g="255" b="0" width="3"/>
+ </ReactiveSequence>
 ```
 
-*(Untuk menambahkan submodule secara manual di workspace lain: `cd <WORKSPACE_KALIAN>/src && git submodule add https://github.com/BehaviorTree/BehaviorTree.ROS2`.)*
+Kode ini ditaruh dibagian paling atas pada reactivefallback karena emergency stop harus berada pada urutan prioritas yang pertama. Pada sistem reactivefallback, untuk setiap ticknya, kode tetap akan dicek ulang meski kode tersebut sudah pernah success. Kemudian, reactivesequence disini juga memiliki fungsi yang mirip, dimana dengan reactivesequence ini akan mengecek ulang untuk tiap ticknya meskipun kode tersebut sudah pernah berjalan dan succes. Lalu, IsEmergencyStop berfungsi untuk mengecek apakah emergencystop bernilai true atau false, kemudian saat emergencystop bernilai true maka speed dari turtle akan di set menjadi 0.0 kemudian pen color atau jalur yang dibentuk turtle akan diset menjadi warna kuning.
 
-**2. Install Dependensi ROS 2 (Jazzy)**
-
-Pastikan dependensi sistem sudah terpasang:
-
+- Low Battery & Return-to-Home
 ```bash
-sudo apt update
-sudo apt install -y \
-  ros-jazzy-behaviortree-cpp \
-  ros-jazzy-turtlesim \
-  ros-jazzy-generate-parameter-library
+<ReactiveSequence name="LowBatteryRTH">
+    <IsBatteryLow max_level="20.0"/>
+    <ReactiveFallback name="GoHomeOrIdle">
+
+    <ReactiveSequence name="GoHome">
+        <Returntohome home_x="5.5" home_y="5.5" tol="0.5" home_theta="{home_theta}"/>
+        <Sequence name="TurnThenDrive">
+        <SetPenColor r="0" g="120" b="255" width="3"/>
+        <ForceSuccess>
+            <Timeout msec="3000">
+            <RotateTurtle theta="{home_theta}"/>
+            </Timeout>
+        </ForceSuccess>
+        <DriveForward speed="2.0"/>
+        <Sleep msec="100"/>
+        </Sequence>
+    </ReactiveSequence>
+
+    <Sequence name="HomeIdle">
+        <DriveForward speed="0.0"/>
+        <SetPenColor r="0" g="120" b="255" width="3"/>
+    </Sequence>
+
+    </ReactiveFallback>
+</ReactiveSequence>
 ```
 
-*(Alternatif build manual `BehaviorTree.CPP` dari source hanya diperlukan jika tidak memakai paket `ros-jazzy-behaviortree-cpp`.)*
+Kode ini merupakan prioritas yang kedua dan akan dijalankan saat emergencystop bernilai false. Saat nilai baterai mencapai kurang dari sama dengan 20, maka reactivesequence lowbatteryrth akan aktif, lalu masuk ke reactivefallback gohomeidl, yang dimana dalamnya ada reactivesequence gohome agar prosesnya terpantau dan dicek ulang di setiap tick. Setelah itu, returntohome akan mengecek posisi turtle terhadap titik home x = 5.5 dan y = 5.5 dengan toleransi sebesar 0.5. Selama turtle belum berjarak 0.5 dari posisi tersebut, returntohome akan bernilai success dan mengisi home_theta. Lalu, pen color turtle diubah menjadi warna biru, heading turtle disesuaikan dengan home_theta dan turtle diberikan waktu maksimal 3 detik untuk berotasi. Karena memakai forcesuccess, setelah rotasi selesai atau timeout 3 detik, turtle tetap lanjut berjalan ke arah tersebut dengan kecepatan 2.0 lalu diberi jeda 0,1 detik. Kemudian, saat turtle sudah berjarak 0.5 dari posisi home, returntohome akan bernilai failure sehingga gohome ikut gagal, lalu reactivefallback pindah ke bagian homeidle, dimana speed turtle akan di set menjadi 0.0 dan pen color tetap biru agar turtle berhenti di posisi home.
 
-**3. Build Workspace**
-
+- Geofence Recovery & Patrol
 ```bash
-source /opt/ros/jazzy/setup.bash
-cd BehaviourTree
-colcon build --symlink-install
-source install/setup.bash
+<Fallback name="PatrolOrRecover">
+    <!-- Branch 1: Cruise safely while path inside geofence is clear -->
+    <ReactiveSequence name="SafePatrol">
+    <CheckInsideBounds margin="2.0" escape_theta="{escape_theta}"/>
+    <Sequence name="CruiseStep">
+        <SetPenColor r="0" g="255" b="0" width="3"/>
+        <DriveForward speed="5.0"/>
+        <Sleep msec="200"/>
+    </Sequence>
+    </ReactiveSequence>
+
+    <!-- Branch 2: Stop cleanly and turn 90 deg (or inward) at boundary -->
+    <Sequence name="BoundaryRecovery">
+    <DriveForward speed="0.0"/>
+    <SetPenColor r="255" g="0" b="0" width="4"/>
+    <Sleep msec="100"/>
+    <ForceSuccess>
+        <Timeout msec="3000">
+        <RotateTurtle theta="{escape_theta}"/>
+        </Timeout>
+    </ForceSuccess>
+    </Sequence>
+</Fallback>
 ```
+Kode ini merupakan prioritas yang ketiga, dimana pada misi atau fitur ini menggunakan fitur fallback, artinya, kode akan melakukan pengecekan terlebih dahulu pada kondisi atau branch yang A, apabila A mengirimkan output berupa false, maka akan dilanjutkan pada pengecekan yang kedua. Berbeda dengan reactivefallback, pada setiap ticknya fallback tidak akan melakukan pengecekan ulang, dan akan melanjutkan proses yang sedang running, dan membiarkan kondisi atau kode yang sebelumnya. Kemudiann, digunakan reactivesequence pada branch 1 agar tetap dilakukan pengecekan ulang apakah turtle berada pada jalur yang aman atau tidak keluar dari batas margin. Apabila turtle berada pada jalur yang aman, maka turtle akan bergerak dengan kecepatan 5.0 selama 0,2 detik dengan color pen berwarna hijau. Lalu pada branch yang kedua ini, berfungsi apabila turtle sudah mencapai ujung margin atau sudah mentok (jalur tidak aman), nantnya turtle akan berotasi 90 derajat berlawanan arah jarum jam. Saat berotasi kecepatan turtle di set menjadi 0.0 dan diberikan jeda 0,1 detik lalu turtle akan berotasi atau berputar maksimal 3 detik. 
 
-*(Dengan `--symlink-install`, perubahan pada file XML di `trees/` dapat langsung dijalankan ulang tanpa compile ulang.)*
-
-**4. Groot2** - [Download](https://www.behaviortree.dev/groot/)
-
-## Menjalankan Tutorial (`turtlesim_bt_tutorial`)
-
-### Step 1 — Dasar BehaviorTree.CPP (`basic_bt`)
-
-Menggunakan contoh resmi pertama dari dokumentasi BehaviorTree.CPP (`Your first Behavior Tree`) tanpa ROS/Turtlesim. Tree menjalankan `<Sequence>` dari `CheckBattery` -> `OpenGripper` -> `ApproachObject` -> `CloseGripper`:
-
-```bash
-source install/setup.bash
-ros2 run turtlesim_bt_tutorial basic_bt
-```
-
-Output yang diharapkan:
-
-```text
-[ Battery: OK ]
-GripperInterface::open
-ApproachObject: approach_object
-GripperInterface::close
-```
-
-### Step 2 — Turtlesim Geofence Patrol & Recovery (`turtle_bt`)
-
-Satu file `src/turtle_bt.cpp` yang memetakan keempat primitif komunikasi ROS 2 pada `turtlesim` ke wrapper `BehaviorTree.ROS2`:
-
-| Interface Turtlesim | Tipe ROS 2 | Wrapper `BehaviorTree.ROS2` | Peran di Misi |
-| --- | --- | --- | --- |
-| `/turtle1/pose` | Topic (`turtlesim/msg/Pose`) | `RosTopicSubNode` (`CheckInsideBounds`) | Memeriksa batas geofence dan menulis `{escape_theta}` ke Blackboard |
-| `/turtle1/cmd_vel` | Topic (`geometry_msgs/msg/Twist`) | `RosTopicPubNode` (`DriveForward`) | Mengirim perintah kecepatan maju |
-| `/turtle1/set_pen` | Service (`turtlesim/srv/SetPen`) | `RosServiceNode` (`SetPenColor`) | Mengubah warna pena (Hijau = patroli, Merah = recovery) |
-| `/turtle1/rotate_absolute` | Action (`turtlesim/action/RotateAbsolute`) | `RosActionNode` (`RotateTurtle`) | Memutar turtle secara asinkron menuju `{escape_theta}` (`RUNNING`) |
-
-Jalankan di 2 terminal terpisah (setelah `source install/setup.bash`):
-
-```bash
-# Terminal 1 — Jalankan simulator turtlesim
-ros2 run turtlesim turtlesim_node
-
-# Terminal 2 — Jalankan Behavior Tree
-source install/setup.bash
-ros2 run turtlesim_bt_tutorial turtle_bt
-```
-
-Turtle akan langsung menggambar jejak hijau menuju tepi geofence (`margin="2.0"`), berhenti rapi di setiap sudut, berputar 90° berlawanan arah jarum jam memakai action `/turtle1/rotate_absolute`, dan menelusuri patroli persegi secara terus-menerus. Jika turtle diteleport keluar batas geofence, `BoundaryRecovery` otomatis memutarnya kembali masuk ke area aman.
-
-Untuk memantau tree dan nilai Blackboard (`{escape_theta}`) secara langsung di **Groot2**, buka mode **Monitor** lalu hubungkan ke `localhost` port `1667`.
-
-### Latihan Singkat
-
-1. **Uji Preemption Reaktif (Tanpa Mengubah Kode):** Saat turtle sedang berpatroli di tengah arena, teleport turtle ke dekat dinding dari terminal ketiga:
-   ```bash
-   ros2 service call /turtle1/teleport_absolute turtlesim/srv/TeleportAbsolute "{x: 10.2, y: 5.5, theta: 0.0}"
-   ```
-   Amati mengapa `SafePatrol` langsung dibatalkan sebelum `<Sleep msec="200"/>` selesai (`ReactiveSequence` men-tick ulang kondisi `CheckInsideBounds` setiap siklus).
-2. **Tantangan XML-Only (Decorator):** Bungkus `<RotateTurtle>` dengan `<Timeout msec="500">` di `trees/patrol_tree.xml`, lalu jalankan ulang *tanpa* `colcon build` untuk melihat `Timeout` meng-cancel action goal yang sedang berjalan.
-3. **Tambah Node Kondisi Baru:** Buat node `RosTopicSubNode<std_msgs::msg::Bool>` baru untuk topic `/emergency_stop`, lalu letakkan di atas `Fallback` dalam `ReactiveSequence` agar `true` langsung menghentikan gerakan dan membatalkan rotasi aktif.
-
-## Referensi Konsep
-
-Apa itu Behavior Tree? Behavior Tree merupakan sebuah struktur yang berbentuk *tree*, yang berisi banyak *node* yang melakukan kontrol terhadap eksekusi task-task, atau dalam kasus kita, eksekusi sebuah *action*.
-
-- https://www.behaviortree.dev/docs/category/tutorials-basic
-- https://www.behaviortree.dev/docs/category/tutorials-advanced
-- https://www.behaviortree.dev/docs/category/nodes-library
-
-## Tugas: Simulasi Misi AUV (Safe Patrol & Return-to-Home)
-
-### Deskripsi Misi
-
-Pada wahana AUV Banyubramanta, Behavior Tree tidak hanya digunakan untuk menjalankan misi utama, tetapi juga untuk menjaga keselamatan wahana (*safety gating*) ketika terjadi kondisi darurat atau daya baterai menipis.
-
-Berdasarkan referensi `turtlesim_bt_tutorial`, rancang dan implementasikan Behavior Tree untuk mensimulasikan misi AUV sederhana di Turtlesim dengan urutan prioritas sebagai berikut (dari prioritas tertinggi ke terendah):
-
-1. **Emergency Stop (Kill-Switch)** — Menghentikan seluruh gerakan secara instan saat sinyal darurat aktif.
-2. **Low Battery & Return-to-Home (RTH)** — Menghentikan patroli dan membawa wahana kembali ke titik asal `(5.5, 5.5)` saat baterai kritis.
-3. **Geofence Recovery & Patrol** — Menjalankan patroli di dalam batas arena serta berbalik arah otomatis jika mendekati atau keluar dari batas geofence.
-
----
-
-### Spesifikasi Fungsional
-
-1. **Prioritas 1 — Safety Gating (`/emergency_stop`)**
-   - Buat node `RosTopicSubNode<std_msgs::msg::Bool>` yang memantau topic `/emergency_stop`.
-   - Kondisi default sebelum ada pesan masuk adalah aman (`false`).
-   - Jika menerima `true`, tree harus langsung membatalkan (*preempt*) aksi yang sedang berjalan (termasuk `RotateTurtle`), mengirim kecepatan nol ke `/turtle1/cmd_vel`, dan mengubah warna pena menjadi **kuning** (`r: 255, g: 255, b: 0`).
-   - Jika kembali menerima `false`, wahana otomatis melanjutkan misi sesuai prioritas berikutnya tanpa perlu menjalankan ulang program.
-
-2. **Prioritas 2 — Pemantauan Baterai & Return-to-Home (`/battery_level`)**
-   - Buat node `RosTopicSubNode<std_msgs::msg::Float32>` yang memantau topic `/battery_level` (rentang `0.0` sampai `100.0`, default awal `100.0`).
-   - Jika nilai baterai `<= 20.0`, wahana harus membatalkan misi patroli, mengubah warna pena menjadi **biru** (`r: 0, g: 120, b: 255`), dan bergerak menuju titik *home* `(5.5, 5.5)`.
-   - Arah hadap menuju titik *home* (`{home_theta}`) dihitung dari `/turtle1/pose` dan diteruskan melalui **Blackboard** ke `RotateTurtle`, kemudian wahana bergerak maju hingga jarak terhadap titik *home* `< 0.5` lalu berhenti di tempat (*idle/surfaced*).
-   - Jika `/battery_level` kembali diisi di atas `20.0` (simulasi pengisian daya), wahana kembali ke mode patroli.
-
-3. **Prioritas 3 — Geofence Patrol & Recovery**
-   - Saat tidak ada *emergency stop* dan baterai `> 20.0`, wahana menjalankan patroli di dalam geofence (`margin="2.0"`) dengan pena **hijau**.
-   - Jika menyentuh atau diteleport keluar batas geofence, wahana mengubah pena menjadi **merah** dan melakukan rotasi kembali ke area aman.
-   - Bungkus aksi `RotateTurtle` dengan minimal satu **Decorator** bawaan BehaviorTree.CPP (misalnya `<Timeout>` atau `<RetryUntilSuccessful>`) di dalam file XML.
-
----
-
-### Skenario Pengujian
-
-Saat demo atau verifikasi mandiri, jalankan `turtlesim_node` dan `auv_mission_bt`, lalu uji keempat skenario berikut dari terminal lain:
-
-```bash
-# 1. Uji Geofence Recovery (teleport ke dekat dinding)
-ros2 service call /turtle1/teleport_absolute turtlesim/srv/TeleportAbsolute "{x: 10.2, y: 5.5, theta: 0.0}"
-
-# 2. Uji Low Battery -> Return-to-Home (pena biru, menuju 5.5, 5.5)
-ros2 topic pub --once /battery_level std_msgs/msg/Float32 "{data: 15.0}"
-
-# 3. Uji Emergency Stop saat sedang bergerak/berputar (berhenti instan, pena kuning)
-ros2 topic pub --once /emergency_stop std_msgs/msg/Bool "{data: true}"
-
-# 4. Uji Resume setelah Emergency Stop dilepas & baterai terisi kembali
-ros2 topic pub --once /emergency_stop std_msgs/msg/Bool "{data: false}"
-ros2 topic pub --once /battery_level std_msgs/msg/Float32 "{data: 80.0}"
-```
