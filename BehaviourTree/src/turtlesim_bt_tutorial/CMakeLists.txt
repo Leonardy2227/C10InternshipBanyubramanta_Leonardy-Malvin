@@ -26,8 +26,8 @@ ament_target_dependencies(basic_bt PUBLIC
   behaviortree_cpp
 )
 
-add_executable(turtle_bt src/turtle_bt.cpp)
-ament_target_dependencies(turtle_bt PUBLIC
+add_executable(auv_mission_bt src/auv_mission_bt.cpp)
+ament_target_dependencies(auv_mission_bt PUBLIC
   ament_index_cpp
   behaviortree_cpp
   behaviortree_ros2
@@ -40,7 +40,7 @@ ament_target_dependencies(turtle_bt PUBLIC
 
 install(TARGETS
   basic_bt
-  turtle_bt
+  auv_mission_bt
   DESTINATION lib/${PROJECT_NAME}
 )
 

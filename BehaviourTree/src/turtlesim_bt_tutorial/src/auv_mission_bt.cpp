@@ -344,7 +344,7 @@ private:
 int main(int argc, char** argv)
 {
   rclcpp::init(argc, argv);
-  auto node = std::make_shared<rclcpp::Node>("turtle_bt_runner");
+  auto node = std::make_shared<rclcpp::Node>("auv_mission_bt_runner");
 
   BehaviorTreeFactory factory;
 
