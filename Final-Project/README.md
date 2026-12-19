@@ -74,7 +74,7 @@ Departemen: Teknik Komputer
     ```
 2. Masuk ke dalam folder tersebut, dan masuk ke folder Final_Project
     ```bash
-    cd ~/C10InternshipBanyubramanta_Leonardy-Malvin/Final_Project
+    cd ~/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project
     ```
 3. Buka 2 terminal, lalu jalankan colcon build dan source setup bash di masing masing terminal
     ```bash
