@@ -198,6 +198,21 @@ Disini, saya melakukan training robot untuk mengenali huruf A, QR code, dan pipa
 - Hasil confusion matrix:
 
 ## BEHAVIOR TREE
+Algortima secara garis besar:
+1. Robot akan berputar 90 derajat sambil melakukan docking agar align terhadap pipa
+2. Bergerak mundur (sambil mempertahankan align) sampai mendeteksi adanya qr code dan berhasil decode isi QR code tersebut lalu berhenti 
+3. Berputar 90 derajat ke arah kanan
+4. Setelah berputar, robot akan melihat dan mendeteksi pipa lagi, kemudian robot akan menggeser ke arah kiri/kanan agar sejajar dengan pipa (align)
+5. Lalu robot akan bergerak mundur sampai berhasil mendeteksi qr code
+6. Melakukan docking agar align dengan qr code tersebut
+7. Bergerak maju dan menjepit / mencengkram payload
+8. Robot bergerak ke arah dan berputar ke arah kiri mencari huruf A
+9. Setelah mendeteksi huruf A robot akan berusaha menposisikan dirinya agar huruf A berada dengan skala 40 60 pada layar
+10. Melakukan docking terhadap pipa disamping huruf A agar align dengan pipa tersebut
+11. Bergerak maju secara perlahan hingga pipa tidak terdeteksi lagi
+12. Bergerak maju hingga mentok / sampai di ujung
+13. Bergerak mundur perlahan selama 1 detikan lebih
+14. Melepas payload
 
 ## DOCUMENTATION
 Tampilan Simulasi + Robot ROV:
