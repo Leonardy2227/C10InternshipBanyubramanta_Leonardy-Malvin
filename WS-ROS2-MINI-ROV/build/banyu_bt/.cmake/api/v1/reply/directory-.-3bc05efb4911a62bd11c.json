@@ -81,7 +81,7 @@
 		{
 			"backtrace" : 10,
 			"component" : "Unspecified",
-			"scriptFile" : "/home/leonardy/WS-ROS2-MINI-ROV/build/banyu_bt/ament_cmake_symlink_install/ament_cmake_symlink_install.cmake",
+			"scriptFile" : "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/build/banyu_bt/ament_cmake_symlink_install/ament_cmake_symlink_install.cmake",
 			"type" : "script"
 		}
 	],

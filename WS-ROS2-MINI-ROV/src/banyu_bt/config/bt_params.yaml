@@ -137,7 +137,7 @@ bt_runner:
     qr_dock_target_y: 0.18         # target Y docking QR tahap 4
     bottom_descend_speed: -0.18    # kecepatan turun bila dipakai
     approach_fwd_speed: 0.165      # maju pelan sambil turun ke lantai
-    approach_fwd_s: 3.1           # lama maju sambil turun sebelum tutup capit
+    approach_fwd_s: 3.8           # lama maju sambil turun sebelum tutup capit
     floor_hold_heave: -0.150       # terus tekan pelan ke bawah selama maju & grip (cegah bounce +10 cm ALT_HOLD)
 
     # --- Tahap 5: NaikKeAtas -------------------------------------------

@@ -523,7 +523,7 @@
     </Sequence>
   </BehaviorTree>
 
-  <!-- 6. LepasPayloadDiPipa: putar kiri cari huruf A (40/60 kanan) -> docking pipa (yaw lalu sway) -> maju pelan sampai pipa hilang -> mundur & align 2.5s -> maju lurus mentok tembok -> mundur pelan pas gantungan -> detach & buka capit -->
+  <!-- 6. LepasPayloadDiPipa: putar kiri cari huruf A (40/60 kanan) -> docking pipa 2-tahap mulus (yaw lalu sway + double-check) -> maju pelan sampai pipa hilang -> langsung maju lurus mentok tembok -> mundur pelan pas gantungan -> detach & buka capit -->
   <BehaviorTree ID="LepasPayloadDiPipa">
     <Sequence name="LepasPayloadDiPipaSeq">
       <!-- 6.1 Putar ke kiri sampai huruf A terlihat ~40/60 (lebih di kanan) sambil jaga depth_release -->
@@ -600,28 +600,28 @@
       <Fallback name="KoreksiSwayTipisPipaRelease">
         <ReactiveFallback name="KoreksiSwayTipisGate">
           <PipeAligned name="PipaSwayTipisOK"
-                       align_ratio="0.035"
+                       align_ratio="0.028"
                        target_x="0.0"
                        min_frames="4"
                        hold_frames="2"
                        use_saved_yaw="true"
                        yaw_offset_deg="0.0"
-                       yaw_tolerance_deg="2.0"
-                       max_vel_sway="0.025"/>
+                       yaw_tolerance_deg="1.8"
+                       max_vel_sway="0.022"/>
           <AlignPipe name="GeserTipisPipaRelease"
-                     kp_sway="0.32"
+                     kp_sway="0.25"
                      kp_yaw="0.0"
-                     kd_sway="0.6"
-                     max_vel_sway="0.025"
-                     max_cmd="0.12"
-                     min_cmd="0.080"
-                     deadband="0.02"
-                     lost_frames="35"
+                     kd_sway="0.65"
+                     max_vel_sway="0.022"
+                     max_cmd="0.10"
+                     min_cmd="0.082"
+                     deadband="0.020"
+                     lost_frames="60"
                      target_x="0.0"
                      hold_saved_yaw="true"
                      yaw_offset_deg="0.0"
                      hold_yaw_kp="{pipe_hold_yaw_kp}"
-                     hold_yaw_deadband_deg="1.0"
+                     hold_yaw_deadband_deg="0.8"
                      hold_yaw_min_cmd="{pipe_hold_yaw_min_cmd}"
                      hold_yaw_max_cmd="{pipe_hold_yaw_max_cmd}"
                      hold_depth="true"
@@ -633,9 +633,46 @@
         </ReactiveFallback>
         <AlwaysSuccess name="LanjutBilaSwayTipisHilang"/>
       </Fallback>
-      <Stop name="StopSetelahAlignAwalRelease" hold_s="0.4"/>
+      <Stop name="StopSetelahAlignPipaRelease1" hold_s="1.0"/>
+      <Fallback name="DoubleCheckPipaRelease">
+        <ReactiveFallback name="DoubleCheckPipaReleaseGate">
+          <PipeAligned name="PipaSwayTipisCheck2"
+                       align_ratio="0.028"
+                       target_x="0.0"
+                       min_frames="4"
+                       hold_frames="2"
+                       use_saved_yaw="true"
+                       yaw_offset_deg="0.0"
+                       yaw_tolerance_deg="1.8"
+                       max_vel_sway="0.014"/>
+          <AlignPipe name="GeserTipisPipaReleaseCheck"
+                     kp_sway="0.25"
+                     kp_yaw="0.0"
+                     kd_sway="0.65"
+                     max_vel_sway="0.022"
+                     max_cmd="0.10"
+                     min_cmd="0.082"
+                     deadband="0.020"
+                     lost_frames="60"
+                     target_x="0.0"
+                     hold_saved_yaw="true"
+                     yaw_offset_deg="0.0"
+                     hold_yaw_kp="{pipe_hold_yaw_kp}"
+                     hold_yaw_deadband_deg="0.8"
+                     hold_yaw_min_cmd="{pipe_hold_yaw_min_cmd}"
+                     hold_yaw_max_cmd="{pipe_hold_yaw_max_cmd}"
+                     hold_depth="true"
+                     hold_depth_limit="release"
+                     hold_depth_kp="1.2"
+                     hold_depth_deadband="0.015"
+                     hold_depth_min_cmd="0.085"
+                     hold_depth_max_cmd="0.22"/>
+        </ReactiveFallback>
+        <AlwaysSuccess name="LanjutBilaDoubleCheckPipaHilang"/>
+      </Fallback>
+      <Stop name="StopSetelahAlignAwalRelease" hold_s="0.2"/>
 
-      <!-- 6.3 Maju sangat pelan sambil jaga pipa di tengah sampai pipa tidak terdeteksi lagi (PipeGone) -->
+      <!-- 6.3 Maju sangat pelan sambil jaga pipa di tengah sampai pipa tidak terdeteksi lagi (PipeGone), lalu langsung maju mentok tembok -->
       <Fallback name="MajuPelanSampaiPipaHilangFallback">
         <Timeout msec="40000">
           <ReactiveFallback name="MajuPelanSampaiPipaHilang">
@@ -651,10 +688,10 @@
                   hold_yaw_max_cmd="{pipe_hold_yaw_max_cmd}"
                   align_pipe="true"
                   pipe_target_x="0.0"
-                  pipe_kp_sway="0.32"
-                  pipe_deadband="0.025"
+                  pipe_kp_sway="0.26"
+                  pipe_deadband="0.020"
                   pipe_min_cmd="0.080"
-                  pipe_max_cmd="0.12"
+                  pipe_max_cmd="0.11"
                   hold_depth="true"
                   hold_depth_limit="release"
                   hold_depth_kp="1.2"
@@ -669,100 +706,9 @@
         </Timeout>
         <AlwaysSuccess name="LanjutDariApproachTimeout"/>
       </Fallback>
-      <Stop name="StopSaatPipaHilang" hold_s="0.5"/>
+      <Stop name="StopSaatPipaHilang" hold_s="0.2"/>
 
-      <!-- 6.4 Mundur sedikit sampai pipa terlihat lagi + ekstra 0.7 s -> stop -> align stabil 2.5 s -->
-      <Fallback name="MundurSampaiPipaMunculFallback">
-        <Timeout msec="15000">
-          <ReactiveFallback name="MundurSampaiPipaMuncul">
-            <PipeVisible name="PipaKembaliTerlihat"
-                         min_frames="3"
-                         hold_frames="2"/>
-            <Move name="MundurCariPipaLagi"
-                  surge="-0.10"
-                  hold_yaw="true"
-                  use_saved_yaw="true"
-                  yaw_offset_deg="0.0"
-                  hold_yaw_kp="{pipe_hold_yaw_kp}"
-                  hold_yaw_deadband_deg="0.8"
-                  hold_yaw_min_cmd="{pipe_hold_yaw_min_cmd}"
-                  hold_yaw_max_cmd="{pipe_hold_yaw_max_cmd}"
-                  hold_lateral="true"
-                  lat_kp="2.2"
-                  lat_kd="1.0"
-                  lat_deadband="0.006"
-                  lat_min_cmd="0.085"
-                  lat_max_cmd="0.16"
-                  hold_depth="true"
-                  hold_depth_limit="release"
-                  hold_depth_kp="1.2"
-                  hold_depth_deadband="0.015"
-                  hold_depth_min_cmd="0.085"
-                  hold_depth_max_cmd="0.22"/>
-          </ReactiveFallback>
-        </Timeout>
-        <AlwaysSuccess name="LanjutDariMundurTimeout"/>
-      </Fallback>
-      <Move name="MundurEkstraSetelahPipaMuncul"
-            surge="-0.095"
-            duration_s="0.7"
-            hold_yaw="true"
-            use_saved_yaw="true"
-            yaw_offset_deg="0.0"
-            hold_yaw_kp="{pipe_hold_yaw_kp}"
-            hold_yaw_deadband_deg="0.8"
-            hold_yaw_min_cmd="{pipe_hold_yaw_min_cmd}"
-            hold_yaw_max_cmd="{pipe_hold_yaw_max_cmd}"
-            hold_lateral="true"
-            lat_kp="2.2"
-            lat_kd="1.0"
-            lat_deadband="0.006"
-            lat_min_cmd="0.085"
-            lat_max_cmd="0.16"
-            hold_depth="true"
-            hold_depth_limit="release"
-            hold_depth_kp="1.2"
-            hold_depth_deadband="0.015"
-            hold_depth_min_cmd="0.085"
-            hold_depth_max_cmd="0.22"/>
-      <Stop name="StopSebelumAlignStabil" hold_s="0.6"/>
-      <ReactiveFallback name="AlignStabilSebelumMajuFinal">
-        <PipeAligned name="PipaAlignStabil2_5s"
-                     align_ratio="0.030"
-                     target_x="0.0"
-                     min_frames="5"
-                     hold_frames="0"
-                     use_saved_yaw="true"
-                     yaw_offset_deg="0.0"
-                     yaw_tolerance_deg="1.8"
-                     max_vel_sway="0.020"
-                     min_duration_s="{release_align_duration_s}"/>
-        <AlignPipe name="JagaTengahPipaStabil"
-                   kp_sway="0.30"
-                   kp_yaw="0.0"
-                   kd_sway="0.8"
-                   max_vel_sway="0.018"
-                   max_cmd="0.11"
-                   min_cmd="0.078"
-                   deadband="0.020"
-                   lost_frames="35"
-                   target_x="0.0"
-                   hold_saved_yaw="true"
-                   yaw_offset_deg="0.0"
-                   hold_yaw_kp="{pipe_hold_yaw_kp}"
-                   hold_yaw_deadband_deg="0.8"
-                   hold_yaw_min_cmd="{pipe_hold_yaw_min_cmd}"
-                   hold_yaw_max_cmd="{pipe_hold_yaw_max_cmd}"
-                   hold_depth="true"
-                   hold_depth_limit="release"
-                   hold_depth_kp="1.2"
-                   hold_depth_deadband="0.015"
-                   hold_depth_min_cmd="0.085"
-                   hold_depth_max_cmd="0.22"/>
-      </ReactiveFallback>
-      <Stop name="StopSetelahAlignStabil" hold_s="0.4"/>
-
-      <!-- 6.5 Maju lurus murni (tanpa geser kiri/kanan sengaja, PID lateral/yaw/depth ketat) sampai mentok tembok -->
+      <!-- 6.4 (Mundur ulang dihapus) Maju lurus murni (tanpa geser kiri/kanan sengaja, PID lateral/yaw/depth ketat) sampai mentok tembok -->
       <Fallback name="MajuLurusMentokTembokFallback">
         <Timeout msec="35000">
           <Move name="MajuLurusKeTembok"

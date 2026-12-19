@@ -36,12 +36,18 @@ class LetterDetector(Node):
         self.declare_parameter('conf', 0.5)
         self.declare_parameter('imgsz', 640)
         self.declare_parameter('confirm_count', 2)
+        self.declare_parameter('target_x', 0.20)
+        self.declare_parameter('min_err_x', 0.15)
+        self.declare_parameter('max_err_x', 0.65)
 
         p = self.get_parameter
         self.conf = float(p('conf').value)
         self.imgsz = int(p('imgsz').value)
         self.target = str(p('class_name').value).strip()
         self.confirm_n = max(1, int(p('confirm_count').value))
+        self.target_x = float(p('target_x').value)
+        self.min_err_x = float(p('min_err_x').value)
+        self.max_err_x = float(p('max_err_x').value)
 
         prefix = str(p('topic_prefix').value).rstrip('/')
         self.detection_topic = prefix + '/detection'
@@ -109,10 +115,18 @@ class LetterDetector(Node):
                 if best is None or score > best[0]:
                     best = (score, name, x1, y1, x2, y2)
 
+        line_x_px = max(0, min(w - 1, int(round((1.0 + self.target_x) * (w / 2.0)))))
+        cv2.line(frame, (line_x_px, 0), (line_x_px, h - 1), (0, 255, 0), 2)
+        cv2.putText(
+            frame, '60/40', (min(w - 65, line_x_px + 6), 22),
+            cv2.FONT_HERSHEY_SIMPLEX, 0.55, (0, 255, 0), 2)
+
         if best is not None:
             score, name, x1, y1, x2, y2 = best
             cx = (x1 + x2) / 2.0
             cy = (y1 + y2) / 2.0
+            err_x = (cx - w / 2.0) / (w / 2.0)
+            in_zone = (self.min_err_x <= err_x <= self.max_err_x)
 
             det.data[0] = 1.0
             det.data[1] = float(cx)
@@ -121,9 +135,15 @@ class LetterDetector(Node):
             det.data[4] = float(y2 - y1)
             det.data[7] = score
 
-            cv2.rectangle(frame, (x1, y1), (x2, y2), (0, 255, 0), 2)
-            cv2.putText(frame, f'{name} {score:.2f}', (x1, max(15, y1 - 8)),
-                        cv2.FONT_HERSHEY_SIMPLEX, 0.6, (0, 255, 0), 2)
+            box_color = (0, 255, 0) if in_zone else (0, 165, 255)
+            cx_px = int(round(cx))
+            cy_px = int(round(cy))
+            cv2.rectangle(frame, (x1, y1), (x2, y2), box_color, 2)
+            cv2.circle(frame, (cx_px, cy_px), 4, box_color, -1)
+            cv2.line(frame, (line_x_px, cy_px), (cx_px, cy_px), box_color, 2)
+            tag = f'{name} {score:.2f} err={err_x:+.2f}' + (' OK' if in_zone else '')
+            cv2.putText(frame, tag, (x1, max(15, y1 - 8)),
+                        cv2.FONT_HERSHEY_SIMPLEX, 0.6, box_color, 2)
 
             # Konfirmasi sederhana supaya /letter/result tidak spam.
             if name == self.last_name:
