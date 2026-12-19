@@ -1,0 +1,1120 @@
+<?xml version="1.0"?>
+<!-- Misi otomatis Banyu: Persiapan -> CariDecodeQR -> PutarDanDockingPipa -> PendekatanDanGrip -> NaikKeAtas -> LepasPayloadDiPipa -->
+<root BTCPP_format="4" main_tree_to_execute="MisiAuto">
+
+  <!-- ROOT: jalankan 5 tahap berurutan; jika gagal/timeout masuk SafeStop -->
+  <BehaviorTree ID="MisiAuto">
+    <Fallback name="Root">
+      <Sequence name="MisiUtama">
+        <Timeout msec="{timeout_persiapan_ms}">
+          <SubTree ID="Persiapan" name="Persiapan"/>
+        </Timeout>
+        <Stop name="JedaSetelahPersiapan" hold_s="{stage_pause_s}"/>
+        <Timeout msec="{timeout_caridecodeqr_ms}">
+          <SubTree ID="CariDecodeQR" name="CariDecodeQR"/>
+        </Timeout>
+        <Stop name="JedaSetelahCariDecodeQR" hold_s="{stage_pause_s}"/>
+        <Timeout msec="{timeout_dockingpipa_ms}">
+          <SubTree ID="PutarDanDockingPipa" name="PutarDanDockingPipa"/>
+        </Timeout>
+        <Stop name="JedaSetelahDockingPipa" hold_s="{stage_pause_s}"/>
+        <Timeout msec="{timeout_grip_ms}">
+          <SubTree ID="PendekatanDanGrip" name="PendekatanDanGrip"/>
+        </Timeout>
+        <Stop name="JedaSetelahGrip" hold_s="{stage_pause_s}"/>
+        <Timeout msec="{timeout_naik_ms}">
+          <SubTree ID="NaikKeAtas" name="NaikKeAtas"/>
+        </Timeout>
+        <Stop name="JedaSetelahNaik" hold_s="{stage_pause_s}"/>
+        <Timeout msec="{timeout_release_ms}">
+          <SubTree ID="LepasPayloadDiPipa" name="LepasPayloadDiPipa"/>
+        </Timeout>
+      </Sequence>
+      <SafeStop name="SafeStop"/>
+    </Fallback>
+  </BehaviorTree>
+
+  <!-- 1. PERSIAPAN: pastikan ALT_HOLD, buka gripper, luruskan tilt, putar 90 deg kanan, turun pelan 3 dtk, simpan depth -->
+  <BehaviorTree ID="Persiapan">
+    <Sequence name="PersiapanSeq">
+      <SetFlightMode name="ModeAltHoldAwal" mode="ALT_HOLD"/>
+      <ServoSet name="BukaCapitAwal"
+                angle="{servo_down}"
+                wait_s="{servo_wait_s}"/>
+      <GripperTiltSet name="LuruskanTiltAwal"
+                      angle="{gripper_tilt_straight}"
+                      wait_s="{tilt_wait_s}"/>
+      <Stop name="SettleSebelumPutar1" hold_s="{start_hold_s}"/>
+      <SaveYaw name="SimpanYawAwal"/>
+      <RotateYaw name="Putar90Kanan1"
+                 delta_deg="{rotate_first_deg}"
+                 tolerance_deg="{rotate_tolerance_deg}"
+                 kp="{rotate_kp}"
+                 max_cmd="{rotate_max_cmd}"
+                 min_cmd="{rotate_min_cmd}"/>
+      <Stop name="SettleSetelahPutar1" hold_s="{start_hold_s}"/>
+      <GoToSavedYaw name="LuruskanYawSetelahPutar1"
+                    offset_deg="-90.0"
+                    tolerance_deg="{align_yaw_tolerance_deg}"
+                    kp="{align_yaw_kp}"
+                    max_cmd="{align_yaw_max_cmd}"
+                    min_cmd="{align_yaw_min_cmd}"
+                    settle_frames="{align_yaw_settle_frames}"/>
+      <Stop name="SettleSetelahLurusPutar1" hold_s="0.4"/>
+      <SubTree ID="PastikanAlignPipaAwal" name="PastikanAlignSebelumTurunQR"/>
+      <ReactiveFallback name="TurunKeDepthScanQR">
+        <AtDepthLimit name="SudahDiDepthScanQR"
+                      limit="dock"
+                      tolerance="{bottom_tolerance}"/>
+        <Move name="TurunPelanKeDepthQR"
+              heave="{initial_descend_speed}"
+              hold_yaw="true"
+              use_saved_yaw="true"
+              yaw_offset_deg="-90.0"
+              hold_yaw_kp="{pipe_hold_yaw_kp}"
+              hold_yaw_deadband_deg="{pipe_hold_yaw_deadband_deg}"
+              hold_yaw_min_cmd="{pipe_hold_yaw_min_cmd}"
+              hold_yaw_max_cmd="{pipe_hold_yaw_max_cmd}"
+              align_pipe="true"
+              pipe_target_x="{pipe_target_x}"
+              pipe_kp_sway="{pipe_kp_sway}"
+              pipe_deadband="0.06"
+              pipe_min_cmd="{pipe_min_cmd}"
+              pipe_max_cmd="{pipe_max_cmd}"/>
+      </ReactiveFallback>
+      <Stop name="StopSetelahTurunAwal" hold_s="0.2"/>
+      <SaveDepth name="SimpanDepthAwal"/>
+    </Sequence>
+  </BehaviorTree>
+
+  <!-- 2. CariDecodeQR: mundur pelan sampai QR terlihat -> stop -> cek decode; kalau belum decode: centering -> maju -> turun aman -> mundur lagi -->
+  <BehaviorTree ID="CariDecodeQR">
+    <ReactiveFallback name="DecodeQRAtauCari">
+      <QRDecoded name="QRSudahDecodeLangsung"/>
+      <RetryUntilSuccessful num_attempts="{qr_decode_max_retries}">
+        <Sequence name="CobaCariDanDecodeQR">
+          <SubTree ID="PastikanAlignPipaAwal" name="PastikanAlignSebelumMundurQR"/>
+          <ReactiveFallback name="MundurSampaiQRTerlihat">
+            <QRAligned name="QRTerlihatDiTengahY"
+                       align_ratio="2.0"
+                       target_x="0.0"
+                       target_y="0.0"
+                       align_ratio_y="0.45"
+                       min_frames="2"
+                       hold_frames="2"/>
+            <Move name="MundurCariQR"
+                  surge="{cari_qr_back_speed}"
+                  duration_s="{cari_qr_move_duration_s}"
+                  hold_yaw="true"
+                  use_saved_yaw="true"
+                  yaw_offset_deg="-90.0"
+                  hold_yaw_kp="{pipe_hold_yaw_kp}"
+                  hold_yaw_deadband_deg="{pipe_hold_yaw_deadband_deg}"
+                  hold_yaw_min_cmd="{pipe_hold_yaw_min_cmd}"
+                  hold_yaw_max_cmd="{pipe_hold_yaw_max_cmd}"
+                  align_pipe="true"
+                  pipe_target_x="{pipe_target_x}"
+                  pipe_kp_sway="{pipe_kp_sway}"
+                  pipe_deadband="0.06"
+                  pipe_min_cmd="{pipe_min_cmd}"
+                  pipe_max_cmd="{pipe_max_cmd}"/>
+          </ReactiveFallback>
+          <Stop name="StopSetelahQRTerlihat" hold_s="0.6"/>
+
+          <Fallback name="CekDecodeAtauReposisi">
+            <ReactiveFallback name="TungguDecodeQR">
+              <QRDecoded name="QRSudahDecode"/>
+              <Inverter>
+                <Move name="TahanPosisiDecode"
+                      surge="0.0"
+                      duration_s="{qr_decode_wait_s}"/>
+              </Inverter>
+            </ReactiveFallback>
+            <ReactiveFallback name="CenteringUntukDecode">
+              <QRDecoded name="QRSudahDecodeSaatCentering"/>
+              <Inverter>
+                <Fallback name="TrackQRDecodeTimeoutWrap">
+                  <Timeout msec="3500">
+                    <TrackQR name="TrackQRCariDecode"
+                             kp_sway="0.30"
+                             kp_surge="0.30"
+                             kp_yaw="0.0"
+                             target_x="0.0"
+                             target_y="0.0"
+                             heave="0.0"
+                             max_cmd="0.12"
+                             min_cmd="0.085"
+                             deadband="0.06"
+                             lost_frames="20"
+                             hold_saved_yaw="true"
+                             yaw_offset_deg="-90.0"
+                             hold_yaw_kp="{pipe_hold_yaw_kp}"
+                             hold_yaw_deadband_deg="{pipe_hold_yaw_deadband_deg}"
+                             hold_yaw_min_cmd="{pipe_hold_yaw_min_cmd}"
+                             hold_yaw_max_cmd="{pipe_hold_yaw_max_cmd}"/>
+                  </Timeout>
+                  <AlwaysSuccess name="TrackQRDecodeSelesai"/>
+                </Fallback>
+              </Inverter>
+            </ReactiveFallback>
+            <Sequence name="MajuTurunRetryDecode">
+              <Move name="MajuRetryQR"
+                    surge="{qr_retry_fwd_speed}"
+                    duration_s="{qr_retry_fwd_s}"
+                    hold_yaw="true"
+                    use_saved_yaw="true"
+                    yaw_offset_deg="-90.0"
+                    hold_yaw_kp="{pipe_hold_yaw_kp}"
+                    hold_yaw_deadband_deg="{pipe_hold_yaw_deadband_deg}"
+                    hold_yaw_min_cmd="{pipe_hold_yaw_min_cmd}"
+                    hold_yaw_max_cmd="{pipe_hold_yaw_max_cmd}"
+                    align_pipe="true"
+                    pipe_target_x="{pipe_target_x}"
+                    pipe_kp_sway="{pipe_kp_sway}"
+                    pipe_deadband="0.06"
+                    pipe_min_cmd="{pipe_min_cmd}"
+                    pipe_max_cmd="{pipe_max_cmd}"/>
+              <Stop name="JedaSebelumTurunRetry" hold_s="{start_hold_s}"/>
+              <ReactiveFallback name="TurunRetryBatasAman">
+                <AtDepthLimit name="SudahCukupDalamDecode"
+                              limit="bottom"
+                              tolerance="0.10"/>
+                <Move name="TurunRetryQR"
+                      heave="{qr_retry_down_speed}"
+                      duration_s="{qr_retry_down_s}"
+                      hold_yaw="true"
+                      use_saved_yaw="true"
+                      yaw_offset_deg="-90.0"
+                      hold_yaw_kp="{pipe_hold_yaw_kp}"
+                      hold_yaw_deadband_deg="{pipe_hold_yaw_deadband_deg}"
+                      hold_yaw_min_cmd="{pipe_hold_yaw_min_cmd}"
+                      hold_yaw_max_cmd="{pipe_hold_yaw_max_cmd}"
+                      align_pipe="true"
+                      pipe_target_x="{pipe_target_x}"
+                      pipe_kp_sway="{pipe_kp_sway}"
+                      pipe_deadband="0.06"
+                      pipe_min_cmd="{pipe_min_cmd}"
+                      pipe_max_cmd="{pipe_max_cmd}"/>
+              </ReactiveFallback>
+              <Stop name="StopSetelahReposisiQR" hold_s="{start_hold_s}"/>
+              <AlwaysFailure name="UlangiMundurCariQR"/>
+            </Sequence>
+          </Fallback>
+        </Sequence>
+      </RetryUntilSuccessful>
+    </ReactiveFallback>
+  </BehaviorTree>
+
+  <!-- 3. PutarDanDockingPipa: putar 90 deg kanan lagi -> langsung geser kiri sampai pipa terdeteksi -> docking ke tengah garis vertikal -->
+  <BehaviorTree ID="PutarDanDockingPipa">
+    <Sequence name="PutarDanDockingPipaSeq">
+      <RotateYaw name="Putar90Kanan2"
+                 delta_deg="{rotate_second_deg}"
+                 tolerance_deg="{rotate_tolerance_deg}"
+                 kp="{rotate_kp}"
+                 max_cmd="{rotate_max_cmd}"
+                 min_cmd="{rotate_min_cmd}"/>
+      <Stop name="SettleSetelahPutar2" hold_s="{start_hold_s}"/>
+      <GoToSavedYaw name="LuruskanYawSetelahPutar2"
+                    offset_deg="{dock_yaw_offset_deg}"
+                    tolerance_deg="{align_yaw_tolerance_deg}"
+                    kp="{align_yaw_kp}"
+                    max_cmd="{align_yaw_max_cmd}"
+                    min_cmd="{align_yaw_min_cmd}"
+                    settle_frames="{align_yaw_settle_frames}"/>
+      <Stop name="SettleSetelahLurusYaw" hold_s="0.5"/>
+      <ReactiveFallback name="GeserKiriSampaiPipaTerlihat">
+        <PipeVisible name="PipaTerlihat"
+                     min_frames="{pipe_visible_min_frames}"
+                     hold_frames="{pipe_visible_hold_frames}"/>
+        <Move name="GeserKiriCariPipa"
+              sway="{pipe_search_left_speed}"
+              hold_yaw="true"
+              use_saved_yaw="true"
+              yaw_offset_deg="{dock_yaw_offset_deg}"
+              hold_yaw_kp="{pipe_hold_yaw_kp}"
+              hold_yaw_deadband_deg="{pipe_hold_yaw_deadband_deg}"
+              hold_yaw_min_cmd="{pipe_hold_yaw_min_cmd}"
+              hold_yaw_max_cmd="{pipe_hold_yaw_max_cmd}"/>
+      </ReactiveFallback>
+      <Stop name="StopSetelahPipaTerlihat" hold_s="{start_hold_s}"/>
+      <ReactiveFallback name="DockingTengahPipa">
+        <PipeAligned name="PipaTengahGaris"
+                     align_ratio="{pipe_align_ratio}"
+                     target_x="0.0"
+                     min_frames="{pipe_align_min_frames}"
+                     hold_frames="{pipe_align_hold_frames}"
+                     use_saved_yaw="true"
+                     yaw_offset_deg="{dock_yaw_offset_deg}"
+                     yaw_tolerance_deg="{pipe_align_yaw_tol_deg}"/>
+        <AlignPipe name="GeserKeTengahPipa"
+                   kp_sway="{pipe_kp_sway}"
+                   kp_yaw="{pipe_kp_yaw}"
+                   max_cmd="{pipe_max_cmd}"
+                   min_cmd="{pipe_min_cmd}"
+                   deadband="{pipe_deadband}"
+                   lost_frames="{pipe_lost_frames}"
+                   target_x="0.0"
+                   hold_saved_yaw="true"
+                   yaw_offset_deg="{dock_yaw_offset_deg}"
+                   hold_yaw_kp="{pipe_hold_yaw_kp}"
+                   hold_yaw_deadband_deg="{pipe_hold_yaw_deadband_deg}"
+                   hold_yaw_min_cmd="{pipe_hold_yaw_min_cmd}"
+                   hold_yaw_max_cmd="{pipe_hold_yaw_max_cmd}"/>
+      </ReactiveFallback>
+      <Stop name="StopSetelahDocking1" hold_s="0.6"/>
+      <GoToSavedYaw name="LuruskanYawSetelahDocking1"
+                    offset_deg="{dock_yaw_offset_deg}"
+                    tolerance_deg="{align_yaw_tolerance_deg}"
+                    kp="{align_yaw_kp}"
+                    max_cmd="{align_yaw_max_cmd}"
+                    min_cmd="{align_yaw_min_cmd}"
+                    settle_frames="{align_yaw_settle_frames}"/>
+      <Stop name="SettleSebelumDoubleCheck" hold_s="0.5"/>
+      <ReactiveFallback name="DoubleCheckDockingPipa">
+        <PipeAligned name="PipaTengahGarisCheck2"
+                     align_ratio="{pipe_align_ratio}"
+                     target_x="0.0"
+                     min_frames="{pipe_align_min_frames}"
+                     hold_frames="{pipe_align_hold_frames}"
+                     use_saved_yaw="true"
+                     yaw_offset_deg="{dock_yaw_offset_deg}"
+                     yaw_tolerance_deg="{align_yaw_tolerance_deg}"/>
+        <AlignPipe name="GeserKeTengahPipaCheck2"
+                   kp_sway="{pipe_kp_sway}"
+                   kp_yaw="{pipe_kp_yaw}"
+                   max_cmd="{pipe_max_cmd}"
+                   min_cmd="{pipe_min_cmd}"
+                   deadband="{pipe_deadband}"
+                   lost_frames="{pipe_lost_frames}"
+                   target_x="0.0"
+                   hold_saved_yaw="true"
+                   yaw_offset_deg="{dock_yaw_offset_deg}"
+                   hold_yaw_kp="{pipe_hold_yaw_kp}"
+                   hold_yaw_deadband_deg="{pipe_hold_yaw_deadband_deg}"
+                   hold_yaw_min_cmd="{pipe_hold_yaw_min_cmd}"
+                   hold_yaw_max_cmd="{pipe_hold_yaw_max_cmd}"/>
+      </ReactiveFallback>
+      <Stop name="StopSetelahDoubleCheck" hold_s="0.8"/>
+    </Sequence>
+  </BehaviorTree>
+
+  <!-- 4. PendekatanDanGrip: depth awal -> mundur lurus -> docking QR slowmo -> maju sambil turun & grip (kode lama yang terbukti sukses) -->
+  <BehaviorTree ID="PendekatanDanGrip">
+    <Sequence name="PendekatanDanGripSeq">
+      <GoToSavedDepth name="KembaliKeDepthAwal"
+                      kp="{saved_depth_kp}"
+                      tolerance="{saved_depth_tolerance}"
+                      max_cmd="{saved_depth_max_cmd}"
+                      min_cmd="{saved_depth_min_cmd}"
+                      hold_yaw="true"
+                      use_saved_yaw="true"
+                      yaw_offset_deg="{dock_yaw_offset_deg}"
+                      hold_yaw_kp="{pipe_hold_yaw_kp}"
+                      hold_yaw_deadband_deg="{pipe_hold_yaw_deadband_deg}"
+                      hold_yaw_min_cmd="{pipe_hold_yaw_min_cmd}"
+                      hold_yaw_max_cmd="{pipe_hold_yaw_max_cmd}"/>
+      <Stop name="StopDiDepthAwal" hold_s="0.8"/>
+      <Fallback name="MundurCariQRTahap4Fallback">
+        <Timeout msec="8000">
+          <ReactiveFallback name="MundurSampaiQRTerlihatTahap4">
+            <QRAligned name="QRDiTengahYTahap4"
+                       align_ratio="2.0"
+                       target_x="0.0"
+                       target_y="0.15"
+                       align_ratio_y="0.35"
+                       min_frames="2"
+                       hold_frames="2"/>
+            <Move name="MundurCariQRTahap4"
+                  surge="{approach_back_speed}"
+                  duration_s="0.0"
+                  hold_yaw="true"
+                  use_saved_yaw="true"
+                  yaw_offset_deg="{dock_yaw_offset_deg}"
+                  hold_yaw_kp="{pipe_hold_yaw_kp}"
+                  hold_yaw_deadband_deg="0.8"
+                  hold_yaw_min_cmd="{pipe_hold_yaw_min_cmd}"
+                  hold_yaw_max_cmd="{pipe_hold_yaw_max_cmd}"
+                  hold_lateral="true"/>
+          </ReactiveFallback>
+        </Timeout>
+        <AlwaysSuccess name="LanjutBilaMundurTimeout"/>
+      </Fallback>
+      <Move name="RemSetelahQRTerlihat"
+            surge="0.18"
+            duration_s="0.45"
+            hold_yaw="true"
+            use_saved_yaw="true"
+            yaw_offset_deg="{dock_yaw_offset_deg}"
+            hold_yaw_kp="{pipe_hold_yaw_kp}"
+            hold_yaw_deadband_deg="0.8"
+            hold_yaw_min_cmd="{pipe_hold_yaw_min_cmd}"
+            hold_yaw_max_cmd="{pipe_hold_yaw_max_cmd}"
+            hold_lateral="true"/>
+      <Stop name="StopSetelahMundur" hold_s="0.8"/>
+      <RetryUntilSuccessful num_attempts="2" name="DockingQRTahap4Retry">
+        <Fallback name="DockingQRTahap4">
+          <Timeout msec="28000">
+            <Sequence name="DockingQRSeq">
+              <ReactiveFallback name="AlignQRSebelumGrip">
+                <QRAligned name="QRSiapGrip"
+                           align_ratio="0.028"
+                           align_ratio_y="-1.0"
+                           target_x="0.0"
+                           min_frames="4"
+                           hold_frames="2"
+                           max_vel_sway="0.022"/>
+                <TrackQR name="TrackQRGrip"
+                         kp_sway="0.25"
+                         kd_sway="0.65"
+                         max_vel_sway="0.022"
+                         kp_surge="0.0"
+                         kp_yaw="0.0"
+                         target_x="0.0"
+                         heave="0.0"
+                         max_cmd="0.10"
+                         min_cmd="0.082"
+                         deadband="0.020"
+                         lost_frames="120"
+                         search_on_lost="true"
+                         search_cmd="0.095"
+                         hold_saved_yaw="true"
+                         yaw_offset_deg="{dock_yaw_offset_deg}"
+                         hold_yaw_kp="{pipe_hold_yaw_kp}"
+                         hold_yaw_deadband_deg="0.8"
+                         hold_yaw_min_cmd="{pipe_hold_yaw_min_cmd}"
+                         hold_yaw_max_cmd="{pipe_hold_yaw_max_cmd}"/>
+              </ReactiveFallback>
+              <Stop name="StopSetelahDockQR1" hold_s="1.2"/>
+              <ReactiveFallback name="DoubleCheckQRSebelumGrip">
+                <QRAligned name="QRSiapGripCheck2"
+                           align_ratio="0.028"
+                           align_ratio_y="-1.0"
+                           target_x="0.0"
+                           min_frames="4"
+                           hold_frames="2"
+                           max_vel_sway="0.014"/>
+                <TrackQR name="TrackQRGripCheck"
+                         kp_sway="0.25"
+                         kd_sway="0.65"
+                         max_vel_sway="0.022"
+                         kp_surge="0.0"
+                         kp_yaw="0.0"
+                         target_x="0.0"
+                         heave="0.0"
+                         max_cmd="0.10"
+                         min_cmd="0.082"
+                         deadband="0.020"
+                         lost_frames="120"
+                         search_on_lost="true"
+                         search_cmd="0.095"
+                         hold_saved_yaw="true"
+                         yaw_offset_deg="{dock_yaw_offset_deg}"
+                         hold_yaw_kp="{pipe_hold_yaw_kp}"
+                         hold_yaw_deadband_deg="0.8"
+                         hold_yaw_min_cmd="{pipe_hold_yaw_min_cmd}"
+                         hold_yaw_max_cmd="{pipe_hold_yaw_max_cmd}"/>
+              </ReactiveFallback>
+              <Stop name="StopSetelahDockQR2" hold_s="0.2"/>
+            </Sequence>
+          </Timeout>
+          <Sequence name="RecoveryQRHilangTahap4">
+            <Move name="MajuSedikitCariQR"
+                  surge="0.14"
+                  duration_s="0.6"
+                  hold_yaw="true"
+                  use_saved_yaw="true"
+                  yaw_offset_deg="{dock_yaw_offset_deg}"
+                  hold_yaw_kp="{pipe_hold_yaw_kp}"
+                  hold_yaw_deadband_deg="0.8"
+                  hold_yaw_min_cmd="{pipe_hold_yaw_min_cmd}"
+                  hold_yaw_max_cmd="{pipe_hold_yaw_max_cmd}"/>
+            <Stop name="StopRecoveryQR" hold_s="0.5"/>
+            <AlwaysFailure name="UlangiDockingQR"/>
+          </Sequence>
+        </Fallback>
+      </RetryUntilSuccessful>
+      <Move name="MajuMendekatLevel"
+            surge="{approach_fwd_speed}"
+            heave="0.0"
+            duration_s="0.45"
+            keep_surge_on_exit="true"
+            hold_yaw="true"
+            use_saved_yaw="true"
+            yaw_offset_deg="{dock_yaw_offset_deg}"
+            hold_yaw_kp="{pipe_hold_yaw_kp}"
+            hold_yaw_deadband_deg="0.8"
+            hold_yaw_min_cmd="{pipe_hold_yaw_min_cmd}"
+            hold_yaw_max_cmd="{pipe_hold_yaw_max_cmd}"
+            hold_lateral="true"
+            lat_kp="2.2"
+            lat_kd="1.0"
+            lat_deadband="0.008"
+            lat_min_cmd="0.085"
+            lat_max_cmd="0.16"/>
+      <Fallback name="MajuSampaiDasarFallback">
+        <Timeout msec="6000">
+          <ReactiveFallback name="MajuSampaiDasar">
+            <AtDepthLimit name="SudahSampaiDasarGrip"
+                          limit="bottom"
+                          tolerance="0.02"/>
+            <Move name="MajuPelanTahanLantai"
+                  surge="{approach_fwd_speed}"
+                  heave="{floor_hold_heave}"
+                  duration_s="0.0"
+                  keep_surge_on_exit="true"
+                  keep_heave_on_exit="true"
+                  hold_yaw="true"
+                  use_saved_yaw="true"
+                  yaw_offset_deg="{dock_yaw_offset_deg}"
+                  hold_yaw_kp="{pipe_hold_yaw_kp}"
+                  hold_yaw_deadband_deg="0.8"
+                  hold_yaw_min_cmd="{pipe_hold_yaw_min_cmd}"
+                  hold_yaw_max_cmd="{pipe_hold_yaw_max_cmd}"
+                  hold_lateral="true"
+                  lat_kp="2.2"
+                  lat_kd="1.0"
+                  lat_deadband="0.008"
+                  lat_min_cmd="0.085"
+                  lat_max_cmd="0.16"/>
+          </ReactiveFallback>
+        </Timeout>
+        <AlwaysSuccess name="LanjutBilaSudahMentokDasar"/>
+      </Fallback>
+      <ServoSet name="TutupCapit"
+                angle="{servo_attach}"
+                wait_s="{servo_wait_s}"
+                surge="0.10"
+                heave="{floor_hold_heave}"
+                hold_yaw="true"
+                use_saved_yaw="true"
+                yaw_offset_deg="{dock_yaw_offset_deg}"
+                hold_yaw_kp="{pipe_hold_yaw_kp}"
+                hold_yaw_deadband_deg="0.8"
+                hold_yaw_min_cmd="{pipe_hold_yaw_min_cmd}"
+                hold_yaw_max_cmd="{pipe_hold_yaw_max_cmd}"/>
+      <SuctionAttach name="GripPayload"
+                     wait_s="{attach_wait_s}"
+                     require_confirm="{grip_require_confirm}"
+                     surge="0.10"
+                     heave="{floor_hold_heave}"
+                     hold_yaw="true"
+                     use_saved_yaw="true"
+                     yaw_offset_deg="{dock_yaw_offset_deg}"
+                     hold_yaw_kp="{pipe_hold_yaw_kp}"
+                     hold_yaw_deadband_deg="0.8"
+                     hold_yaw_min_cmd="{pipe_hold_yaw_min_cmd}"
+                     hold_yaw_max_cmd="{pipe_hold_yaw_max_cmd}"/>
+    </Sequence>
+  </BehaviorTree>
+
+  <!-- 5. NaikKeAtas: naik ke permukaan setelah grip -->
+  <BehaviorTree ID="NaikKeAtas">
+    <Sequence name="NaikKeAtasSeq">
+      <ReactiveFallback name="NaikSampaiAtas">
+        <AtDepthLimit name="SudahDiAtas"
+                      limit="top"
+                      tolerance="{bottom_tolerance}"/>
+        <Move name="NaikKePermukaan"
+              heave="{top_ascend_speed}"
+              hold_lateral="true"/>
+      </ReactiveFallback>
+      <Stop name="StopDiAtas" hold_s="{start_hold_s}"/>
+    </Sequence>
+  </BehaviorTree>
+
+  <!-- 6. LepasPayloadDiPipa: putar kiri cari huruf A (40/60 kanan) -> docking pipa 2-tahap mulus (yaw lalu sway + double-check) -> maju pelan sampai pipa hilang -> langsung maju lurus mentok tembok -> mundur pelan pas gantungan -> detach & buka capit -->
+  <BehaviorTree ID="LepasPayloadDiPipa">
+    <Sequence name="LepasPayloadDiPipaSeq">
+      <!-- 6.1 Putar ke kiri sampai huruf A terlihat ~40/60 (lebih di kanan) sambil jaga depth_release -->
+      <ReactiveFallback name="PutarKiriSampaiHurufAKanan">
+        <LetterVisible name="HurufATerlihatKanan"
+                       target="{letter_target}"
+                       min_frames="{letter_min_frames}"
+                       hold_frames="{letter_hold_frames}"
+                       min_err_x="0.15"
+                       max_err_x="0.65"/>
+        <Move name="PutarKiriCariA"
+              yaw="{release_turn_left_speed}"
+              hold_depth="true"
+              hold_depth_limit="release"
+              hold_depth_kp="1.2"
+              hold_depth_deadband="0.015"
+              hold_depth_min_cmd="0.085"
+              hold_depth_max_cmd="0.22"/>
+      </ReactiveFallback>
+      <Stop name="StopSetelahHurufA" hold_s="0.6"/>
+
+      <!-- 6.2 Pastikan pipa terlihat lalu docking pakai YAW saja dulu, luruskan heading, lalu koreksi sway tipis -->
+      <Fallback name="PastikanPipaTerlihatRelease">
+        <PipeVisible name="PipaSudahTerlihatRelease"
+                     min_frames="2"
+                     hold_frames="2"/>
+        <ReactiveFallback name="PutarKiriCariPipaRelease">
+          <PipeVisible name="PipaTerlihatSetelahPutar"
+                       min_frames="2"
+                       hold_frames="2"/>
+          <Move name="PutarKiriCariPipaCmd"
+                yaw="{release_turn_left_speed}"
+                hold_depth="true"
+                hold_depth_limit="release"
+                hold_depth_kp="1.2"
+                hold_depth_deadband="0.015"
+                hold_depth_min_cmd="0.085"
+                hold_depth_max_cmd="0.22"/>
+        </ReactiveFallback>
+      </Fallback>
+      <Fallback name="DockingYawPipaRelease">
+        <ReactiveFallback name="DockingYawPipaReleaseGate">
+          <PipeAligned name="PipaYawAlignedRelease"
+                       align_ratio="0.06"
+                       target_x="0.0"
+                       min_frames="3"
+                       hold_frames="2"/>
+          <AlignPipe name="PutarYawKePipaRelease"
+                     kp_sway="0.0"
+                     kp_yaw="0.45"
+                     max_cmd="0.16"
+                     min_cmd="0.085"
+                     deadband="0.03"
+                     lost_frames="35"
+                     target_x="0.0"
+                     hold_depth="true"
+                     hold_depth_limit="release"
+                     hold_depth_kp="1.2"
+                     hold_depth_deadband="0.015"
+                     hold_depth_min_cmd="0.085"
+                     hold_depth_max_cmd="0.22"/>
+        </ReactiveFallback>
+        <AlwaysSuccess name="LanjutBilaYawPipaHilang"/>
+      </Fallback>
+      <Stop name="StopSetelahDockYaw" hold_s="0.4"/>
+      <GoToSavedYaw name="LuruskanHeadingKeDindingA"
+                    offset_deg="0.0"
+                    tolerance_deg="1.8"
+                    kp="{align_yaw_kp}"
+                    max_cmd="{align_yaw_max_cmd}"
+                    min_cmd="{align_yaw_min_cmd}"
+                    settle_frames="{align_yaw_settle_frames}"/>
+      <Stop name="StopSetelahLurusHeadingA" hold_s="0.4"/>
+      <Fallback name="KoreksiSwayTipisPipaRelease">
+        <ReactiveFallback name="KoreksiSwayTipisGate">
+          <PipeAligned name="PipaSwayTipisOK"
+                       align_ratio="0.028"
+                       target_x="0.0"
+                       min_frames="4"
+                       hold_frames="2"
+                       use_saved_yaw="true"
+                       yaw_offset_deg="0.0"
+                       yaw_tolerance_deg="1.8"
+                       max_vel_sway="0.022"/>
+          <AlignPipe name="GeserTipisPipaRelease"
+                     kp_sway="0.25"
+                     kp_yaw="0.0"
+                     kd_sway="0.65"
+                     max_vel_sway="0.022"
+                     max_cmd="0.10"
+                     min_cmd="0.082"
+                     deadband="0.020"
+                     lost_frames="60"
+                     target_x="0.0"
+                     hold_saved_yaw="true"
+                     yaw_offset_deg="0.0"
+                     hold_yaw_kp="{pipe_hold_yaw_kp}"
+                     hold_yaw_deadband_deg="0.8"
+                     hold_yaw_min_cmd="{pipe_hold_yaw_min_cmd}"
+                     hold_yaw_max_cmd="{pipe_hold_yaw_max_cmd}"
+                     hold_depth="true"
+                     hold_depth_limit="release"
+                     hold_depth_kp="1.2"
+                     hold_depth_deadband="0.015"
+                     hold_depth_min_cmd="0.085"
+                     hold_depth_max_cmd="0.22"/>
+        </ReactiveFallback>
+        <AlwaysSuccess name="LanjutBilaSwayTipisHilang"/>
+      </Fallback>
+      <Stop name="StopSetelahAlignPipaRelease1" hold_s="1.0"/>
+      <Fallback name="DoubleCheckPipaRelease">
+        <ReactiveFallback name="DoubleCheckPipaReleaseGate">
+          <PipeAligned name="PipaSwayTipisCheck2"
+                       align_ratio="0.028"
+                       target_x="0.0"
+                       min_frames="4"
+                       hold_frames="2"
+                       use_saved_yaw="true"
+                       yaw_offset_deg="0.0"
+                       yaw_tolerance_deg="1.8"
+                       max_vel_sway="0.014"/>
+          <AlignPipe name="GeserTipisPipaReleaseCheck"
+                     kp_sway="0.25"
+                     kp_yaw="0.0"
+                     kd_sway="0.65"
+                     max_vel_sway="0.022"
+                     max_cmd="0.10"
+                     min_cmd="0.082"
+                     deadband="0.020"
+                     lost_frames="60"
+                     target_x="0.0"
+                     hold_saved_yaw="true"
+                     yaw_offset_deg="0.0"
+                     hold_yaw_kp="{pipe_hold_yaw_kp}"
+                     hold_yaw_deadband_deg="0.8"
+                     hold_yaw_min_cmd="{pipe_hold_yaw_min_cmd}"
+                     hold_yaw_max_cmd="{pipe_hold_yaw_max_cmd}"
+                     hold_depth="true"
+                     hold_depth_limit="release"
+                     hold_depth_kp="1.2"
+                     hold_depth_deadband="0.015"
+                     hold_depth_min_cmd="0.085"
+                     hold_depth_max_cmd="0.22"/>
+        </ReactiveFallback>
+        <AlwaysSuccess name="LanjutBilaDoubleCheckPipaHilang"/>
+      </Fallback>
+      <Stop name="StopSetelahAlignAwalRelease" hold_s="0.2"/>
+
+      <!-- 6.3 Maju sangat pelan sambil jaga pipa di tengah sampai pipa tidak terdeteksi lagi (PipeGone), lalu langsung maju mentok tembok -->
+      <Fallback name="MajuPelanSampaiPipaHilangFallback">
+        <Timeout msec="40000">
+          <ReactiveFallback name="MajuPelanSampaiPipaHilang">
+            <PipeGone name="PipaSudahHilang" frames="18"/>
+            <Move name="MajuPelanTrackingPipa"
+                  surge="{release_approach_speed}"
+                  hold_yaw="true"
+                  use_saved_yaw="true"
+                  yaw_offset_deg="0.0"
+                  hold_yaw_kp="{pipe_hold_yaw_kp}"
+                  hold_yaw_deadband_deg="0.8"
+                  hold_yaw_min_cmd="{pipe_hold_yaw_min_cmd}"
+                  hold_yaw_max_cmd="{pipe_hold_yaw_max_cmd}"
+                  align_pipe="true"
+                  pipe_target_x="0.0"
+                  pipe_kp_sway="0.26"
+                  pipe_deadband="0.020"
+                  pipe_min_cmd="0.080"
+                  pipe_max_cmd="0.11"
+                  hold_depth="true"
+                  hold_depth_limit="release"
+                  hold_depth_kp="1.2"
+                  hold_depth_deadband="0.015"
+                  hold_depth_min_cmd="0.085"
+                  hold_depth_max_cmd="0.22"
+                  stop_on_stall="true"
+                  stall_vel_thresh="0.015"
+                  stall_duration_s="0.7"
+                  stall_min_elapsed_s="2.0"/>
+          </ReactiveFallback>
+        </Timeout>
+        <AlwaysSuccess name="LanjutDariApproachTimeout"/>
+      </Fallback>
+      <Stop name="StopSaatPipaHilang" hold_s="0.2"/>
+
+      <!-- 6.4 (Mundur ulang dihapus) Maju lurus murni (tanpa geser kiri/kanan sengaja, PID lateral/yaw/depth ketat) sampai mentok tembok -->
+      <Fallback name="MajuLurusMentokTembokFallback">
+        <Timeout msec="35000">
+          <Move name="MajuLurusKeTembok"
+                surge="{release_final_fwd_speed}"
+                duration_s="0.0"
+                hold_yaw="true"
+                use_saved_yaw="true"
+                yaw_offset_deg="0.0"
+                hold_yaw_kp="1.4"
+                hold_yaw_deadband_deg="0.6"
+                hold_yaw_min_cmd="0.085"
+                hold_yaw_max_cmd="0.18"
+                hold_lateral="true"
+                lat_kp="2.5"
+                lat_kd="1.2"
+                lat_deadband="0.004"
+                lat_min_cmd="0.085"
+                lat_max_cmd="0.18"
+                hold_depth="true"
+                hold_depth_limit="release"
+                hold_depth_kp="1.4"
+                hold_depth_deadband="0.012"
+                hold_depth_min_cmd="0.085"
+                hold_depth_max_cmd="0.22"
+                stop_on_stall="true"
+                stall_vel_thresh="0.015"
+                stall_duration_s="0.65"
+                stall_min_elapsed_s="1.2"/>
+        </Timeout>
+        <AlwaysSuccess name="LanjutDariMajuFinalTimeout"/>
+      </Fallback>
+      <Stop name="StopSetelahMentokTembok" hold_s="0.6"/>
+
+      <!-- 6.6 Mundur sangat pelan selama release_back_s agar lubang payload tepat di atas ujung J-hook, lalu detach & buka capit -->
+      <Move name="MundurPasKeGantungan"
+            surge="{release_back_speed}"
+            duration_s="{release_back_s}"
+            hold_yaw="true"
+            use_saved_yaw="true"
+            yaw_offset_deg="0.0"
+            hold_yaw_kp="1.4"
+            hold_yaw_deadband_deg="0.6"
+            hold_yaw_min_cmd="0.085"
+            hold_yaw_max_cmd="0.18"
+            hold_lateral="true"
+            lat_kp="2.5"
+            lat_kd="1.2"
+            lat_deadband="0.004"
+            lat_min_cmd="0.085"
+            lat_max_cmd="0.18"
+            hold_depth="true"
+            hold_depth_limit="release"
+            hold_depth_kp="1.4"
+            hold_depth_deadband="0.012"
+            hold_depth_min_cmd="0.085"
+            hold_depth_max_cmd="0.22"/>
+      <Stop name="StopTepatDiAtasGantungan" hold_s="1.0"/>
+      <SuctionDetach name="LepasPayload"
+                     wait_s="1.2"
+                     open_servo="true"
+                     servo_angle="{servo_down}"/>
+      <Stop name="TungguPayloadJatuhKeHook" hold_s="1.5"/>
+      <Move name="MundurSetelahLepas"
+            surge="-0.12"
+            duration_s="{release_exit_back_s}"
+            hold_yaw="true"
+            use_saved_yaw="true"
+            yaw_offset_deg="0.0"
+            hold_yaw_kp="1.2"
+            hold_yaw_deadband_deg="1.0"
+            hold_yaw_min_cmd="0.085"
+            hold_yaw_max_cmd="0.16"
+            hold_depth="true"
+            hold_depth_limit="release"
+            hold_depth_kp="1.2"
+            hold_depth_deadband="0.015"
+            hold_depth_min_cmd="0.085"
+            hold_depth_max_cmd="0.22"/>
+      <Stop name="StopAkhirMisi" hold_s="1.0"/>
+    </Sequence>
+  </BehaviorTree>
+
+  <!-- Helper SubTree: pastikan pipa sejajar di garis tengah sebelum lanjut langkah berikutnya -->
+  <BehaviorTree ID="PastikanAlignPipaAwal">
+    <Fallback name="PastikanAlignPipaAwalFallback">
+      <Sequence name="PastikanAlignPipaAwalSeq">
+        <ReactiveFallback name="AlignPipaAwalGate">
+          <PipeAligned name="PipaAwalTengahGaris"
+                       align_ratio="0.12"
+                       target_x="{pipe_target_x}"
+                       min_frames="3"
+                       hold_frames="{pipe_align_hold_frames}"
+                       use_saved_yaw="true"
+                       yaw_offset_deg="-90.0"
+                       yaw_tolerance_deg="3.5"/>
+          <AlignPipe name="GeserKeTengahPipaAwal"
+                     kp_sway="{pipe_kp_sway}"
+                     kp_yaw="{pipe_kp_yaw}"
+                     max_cmd="{pipe_max_cmd}"
+                     min_cmd="{pipe_min_cmd}"
+                     deadband="0.06"
+                     lost_frames="{pipe_lost_frames}"
+                     target_x="{pipe_target_x}"
+                     hold_saved_yaw="true"
+                     yaw_offset_deg="-90.0"
+                     hold_yaw_kp="{pipe_hold_yaw_kp}"
+                     hold_yaw_deadband_deg="{pipe_hold_yaw_deadband_deg}"
+                     hold_yaw_min_cmd="{pipe_hold_yaw_min_cmd}"
+                     hold_yaw_max_cmd="{pipe_hold_yaw_max_cmd}"/>
+        </ReactiveFallback>
+        <Stop name="StopSetelahAlignPipaAwal" hold_s="0.2"/>
+      </Sequence>
+      <AlwaysSuccess name="LanjutBilaPipaAwalHilang"/>
+    </Fallback>
+  </BehaviorTree>
+
+  <BehaviorTree ID="PastikanAlignPipaDock">
+    <Fallback name="PastikanAlignPipaDockFallback">
+      <Sequence name="PastikanAlignPipaDockSeq">
+        <ReactiveFallback name="AlignPipaDockGate">
+          <PipeAligned name="PipaDockTengahGaris"
+                       align_ratio="{pipe_align_ratio}"
+                       target_x="0.0"
+                       min_frames="{pipe_align_min_frames}"
+                       hold_frames="{pipe_align_hold_frames}"
+                       use_saved_yaw="true"
+                       yaw_offset_deg="{dock_yaw_offset_deg}"
+                       yaw_tolerance_deg="{pipe_align_yaw_tol_deg}"/>
+          <AlignPipe name="GeserKeTengahPipaDock"
+                     kp_sway="{pipe_kp_sway}"
+                     kp_yaw="{pipe_kp_yaw}"
+                     max_cmd="{pipe_max_cmd}"
+                     min_cmd="{pipe_min_cmd}"
+                     deadband="{pipe_deadband}"
+                     lost_frames="{pipe_lost_frames}"
+                     target_x="0.0"
+                     hold_saved_yaw="true"
+                     yaw_offset_deg="{dock_yaw_offset_deg}"
+                     hold_yaw_kp="{pipe_hold_yaw_kp}"
+                     hold_yaw_deadband_deg="{pipe_hold_yaw_deadband_deg}"
+                     hold_yaw_min_cmd="{pipe_hold_yaw_min_cmd}"
+                     hold_yaw_max_cmd="{pipe_hold_yaw_max_cmd}"/>
+        </ReactiveFallback>
+        <Stop name="StopSetelahAlignPipaDock" hold_s="0.3"/>
+      </Sequence>
+      <AlwaysSuccess name="LanjutBilaPipaDockHilang"/>
+    </Fallback>
+  </BehaviorTree>
+
+  <!-- MODEL NODE untuk Groot2 -->
+  <TreeNodesModel>
+    <Action ID="Move">
+      <input_port name="surge" default="0.0">+ maju, -1..1</input_port>
+      <input_port name="sway" default="0.0">+ kanan, -1..1</input_port>
+      <input_port name="heave" default="0.0">+ naik, -1..1</input_port>
+      <input_port name="yaw" default="0.0">+ kanan, -1..1</input_port>
+      <input_port name="duration_s" default="0.0">&lt;=0: jalan sampai di-halt</input_port>
+      <input_port name="keep_heave_on_exit" default="false">pertahankan heave saat durasi selesai</input_port>
+      <input_port name="keep_surge_on_exit" default="false">pertahankan surge saat durasi selesai</input_port>
+      <input_port name="hold_yaw" default="false">jaga heading IMU tetap lurus</input_port>
+      <input_port name="hold_yaw_kp" default="1.2">gain koreksi yaw saat hold_yaw=true</input_port>
+      <input_port name="use_saved_yaw" default="false">kunci ke savedYaw + yaw_offset_deg</input_port>
+      <input_port name="yaw_offset_deg" default="0.0">offset derajat dari savedYaw</input_port>
+      <input_port name="hold_yaw_deadband_deg" default="1.5">zona mati error yaw (derajat)</input_port>
+      <input_port name="hold_yaw_min_cmd" default="0.09">yaw minimum di atas deadzone RC</input_port>
+      <input_port name="hold_yaw_max_cmd" default="0.25">saturasi koreksi yaw</input_port>
+      <input_port name="hold_lateral" default="false">kunci garis lurus lateral PD lewat pose</input_port>
+      <input_port name="lat_kp" default="1.8">gain P lateral (sway per meter)</input_port>
+      <input_port name="lat_kd" default="0.9">gain D peredam lateral</input_port>
+      <input_port name="lat_deadband" default="0.02">deadband posisi lateral (meter)</input_port>
+      <input_port name="lat_min_cmd" default="0.09">sway minimum di atas deadzone RC</input_port>
+      <input_port name="lat_max_cmd" default="0.25">saturasi sway lateral</input_port>
+      <input_port name="align_pipe" default="false">jaga pipa tetap di garis tengah selama Move</input_port>
+      <input_port name="pipe_target_x" default="0.0">target normalisasi errX pipa (-1..1)</input_port>
+      <input_port name="pipe_kp_sway" default="0.6">gain sway koreksi pipa</input_port>
+      <input_port name="pipe_deadband" default="0.02">deadband error pipa</input_port>
+      <input_port name="pipe_min_cmd" default="0.09">sway minimum koreksi pipa</input_port>
+      <input_port name="pipe_max_cmd" default="0.22">saturasi sway koreksi pipa</input_port>
+      <input_port name="hold_depth" default="false">tahan kedalaman tertutup selama Move</input_port>
+      <input_port name="hold_depth_limit" default="">bottom / dock / top, atau kosong = depth awal</input_port>
+      <input_port name="hold_depth_kp" default="1.2">gain heave tahan kedalaman</input_port>
+      <input_port name="hold_depth_deadband" default="0.015">deadband kedalaman (meter)</input_port>
+      <input_port name="hold_depth_min_cmd" default="0.09">heave minimum tahan kedalaman</input_port>
+      <input_port name="hold_depth_max_cmd" default="0.22">saturasi heave tahan kedalaman</input_port>
+    </Action>
+
+    <Action ID="RotateYaw">
+      <input_port name="delta_deg" default="180.0">+ = kiri/CCW, - = kanan/CW</input_port>
+      <input_port name="tolerance_deg" default="5.0">toleransi berhenti (derajat)</input_port>
+      <input_port name="kp" default="1.5">gain proporsional</input_port>
+      <input_port name="max_cmd" default="0.35">saturasi angular.z</input_port>
+      <input_port name="min_cmd" default="0.0">perintah yaw minimum di atas deadzone RC</input_port>
+    </Action>
+
+    <Action ID="AlignPipe">
+      <input_port name="kp_sway" default="0.7">gain sway dari error_x pipa</input_port>
+      <input_port name="kp_yaw" default="0.0">gain yaw dari error_x pipa</input_port>
+      <input_port name="max_cmd" default="0.30">saturasi perintah</input_port>
+      <input_port name="min_cmd" default="0.09">perintah minimum di atas deadzone RC</input_port>
+      <input_port name="deadband" default="0.03">zona mati error</input_port>
+      <input_port name="lost_frames" default="25">gagal setelah hilang N frame</input_port>
+      <input_port name="target_x" default="0.0">target normalisasi errX pipa (-1..1, -0.20=40/60)</input_port>
+      <input_port name="hold_saved_yaw" default="false">luruskan yaw ke savedYaw + yaw_offset_deg</input_port>
+      <input_port name="yaw_offset_deg" default="180.0">offset derajat dari savedYaw</input_port>
+      <input_port name="hold_yaw_kp" default="1.4">gain pelurusan yaw</input_port>
+      <input_port name="hold_yaw_deadband_deg" default="1.5">zona mati error yaw (derajat)</input_port>
+      <input_port name="hold_yaw_min_cmd" default="0.09">yaw minimum di atas deadzone RC</input_port>
+      <input_port name="hold_yaw_max_cmd" default="0.25">saturasi koreksi yaw</input_port>
+      <input_port name="heave" default="0.0">heave konstan saat align (mis. tahan lantai)</input_port>
+    </Action>
+
+    <Action ID="SaveYaw"/>
+
+    <Action ID="GoToSavedYaw">
+      <input_port name="offset_deg" default="180.0">offset target yaw dari savedYaw (derajat)</input_port>
+      <input_port name="tolerance_deg" default="2.0">toleransi berhenti (derajat)</input_port>
+      <input_port name="kp" default="1.4">gain proporsional yaw</input_port>
+      <input_port name="max_cmd" default="0.25">saturasi angular.z</input_port>
+      <input_port name="min_cmd" default="0.09">perintah yaw minimum di atas deadzone RC</input_port>
+      <input_port name="settle_frames" default="6">jumlah tick berturut-turut dalam toleransi</input_port>
+    </Action>
+
+    <Action ID="TrackQR">
+      <input_port name="kp_sway" default="0.8">gain sway dari error x</input_port>
+      <input_port name="kp_yaw" default="0.4">gain yaw dari error x</input_port>
+      <input_port name="kp_surge" default="0.0">gain surge dari error y</input_port>
+      <input_port name="target_x" default="0.0">target normalisasi errX (-1..1)</input_port>
+      <input_port name="target_y" default="0.0">target normalisasi errY (-1..1)</input_port>
+      <input_port name="heave" default="0.0">heave feed-forward</input_port>
+      <input_port name="max_cmd" default="0.4">saturasi perintah</input_port>
+      <input_port name="min_cmd" default="0.0">perintah minimum surge/sway di atas deadzone RC</input_port>
+      <input_port name="deadband" default="0.03">zona mati error |e| &lt;= deadband -&gt; 0</input_port>
+      <input_port name="lost_frames" default="8">gagal setelah N frame hilang</input_port>
+      <input_port name="stop_at_bottom" default="false">hentikan heave turun di dasar</input_port>
+      <input_port name="hold_saved_yaw" default="false">kunci yaw ke savedYaw + yaw_offset_deg</input_port>
+      <input_port name="yaw_offset_deg" default="180.0">offset derajat dari savedYaw</input_port>
+      <input_port name="hold_yaw_kp" default="0.9">gain pelurusan yaw</input_port>
+      <input_port name="hold_yaw_deadband_deg" default="1.5">zona mati error yaw (derajat)</input_port>
+      <input_port name="hold_yaw_min_cmd" default="0.085">yaw minimum di atas deadzone RC</input_port>
+      <input_port name="hold_yaw_max_cmd" default="0.15">saturasi koreksi yaw</input_port>
+      <input_port name="kd_sway" default="0.0">gain redaman kecepatan geser (pose) untuk mode slowmo</input_port>
+      <input_port name="max_vel_sway" default="0.0">batas kecepatan geser menuju target (m/s, 0=nonaktif)</input_port>
+      <input_port name="search_on_lost" default="false">geser pelan ke arah terakhir QR terlihat saat hilang</input_port>
+      <input_port name="search_cmd" default="0.095">besar perintah sway pencarian saat QR hilang</input_port>
+    </Action>
+
+    <Action ID="ForwardOnLine">
+      <input_port name="surge" default="0.15">kecepatan maju</input_port>
+      <input_port name="kp_sway" default="0.6">gain sway dari error x</input_port>
+      <input_port name="kp_yaw" default="0.3">gain yaw dari error x</input_port>
+      <input_port name="max_cmd" default="0.4">saturasi sway/yaw</input_port>
+    </Action>
+
+    <Action ID="Stop">
+      <input_port name="hold_s" default="0.2">lama menahan nol sebelum sukses</input_port>
+      <input_port name="heave" default="0.0">heave konstan saat berhenti (mis. tahan lantai)</input_port>
+    </Action>
+
+    <Action ID="ServoSet">
+      <input_port name="angle" default="0.0">sudut capit gripper (radian)</input_port>
+      <input_port name="wait_s" default="1.5">tunggu setelah publish</input_port>
+      <input_port name="surge" default="0.0">surge konstan selama tunggu servo</input_port>
+      <input_port name="heave" default="0.0">heave konstan selama tunggu servo</input_port>
+      <input_port name="align_pipe" default="false">jaga pipa di tengah selama tunggu servo</input_port>
+      <input_port name="pipe_target_x" default="0.0">target normalisasi errX pipa (-1..1)</input_port>
+      <input_port name="pipe_kp_sway" default="0.6">gain sway koreksi pipa</input_port>
+      <input_port name="pipe_deadband" default="0.02">deadband error pipa</input_port>
+      <input_port name="pipe_min_cmd" default="0.09">sway minimum koreksi pipa</input_port>
+      <input_port name="pipe_max_cmd" default="0.22">saturasi sway koreksi pipa</input_port>
+      <input_port name="hold_yaw" default="false">jaga heading IMU tetap lurus</input_port>
+      <input_port name="use_saved_yaw" default="false">kunci ke savedYaw + yaw_offset_deg</input_port>
+      <input_port name="yaw_offset_deg" default="180.0">offset derajat dari savedYaw</input_port>
+      <input_port name="hold_yaw_kp" default="1.4">gain koreksi yaw</input_port>
+      <input_port name="hold_yaw_deadband_deg" default="1.5">zona mati error yaw (derajat)</input_port>
+      <input_port name="hold_yaw_min_cmd" default="0.09">yaw minimum di atas deadzone RC</input_port>
+      <input_port name="hold_yaw_max_cmd" default="0.25">saturasi koreksi yaw</input_port>
+      <input_port name="hold_depth" default="false">tahan kedalaman tertutup selama tunggu servo</input_port>
+      <input_port name="hold_depth_limit" default="">bottom / dock / top, atau kosong = depth awal</input_port>
+      <input_port name="hold_depth_kp" default="1.2">gain heave tahan kedalaman</input_port>
+      <input_port name="hold_depth_deadband" default="0.015">deadband kedalaman (meter)</input_port>
+      <input_port name="hold_depth_min_cmd" default="0.09">heave minimum tahan kedalaman</input_port>
+      <input_port name="hold_depth_max_cmd" default="0.22">saturasi heave tahan kedalaman</input_port>
+    </Action>
+
+    <Action ID="GripperTiltSet">
+      <input_port name="angle" default="0.0">sudut tilt gripper (radian, 0=lurus depan)</input_port>
+      <input_port name="wait_s" default="0.5">tunggu setelah publish</input_port>
+    </Action>
+
+    <Action ID="SuctionAttach">
+      <input_port name="wait_s" default="1.0">tunggu setelah kirim attach</input_port>
+      <input_port name="require_confirm" default="false">gagal jika payload belum terkunci</input_port>
+      <input_port name="surge" default="0.0">surge konstan selama tunggu konfirmasi grip</input_port>
+      <input_port name="heave" default="0.0">heave konstan selama tunggu konfirmasi grip</input_port>
+      <input_port name="align_pipe" default="false">jaga pipa di tengah selama tunggu grip</input_port>
+      <input_port name="pipe_target_x" default="0.0">target normalisasi errX pipa (-1..1)</input_port>
+      <input_port name="pipe_kp_sway" default="0.6">gain sway koreksi pipa</input_port>
+      <input_port name="pipe_deadband" default="0.02">deadband error pipa</input_port>
+      <input_port name="pipe_min_cmd" default="0.09">sway minimum koreksi pipa</input_port>
+      <input_port name="pipe_max_cmd" default="0.22">saturasi sway koreksi pipa</input_port>
+      <input_port name="hold_yaw" default="false">jaga heading IMU tetap lurus</input_port>
+      <input_port name="use_saved_yaw" default="false">kunci ke savedYaw + yaw_offset_deg</input_port>
+      <input_port name="yaw_offset_deg" default="180.0">offset derajat dari savedYaw</input_port>
+      <input_port name="hold_yaw_kp" default="1.4">gain koreksi yaw</input_port>
+      <input_port name="hold_yaw_deadband_deg" default="1.5">zona mati error yaw (derajat)</input_port>
+      <input_port name="hold_yaw_min_cmd" default="0.09">yaw minimum di atas deadzone RC</input_port>
+      <input_port name="hold_yaw_max_cmd" default="0.25">saturasi koreksi yaw</input_port>
+      <input_port name="hold_depth" default="false">tahan kedalaman tertutup selama tunggu grip</input_port>
+      <input_port name="hold_depth_limit" default="">bottom / dock / top, atau kosong = depth awal</input_port>
+      <input_port name="hold_depth_kp" default="1.2">gain heave tahan kedalaman</input_port>
+      <input_port name="hold_depth_deadband" default="0.015">deadband kedalaman (meter)</input_port>
+      <input_port name="hold_depth_min_cmd" default="0.09">heave minimum tahan kedalaman</input_port>
+      <input_port name="hold_depth_max_cmd" default="0.22">saturasi heave tahan kedalaman</input_port>
+    </Action>
+
+    <Action ID="SetFlightMode">
+      <input_port name="mode" default="ALT_HOLD">mode ArduSub (MANUAL/STABILIZE/ALT_HOLD)</input_port>
+      <input_port name="timeout_s" default="3.0">batas tunggu respon /mavros/set_mode</input_port>
+    </Action>
+
+    <Action ID="SafeStop"/>
+
+    <Action ID="SaveDepth"/>
+
+    <Action ID="GoToSavedDepth">
+      <input_port name="kp" default="0.8">gain depth</input_port>
+      <input_port name="tolerance" default="0.04">toleransi (meter)</input_port>
+      <input_port name="max_cmd" default="0.35">saturasi heave</input_port>
+      <input_port name="min_cmd" default="0.15">heave minimum</input_port>
+      <input_port name="align_pipe" default="false">jaga pipa di tengah selama turun</input_port>
+      <input_port name="pipe_target_x" default="0.0">target normalisasi errX pipa (-1..1)</input_port>
+      <input_port name="pipe_kp_sway" default="0.6">gain sway koreksi pipa</input_port>
+      <input_port name="pipe_deadband" default="0.02">deadband error pipa</input_port>
+      <input_port name="pipe_min_cmd" default="0.09">sway minimum koreksi pipa</input_port>
+      <input_port name="pipe_max_cmd" default="0.22">saturasi sway koreksi pipa</input_port>
+      <input_port name="hold_yaw" default="false">jaga heading IMU tetap lurus</input_port>
+      <input_port name="use_saved_yaw" default="false">kunci ke savedYaw + yaw_offset_deg</input_port>
+      <input_port name="yaw_offset_deg" default="180.0">offset derajat dari savedYaw</input_port>
+      <input_port name="hold_yaw_kp" default="1.4">gain koreksi yaw</input_port>
+      <input_port name="hold_yaw_deadband_deg" default="1.5">zona mati error yaw (derajat)</input_port>
+      <input_port name="hold_yaw_min_cmd" default="0.09">yaw minimum di atas deadzone RC</input_port>
+      <input_port name="hold_yaw_max_cmd" default="0.25">saturasi koreksi yaw</input_port>
+      <input_port name="heave" default="0.0">heave konstan saat align (mis. tahan lantai)</input_port>
+    </Action>
+
+    <Action ID="AscendBy">
+      <input_port name="delta_m" default="0.1">+ naik (meter)</input_port>
+      <input_port name="kp" default="0.8">gain depth</input_port>
+      <input_port name="tolerance" default="0.03">toleransi (meter)</input_port>
+      <input_port name="max_cmd" default="0.35">saturasi heave</input_port>
+      <input_port name="min_cmd" default="0.15">heave minimum (di atas deadzone RC)</input_port>
+    </Action>
+
+    <Condition ID="QRVisible">
+      <input_port name="min_frames" default="3">frame visible berturut-turut</input_port>
+      <input_port name="hold_frames" default="2">tahan true setelah hilang</input_port>
+    </Condition>
+
+    <Condition ID="QRDecoded"/>
+
+    <Condition ID="QRCloseEnough">
+      <input_port name="margin_px" default="40">margin tepi gambar (piksel)</input_port>
+      <input_port name="close_ratio" default="0.35">rasio lebar box / frame</input_port>
+      <input_port name="min_frames" default="3">frame visible berturut-turut</input_port>
+    </Condition>
+
+    <Condition ID="QRAligned">
+      <input_port name="align_ratio" default="0.12">|errX - target_x| dianggap tengah</input_port>
+      <input_port name="align_ratio_y" default="-1.0">|errY - target_y| dianggap tengah (&lt;=0: abaikan Y)</input_port>
+      <input_port name="target_x" default="0.0">target normalisasi errX</input_port>
+      <input_port name="target_y" default="0.0">target normalisasi errY</input_port>
+      <input_port name="min_frames" default="3">frame sejajar berturut-turut</input_port>
+      <input_port name="hold_frames" default="2">tahan true setelah bergeser</input_port>
+      <input_port name="max_vel_sway" default="0.0">batas kecepatan lateral saat aligned (m/s, &lt;=0: abaikan)</input_port>
+      <input_port name="min_duration_s" default="0.0">durasi kontinu harus tetap sejajar sebelum SUCCESS (detik, &lt;=0: abaikan)</input_port>
+    </Condition>
+
+    <Condition ID="QRGone">
+      <input_port name="frames" default="5">frame hilang berturut-turut</input_port>
+    </Condition>
+
+    <Condition ID="LetterVisible">
+      <input_port name="min_frames" default="3">frame visible berturut-turut</input_port>
+      <input_port name="hold_frames" default="2">tahan true setelah hilang</input_port>
+      <input_port name="target" default="A">nama kelas yang diharapkan</input_port>
+    </Condition>
+
+    <Condition ID="PipeVisible">
+      <input_port name="min_frames" default="3">frame pipa terlihat berturut-turut</input_port>
+      <input_port name="hold_frames" default="2">tahan true setelah hilang</input_port>
+    </Condition>
+
+    <Condition ID="PipeAligned">
+      <input_port name="align_ratio" default="0.08">|errX| pipa dianggap tengah garis vertikal</input_port>
+      <input_port name="target_x" default="0.0">target normalisasi errX pipa (-1..1, -0.20=40/60)</input_port>
+      <input_port name="min_frames" default="4">frame sejajar berturut-turut</input_port>
+      <input_port name="hold_frames" default="2">tahan true setelah bergeser</input_port>
+      <input_port name="use_saved_yaw" default="false">cek juga heading lurus terhadap savedYaw</input_port>
+      <input_port name="yaw_offset_deg" default="180.0">offset target yaw dari savedYaw (derajat)</input_port>
+      <input_port name="yaw_tolerance_deg" default="-1.0">toleransi yaw (derajat, &lt;=0: abaikan yaw)</input_port>
+    </Condition>
+
+    <Condition ID="AtDepthLimit">
+      <input_port name="limit" default="bottom">bottom / dock / top</input_port>
+      <input_port name="tolerance" default="0.0">toleransi tambahan (meter)</input_port>
+    </Condition>
+  </TreeNodesModel>
+
+</root>

@@ -1,0 +1,2 @@
+/usr/bin/ar qc libbanyu_bt_nodes.a CMakeFiles/banyu_bt_nodes.dir/src/mission_context.cpp.o CMakeFiles/banyu_bt_nodes.dir/src/motion_nodes.cpp.o CMakeFiles/banyu_bt_nodes.dir/src/vision_nodes.cpp.o CMakeFiles/banyu_bt_nodes.dir/src/servo_nodes.cpp.o CMakeFiles/banyu_bt_nodes.dir/src/depth_nodes.cpp.o
+/usr/bin/ranlib libbanyu_bt_nodes.a

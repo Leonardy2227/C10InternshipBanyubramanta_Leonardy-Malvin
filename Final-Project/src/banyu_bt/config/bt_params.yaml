@@ -1,0 +1,199 @@
+# Parameter banyu_bt (dimuat oleh bt_runner, qr_detector, letter_detector, dan pipe_detector).
+# Perintah gerak ternormalisasi -1.0..1.0: +surge=maju, +sway=kanan, +heave=naik, +yaw=kanan.
+
+bt_runner:
+  ros__parameters:
+    # --- Runtime -------------------------------------------------------
+    tick_hz: 20.0
+    groot2_port: 1667
+    auto_start_delay_s: 0.5        # jeda singkat setelah AUTO & arm siap
+    tree_id: "MisiAuto"
+    tree_file: ""                  # kosong = pakai share/banyu_bt/trees/misi_auto.xml
+    mode_topic: "/mode"
+    status_topic: "/bt/status"
+    mode_auto_values: ["AUTO", "AUTONOMOUS"]
+    require_armed: true            # tunggu /mavros/state armed=true sebelum tick
+    mavros_state_topic: "/mavros/state"
+
+    # --- Topik & service -----------------------------------------------
+    cmd_vel_topic: "/bt/cmd_vel"
+    qr_detection_topic: "/qr/detection"
+    qr_result_topic: "/qr/result"
+    letter_detection_topic: "/letter/detection"
+    pipe_detection_topic: "/pipe/detection"
+    servo_topic: "/model/vaquita/servo_cmd"
+    gripper_tilt_topic: "/model/vaquita/gripper_tilt_cmd"
+    suction_attach_topic: "/model/vaquita/suction_attach"
+    suction_detach_topic: "/model/vaquita/suction_detach"
+    gripper_attached_topic: "/model/vaquita/gripper_attached"
+    set_mode_service: "/mavros/set_mode"
+    imu_topic: "/mavros/imu/data"
+    depth_topic: "/mavros/global_position/rel_alt"
+    vehicle_pose_topic: "/model/vaquita/pose"
+
+    # --- Gripper capit 2 jari (+0.50=buka, -0.28=tutup) & tilt ----------
+    servo_backend: "gazebo"
+    servo_safe: 0.50               # posisi buka aman
+    servo_down: 0.50               # buka capit lebar saat Persiapan
+    servo_attach: -0.28            # tutup 2 jari capit menjepit payload
+    servo_wait_s: 1.0
+    gripper_tilt_straight: 0.0     # 0.0 rad = lurus depan
+    tilt_wait_s: 0.5
+    attach_wait_s: 1.5
+    grip_require_confirm: true     # true = gagal SafeStop bila /model/vaquita/gripper_attached=false
+
+    # --- Batas kedalaman (rel_alt, negatif = lebih dalam) --------------
+    depth_dock: -0.47
+    depth_bottom: -0.70
+    depth_top: -0.10
+    depth_release: -0.04
+    bottom_tolerance: 0.02
+
+    # --- Kalibrasi arah kamera -----------------------------------------
+    qr_surge_sign: -1.0
+    qr_sway_sign: 1.0
+    qr_yaw_sign: 1.0
+    pipe_sway_sign: 1.0
+    pipe_yaw_sign: 1.0
+
+    # --- Timeout tiap tahap (ms) ---------------------------------------
+    timeout_persiapan_ms: 60000
+    timeout_caridecodeqr_ms: 120000
+    timeout_dockingpipa_ms: 120000
+    timeout_grip_ms: 120000
+    timeout_naik_ms: 90000
+    timeout_release_ms: 180000
+
+    # --- Tahap 1: Persiapan --------------------------------------------
+    start_hold_s: 1.5              # jeda singkat antar gerakan di dalam satu tahap (detik)
+    stage_pause_s: 1.5             # jeda antar tahap utama misi (detik)
+    rotate_first_deg: -80        # putar ~90 derajat ke kanan
+    rotate_tolerance_deg: 5.0
+    rotate_kp: 1.3
+    rotate_max_cmd: 0.38
+    rotate_min_cmd: 0.10
+    initial_descend_speed: -0.19   # turun pelan ke bawah
+    initial_descend_s: 3.0         # selama 3 detik
+
+    # --- Tahap 2: CariDecodeQR -----------------------------------------
+    cari_qr_back_speed: -0.10      # mundur pelan sampai QR terdeteksi
+    cari_qr_move_duration_s: 7.5
+    qr_visible_min_frames: 3
+    qr_visible_hold_frames: 2
+    qr_decode_max_retries: 4
+    qr_decode_wait_s: 2.5
+    qr_retry_fwd_speed: 0.14       # kalau belum decode: maju -> turun -> mundur lagi
+    qr_retry_fwd_s: 1.4
+    qr_retry_down_speed: -0.18
+    qr_retry_down_s: 0.5
+    qr_align_ratio: 0.12
+    qr_align_ratio_y: 0.12
+    qr_align_min_frames: 4
+    qr_align_hold_frames: 2
+    track_kp_sway: 0.55
+    track_kp_surge: 0.55
+    track_kp_yaw: 0.0
+    track_max_cmd: 0.22
+    track_min_cmd: 0.09
+    track_deadband: 0.04
+    track_lost_frames: 30
+
+    # --- Tahap 3: PutarDanDockingPipa ----------------------------------
+    rotate_second_deg: -80.5       # putar 90 derajat ke kanan lagi
+    pipe_ascend_speed: 0.18        # naik ke atas dulu
+    pipe_search_left_speed: -0.16  # lalu geser ke kiri sampai pipa terdeteksi
+    pipe_visible_min_frames: 3
+    pipe_visible_hold_frames: 2
+    pipe_align_ratio: 0.03         # pipa berada di garis target (|errX - target| <= 3%)
+    pipe_target_x: 0.0             # 0.0 = persis tengah 50/50 layar
+    pipe_align_min_frames: 4
+    pipe_align_hold_frames: 2
+    pipe_kp_sway: 0.30
+    pipe_kp_yaw: 0.0
+    pipe_max_cmd: 0.12
+    pipe_min_cmd: 0.085
+    pipe_deadband: 0.02            # selalu < pipe_align_ratio agar tidak deadlock
+    pipe_lost_frames: 25
+    dock_yaw_offset_deg: 180.0     # lurus hadap dinding pipa = 180 deg dari heading awal
+    align_yaw_tolerance_deg: 1.8   # toleransi luruskan yaw setelah putar 2 & docking (derajat)
+    align_yaw_kp: 1.0
+    align_yaw_max_cmd: 0.16
+    align_yaw_min_cmd: 0.085
+    align_yaw_settle_frames: 8     # 8 tick @ 20 Hz = 0.4 s diam lurus sebelum lanjut
+    pipe_align_yaw_tol_deg: 2.0    # syarat lurus yaw saat PipeAligned (derajat)
+    pipe_hold_yaw_kp: 0.9          # gain jaga/luruskan yaw saat geser kiri & docking
+    pipe_hold_yaw_deadband_deg: 1.5
+    pipe_hold_yaw_min_cmd: 0.085
+    pipe_hold_yaw_max_cmd: 0.15
+
+    # --- Tahap 4: PendekatanDanGrip ------------------------------------
+    saved_depth_kp: 0.8
+    saved_depth_tolerance: 0.015
+    saved_depth_max_cmd: 0.35
+    saved_depth_min_cmd: 0.11
+    approach_back_speed: -0.16     # mundur pelan jaga garis lurus (di atas deadzone 0.075)
+    approach_back_s: 2.65          # durasi mundur cadangan
+    qr_dock_target_x: 0.0          # target X docking QR tahap 4 (0.0 = 50/50 tengah)
+    qr_dock_target_y: 0.18         # target Y docking QR tahap 4
+    bottom_descend_speed: -0.18    # kecepatan turun bila dipakai
+    approach_fwd_speed: 0.165      # maju pelan sambil turun ke lantai
+    approach_fwd_s: 3.8           # lama maju sambil turun sebelum tutup capit
+    floor_hold_heave: -0.150       # terus tekan pelan ke bawah selama maju & grip (cegah bounce +10 cm ALT_HOLD)
+
+    # --- Tahap 5: NaikKeAtas -------------------------------------------
+    top_ascend_speed: 0.20
+
+    # --- Tahap 6: LepasPayloadDiPipa -----------------------------------
+    letter_min_frames: 3
+    letter_hold_frames: 2
+    letter_target: "A"
+    release_turn_left_speed: -0.18
+    release_approach_speed: 0.10
+    release_final_fwd_speed: 0.11
+    release_back_speed: -0.095
+    release_back_s: 1.40
+    release_align_duration_s: 2.5
+    release_exit_back_s: 2.0
+
+qr_detector:
+  ros__parameters:
+    model_path: "/home/leonardy/WS-ROS2-MINI-ROV/training/qr_detection/runs/detect/weights/best.pt"
+    image_topic: "/bottom_camera/image_raw"
+    detection_topic: "/qr/detection"
+    result_topic: "/qr/result"
+    debug_topic: "/qr/debug_image"
+    conf: 0.20
+    align_ratio: 0.028
+    imgsz: 640
+    pad_ratio: 0.25
+    stop_width_ratio: 0.35
+    confirm_count: 2
+    k_yaw: 0.8
+    k_forward: 0.3
+
+letter_detector:
+  ros__parameters:
+    model_path: "/home/leonardy/WS-ROS2-MINI-ROV/training/huruf_detection/runs/detect/weights/best.pt"
+    image_topic: "/front_camera/image_raw"
+    topic_prefix: "/letter"
+    class_name: "A"
+    conf: 0.5
+    imgsz: 640
+
+pipe_detector:
+  ros__parameters:
+    backend: "yolo"
+    model_path: "/home/leonardy/WS-ROS2-MINI-ROV/training/pipe_detection/runs/detect/weights/best.pt"
+    image_topic: "/front_camera/image_raw"
+    topic_prefix: "/pipe"
+    conf: 0.15                     # dataset 36 img menghasilkan conf ~0.18-0.34; naikkan setelah tambah dataset
+    imgsz: 640
+    align_ratio: 0.04
+    target_x: 0.0                  # 0.0 = garis vertikal hijau persis di tengah 50/50 layar
+    polarity: "bright"
+    min_width_px: 3
+    min_height_ratio: 0.15
+    max_width_ratio: 0.15
+    min_aspect: 2.5
+    thresh_c: 14
+    block_size: 151

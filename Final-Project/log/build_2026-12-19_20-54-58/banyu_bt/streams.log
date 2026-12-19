@@ -1,0 +1,38 @@
+[0.023s] Invoking command in '/home/leonardy/WS-ROS2-MINI-ROV/build/banyu_bt': AMENT_PREFIX_PATH=/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_vision:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_vision/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-ardupilot) /usr/bin/cmake --build /home/leonardy/WS-ROS2-MINI-ROV/build/banyu_bt
+[0.195s] [ 12%] [32mBuilding CXX object CMakeFiles/banyu_bt_nodes.dir/src/motion_nodes.cpp.o[0m
+[9.037s] [ 25%] [32m[1mLinking CXX static library libbanyu_bt_nodes.a[0m
+[9.746s] [ 75%] Built target banyu_bt_nodes
+[9.803s] [ 87%] [32m[1mLinking CXX executable bt_runner[0m
+[12.870s] [100%] Built target bt_runner
+[12.896s] Invoked command in '/home/leonardy/WS-ROS2-MINI-ROV/build/banyu_bt' returned '0': AMENT_PREFIX_PATH=/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_vision:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_vision/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-ardupilot) /usr/bin/cmake --build /home/leonardy/WS-ROS2-MINI-ROV/build/banyu_bt
+[12.915s] Invoking command in '/home/leonardy/WS-ROS2-MINI-ROV/build/banyu_bt': AMENT_PREFIX_PATH=/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_vision:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_vision/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-ardupilot) /usr/bin/cmake --install /home/leonardy/WS-ROS2-MINI-ROV/build/banyu_bt
+[12.929s] -- Install configuration: ""
+[12.929s] -- Execute custom install script
+[12.930s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/lib/banyu_bt/bt_runner
+[12.932s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/include/banyu_bt/depth_nodes.hpp
+[12.932s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/include/banyu_bt/mission_context.hpp
+[12.932s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/include/banyu_bt/motion_nodes.hpp
+[12.933s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/include/banyu_bt/servo_nodes.hpp
+[12.933s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/include/banyu_bt/vision_nodes.hpp
+[12.933s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/trees/misi_auto.xml
+[12.933s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/config/bt_params.yaml
+[12.933s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/launch/__pycache__/bt_mission.launch.cpython-312.pyc
+[12.934s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/launch/bt_mission.launch.py
+[12.934s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/ament_index/resource_index/package_run_dependencies/banyu_bt
+[12.934s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/ament_index/resource_index/parent_prefix_path/banyu_bt
+[12.934s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/environment/ament_prefix_path.sh
+[12.934s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/environment/ament_prefix_path.dsv
+[12.934s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/environment/path.sh
+[12.934s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/environment/path.dsv
+[12.935s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/local_setup.bash
+[12.935s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/local_setup.sh
+[12.935s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/local_setup.zsh
+[12.935s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/local_setup.dsv
+[12.935s] -- Symlinking: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/package.dsv
+[12.954s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/ament_index/resource_index/packages/banyu_bt
+[12.954s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/cmake/ament_cmake_export_include_directories-extras.cmake
+[12.955s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/cmake/ament_cmake_export_dependencies-extras.cmake
+[12.955s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/cmake/banyu_btConfig.cmake
+[12.955s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/cmake/banyu_btConfig-version.cmake
+[12.955s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/package.xml
+[12.960s] Invoked command in '/home/leonardy/WS-ROS2-MINI-ROV/build/banyu_bt' returned '0': AMENT_PREFIX_PATH=/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_vision:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_vision/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-ardupilot) /usr/bin/cmake --install /home/leonardy/WS-ROS2-MINI-ROV/build/banyu_bt

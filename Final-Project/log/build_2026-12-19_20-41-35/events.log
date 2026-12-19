@@ -1,0 +1,364 @@
+[0.000000] (-) TimerEvent: {}
+[0.000177] (-) JobUnselected: {'identifier': 'banyu_description'}
+[0.000245] (-) JobUnselected: {'identifier': 'banyu_vision'}
+[0.000290] (banyu_bt) JobQueued: {'identifier': 'banyu_bt', 'dependencies': OrderedDict({'banyu_vision': '/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_vision'})}
+[0.000324] (banyu_bt) JobStarted: {'identifier': 'banyu_bt'}
+[0.013747] (banyu_bt) JobProgress: {'identifier': 'banyu_bt', 'progress': 'cmake'}
+[0.014943] (banyu_bt) JobProgress: {'identifier': 'banyu_bt', 'progress': 'build'}
+[0.014999] (banyu_bt) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/leonardy/WS-ROS2-MINI-ROV/build/banyu_bt'], 'cwd': '/home/leonardy/WS-ROS2-MINI-ROV/build/banyu_bt', 'env': OrderedDict({'GZ_SIM_SYSTEM_PLUGIN_PATH': '/home/leonardy/ardupilot_gazebo/build:/home/leonardy/vrx_ws/install/vrx_gz/lib', 'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'XDG_ACTIVATION_TOKEN': 'gnome-shell/Terminator/3932-0-leonnzz-Laptop_TIME258415', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'BLE_SESSION_ID': '1797659709.039802/5444', 'GZ_SIM_RESOURCE_PATH': '/home/leonardy/ardupilot_gazebo/models:/home/leonardy/ardupilot_gazebo/worlds:/home/leonardy/vrx_ws/install/vrx_gz/share/vrx_gz/models/tmp:/home/leonardy/vrx_ws/install/vrx_gz/share/vrx_gz/models:/home/leonardy/vrx_ws/install/vrx_gz/share/vrx_gz/worlds/2023_phase2:/home/leonardy/vrx_ws/install/vrx_gz/share/vrx_gz/worlds/2023_practice:/home/leonardy/vrx_ws/install/vrx_gz/share/vrx_gz/worlds:/home/leonardy/vrx_ws/install/wamv_description/share/wamv_description/models:/home/leonardy/vrx_ws/install/vrx_gazebo/share/vrx_gazebo/models:/home/leonardy/vrx_ws/install/vrx_gazebo/share/:/opt/ros/jazzy/share', 'USER': 'leonardy', 'ANTIGRAVITY_SOURCE_METADATA': '{"tool":{"conversationId":"beb4f2fc-4a96-4965-b913-70378e5ec815","stepIndex":1014,"toolCall":{"id":"call_5360053768202425429","name":"run_command","argumentsJson":"{\\"CommandLine\\":\\"source /opt/ros/jazzy/setup.bash \\\\u0026\\\\u0026 cd /home/leonardy/WS-ROS2-MINI-ROV \\\\u0026\\\\u0026 MAKEFLAGS=-j4 colcon build --packages-select banyu_bt --symlink-install \\\\u0026\\\\u0026 echo \\\\\\"=== DRYRUN ===\\\\\\" \\\\u0026\\\\u0026 source install/setup.bash \\\\u0026\\\\u0026 timeout 4 ros2 run banyu_bt bt_runner --ros-args --params-file /home/leonardy/WS-ROS2-MINI-ROV/src/banyu_bt/config/bt_params.yaml; echo \\\\\\"DRYRUN_EXIT=$?\\\\\\"\\",\\"NotificationTimeoutSeconds\\":120,\\"WaitMsBeforeAsync\\":10000,\\"toolSummary\\":\\"Build and dry-run banyu_bt\\"}"}},"conversationId":"beb4f2fc-4a96-4965-b913-70378e5ec815","stepIndex":1014,"rootConversationId":"beb4f2fc-4a96-4965-b913-70378e5ec815","contentKind":"CONTENT_KIND_CONVERSATION"}', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'GIT_EDITOR': 'false', 'XDG_SESSION_TYPE': 'x11', 'ANTIGRAVITY_AGENTAPI_EXE': '/home/leonardy/.local/bin/agy.1797659721913081966.old', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/home/leonardy/vrx_ws/install/vrx_gz/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/leonardy', 'OLDPWD': '/home/leonardy', 'DESKTOP_SESSION': 'ubuntu', 'NVM_BIN': '/home/leonardy/.nvm/versions/node/v24.22.0/bin', 'NVM_INC': '/home/leonardy/.nvm/versions/node/v24.22.0/include/node', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/terminator.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'PAGER': 'cat', 'MANAGERPID': '3501', 'MAKEFLAGS': '-j4', 'SYSTEMD_EXEC_PID': '3932', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f', 'ANTIGRAVITY_AGENT': '1', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '5431', 'NVM_DIR': '/home/leonardy/.nvm', '_colcon_cd_root': '/opt/ros/jazzy/', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/leonardy/perception_ws/install:/home/leonardy/vrx_ws/install', 'ROS_DISTRO': 'jazzy', 'ANTIGRAVITY_ROOT_CONVERSATION_ID': 'beb4f2fc-4a96-4965-b913-70378e5ec815', 'LOGNAME': 'leonardy', 'JOURNAL_STREAM': '10:13187', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'leonardy', 'TERM': 'dumb', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ANTIGRAVITY_APP_DATA_DIR': '/home/leonardy/.gemini/antigravity-cli', 'WINDOWPATH': '2', 'ANTIGRAVITY_LS_VERSION': 'cli-1.6.0', 'PATH': '/home/leonardy/.gemini/antigravity-cli/bin:/home/leonardy/.opencode/bin:/home/leonardy/.local/bin:/home/leonardy/.nvm/versions/node/v24.22.0/bin:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/leonardy/.local/bin:/usr/lib/ccache:/home/leonardy/ardupilot/Tools/autotest:/opt/gcc-arm-none-eabi-10-2020-q4-major/bin:/home/leonardy/venv-ardupilot/bin:/home/leonardy/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/leonnzz-Laptop:@/tmp/.ICE-unix/3901,unix/leonnzz-Laptop:/tmp/.ICE-unix/3901', 'INVOCATION_ID': '686d4efc653841b8b9e234d94f1002ef', '_ble_util_fdlist_cloexec': '', 'XDG_MENU_PREFIX': 'gnome-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':1', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'ANTIGRAVITY_CONVERSATION_ID': 'beb4f2fc-4a96-4965-b913-70378e5ec815', 'VIRTUAL_ENV_PROMPT': '(venv-ardupilot)', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_vision:/home/leonardy/perception_ws/install/barunastra_perception:/home/leonardy/vrx_ws/install/vrx_gz:/home/leonardy/vrx_ws/install/wamv_gazebo:/home/leonardy/vrx_ws/install/wamv_description:/home/leonardy/vrx_ws/install/vrx_ros:/home/leonardy/vrx_ws/install/vrx_gazebo:/opt/ros/jazzy', 'ANTIGRAVITY_PROJECT_ID': 'default-cli-project', 'SHELL': '/bin/bash', 'ANTIGRAVITY_LS_ADDRESS': 'localhost:43691', 'TERMINATOR_UUID': 'urn:uuid:f57e15e8-f7ed-45a4-9e7d-dcf4d691f608', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LINENO': '1', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', 'VIRTUAL_ENV': '/home/leonardy/venv-ardupilot', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'GIT_PAGER': 'cat', 'bleopt_connect_tty': '1', 'QT_IM_MODULE': 'ibus', 'ANTIGRAVITY_TRAJECTORY_ID': '7286104b-4afe-4c50-bd12-728f70f913c3', 'PWD': '/home/leonardy/WS-ROS2-MINI-ROV/build/banyu_bt', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'NVM_CD_FLAGS': '', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', '_ble_util_fdvars_export': '', 'PYTHONPATH': '/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_vision/lib/python3.12/site-packages:/home/leonardy/perception_ws/build/barunastra_perception:/home/leonardy/perception_ws/install/barunastra_perception/lib/python3.12/site-packages:/home/leonardy/vrx_ws/install/vrx_gz/lib/python3.12/site-packages:/home/leonardy/vrx_ws/install/vrx_gazebo/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'MANPATH': '/home/leonardy/.nvm/versions/node/v24.22.0/share/man:', 'VTE_VERSION': '7600', 'ANTIGRAVITY_CSRF_TOKEN': '47f7fc51-6f05-4213-bbce-6406bc989273', 'CMAKE_PREFIX_PATH': '/home/leonardy/vrx_ws/install/vrx_gz:/home/leonardy/vrx_ws/install/wamv_gazebo:/home/leonardy/vrx_ws/install/wamv_description:/home/leonardy/vrx_ws/install/vrx_ros:/home/leonardy/vrx_ws/install/vrx_gazebo:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy'}), 'shell': False}
+[0.099343] (-) TimerEvent: {}
+[0.177823] (banyu_bt) StdoutLine: {'line': b'[ 12%] \x1b[32mBuilding CXX object CMakeFiles/banyu_bt_nodes.dir/src/mission_context.cpp.o\x1b[0m\n'}
+[0.179809] (banyu_bt) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/banyu_bt_nodes.dir/src/servo_nodes.cpp.o\x1b[0m\n'}
+[0.179959] (banyu_bt) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/banyu_bt_nodes.dir/src/vision_nodes.cpp.o\x1b[0m\n'}
+[0.180024] (banyu_bt) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/banyu_bt_nodes.dir/src/motion_nodes.cpp.o\x1b[0m\n'}
+[0.199443] (-) TimerEvent: {}
+[0.299708] (-) TimerEvent: {}
+[0.399996] (-) TimerEvent: {}
+[0.500309] (-) TimerEvent: {}
+[0.600658] (-) TimerEvent: {}
+[0.701073] (-) TimerEvent: {}
+[0.801333] (-) TimerEvent: {}
+[0.901634] (-) TimerEvent: {}
+[1.001958] (-) TimerEvent: {}
+[1.102256] (-) TimerEvent: {}
+[1.202585] (-) TimerEvent: {}
+[1.302891] (-) TimerEvent: {}
+[1.403180] (-) TimerEvent: {}
+[1.503467] (-) TimerEvent: {}
+[1.603744] (-) TimerEvent: {}
+[1.704143] (-) TimerEvent: {}
+[1.804506] (-) TimerEvent: {}
+[1.904836] (-) TimerEvent: {}
+[2.005245] (-) TimerEvent: {}
+[2.105734] (-) TimerEvent: {}
+[2.206078] (-) TimerEvent: {}
+[2.306394] (-) TimerEvent: {}
+[2.406704] (-) TimerEvent: {}
+[2.507017] (-) TimerEvent: {}
+[2.607346] (-) TimerEvent: {}
+[2.707664] (-) TimerEvent: {}
+[2.808007] (-) TimerEvent: {}
+[2.908347] (-) TimerEvent: {}
+[3.008700] (-) TimerEvent: {}
+[3.109047] (-) TimerEvent: {}
+[3.209386] (-) TimerEvent: {}
+[3.309726] (-) TimerEvent: {}
+[3.410057] (-) TimerEvent: {}
+[3.510337] (-) TimerEvent: {}
+[3.610663] (-) TimerEvent: {}
+[3.711031] (-) TimerEvent: {}
+[3.811332] (-) TimerEvent: {}
+[3.911623] (-) TimerEvent: {}
+[4.011901] (-) TimerEvent: {}
+[4.112213] (-) TimerEvent: {}
+[4.212589] (-) TimerEvent: {}
+[4.312918] (-) TimerEvent: {}
+[4.413292] (-) TimerEvent: {}
+[4.513588] (-) TimerEvent: {}
+[4.613869] (-) TimerEvent: {}
+[4.714198] (-) TimerEvent: {}
+[4.814496] (-) TimerEvent: {}
+[4.914769] (-) TimerEvent: {}
+[5.015101] (-) TimerEvent: {}
+[5.115583] (-) TimerEvent: {}
+[5.215880] (-) TimerEvent: {}
+[5.316178] (-) TimerEvent: {}
+[5.416503] (-) TimerEvent: {}
+[5.516783] (-) TimerEvent: {}
+[5.566318] (banyu_bt) StdoutLine: {'line': b'[ 62%] \x1b[32mBuilding CXX object CMakeFiles/banyu_bt_nodes.dir/src/depth_nodes.cpp.o\x1b[0m\n'}
+[5.616890] (-) TimerEvent: {}
+[5.717184] (-) TimerEvent: {}
+[5.817485] (-) TimerEvent: {}
+[5.917750] (-) TimerEvent: {}
+[6.018097] (-) TimerEvent: {}
+[6.118413] (-) TimerEvent: {}
+[6.218729] (-) TimerEvent: {}
+[6.319034] (-) TimerEvent: {}
+[6.419373] (-) TimerEvent: {}
+[6.519686] (-) TimerEvent: {}
+[6.620007] (-) TimerEvent: {}
+[6.720324] (-) TimerEvent: {}
+[6.820652] (-) TimerEvent: {}
+[6.920946] (-) TimerEvent: {}
+[7.021214] (-) TimerEvent: {}
+[7.121541] (-) TimerEvent: {}
+[7.221892] (-) TimerEvent: {}
+[7.322249] (-) TimerEvent: {}
+[7.422618] (-) TimerEvent: {}
+[7.522943] (-) TimerEvent: {}
+[7.623251] (-) TimerEvent: {}
+[7.723546] (-) TimerEvent: {}
+[7.823837] (-) TimerEvent: {}
+[7.924140] (-) TimerEvent: {}
+[8.024488] (-) TimerEvent: {}
+[8.124859] (-) TimerEvent: {}
+[8.225163] (-) TimerEvent: {}
+[8.325481] (-) TimerEvent: {}
+[8.425795] (-) TimerEvent: {}
+[8.526089] (-) TimerEvent: {}
+[8.626407] (-) TimerEvent: {}
+[8.726736] (-) TimerEvent: {}
+[8.827047] (-) TimerEvent: {}
+[8.927355] (-) TimerEvent: {}
+[9.027639] (-) TimerEvent: {}
+[9.127969] (-) TimerEvent: {}
+[9.228336] (-) TimerEvent: {}
+[9.328684] (-) TimerEvent: {}
+[9.428970] (-) TimerEvent: {}
+[9.529256] (-) TimerEvent: {}
+[9.629558] (-) TimerEvent: {}
+[9.729873] (-) TimerEvent: {}
+[9.830162] (-) TimerEvent: {}
+[9.930500] (-) TimerEvent: {}
+[10.030763] (-) TimerEvent: {}
+[10.131052] (-) TimerEvent: {}
+[10.231349] (-) TimerEvent: {}
+[10.331664] (-) TimerEvent: {}
+[10.431986] (-) TimerEvent: {}
+[10.532337] (-) TimerEvent: {}
+[10.632606] (-) TimerEvent: {}
+[10.732962] (-) TimerEvent: {}
+[10.833308] (-) TimerEvent: {}
+[10.933674] (-) TimerEvent: {}
+[11.034032] (-) TimerEvent: {}
+[11.134344] (-) TimerEvent: {}
+[11.234649] (-) TimerEvent: {}
+[11.334940] (-) TimerEvent: {}
+[11.435254] (-) TimerEvent: {}
+[11.535606] (-) TimerEvent: {}
+[11.635924] (-) TimerEvent: {}
+[11.736223] (-) TimerEvent: {}
+[11.836669] (-) TimerEvent: {}
+[11.937028] (-) TimerEvent: {}
+[12.037486] (-) TimerEvent: {}
+[12.138186] (-) TimerEvent: {}
+[12.238567] (-) TimerEvent: {}
+[12.338824] (-) TimerEvent: {}
+[12.439103] (-) TimerEvent: {}
+[12.539373] (-) TimerEvent: {}
+[12.640206] (-) TimerEvent: {}
+[12.740488] (-) TimerEvent: {}
+[12.841077] (-) TimerEvent: {}
+[12.941390] (-) TimerEvent: {}
+[13.041692] (-) TimerEvent: {}
+[13.141997] (-) TimerEvent: {}
+[13.242638] (-) TimerEvent: {}
+[13.342908] (-) TimerEvent: {}
+[13.443749] (-) TimerEvent: {}
+[13.544051] (-) TimerEvent: {}
+[13.644328] (-) TimerEvent: {}
+[13.745205] (-) TimerEvent: {}
+[13.845530] (-) TimerEvent: {}
+[13.945819] (-) TimerEvent: {}
+[14.046133] (-) TimerEvent: {}
+[14.146430] (-) TimerEvent: {}
+[14.246719] (-) TimerEvent: {}
+[14.347402] (-) TimerEvent: {}
+[14.448016] (-) TimerEvent: {}
+[14.548329] (-) TimerEvent: {}
+[14.648612] (-) TimerEvent: {}
+[14.748847] (-) TimerEvent: {}
+[14.849077] (-) TimerEvent: {}
+[14.949338] (-) TimerEvent: {}
+[15.049642] (-) TimerEvent: {}
+[15.149956] (-) TimerEvent: {}
+[15.250324] (-) TimerEvent: {}
+[15.350616] (-) TimerEvent: {}
+[15.450918] (-) TimerEvent: {}
+[15.551219] (-) TimerEvent: {}
+[15.651535] (-) TimerEvent: {}
+[15.751824] (-) TimerEvent: {}
+[15.852170] (-) TimerEvent: {}
+[15.952450] (-) TimerEvent: {}
+[16.052701] (-) TimerEvent: {}
+[16.153001] (-) TimerEvent: {}
+[16.253290] (-) TimerEvent: {}
+[16.353527] (-) TimerEvent: {}
+[16.453751] (-) TimerEvent: {}
+[16.554004] (-) TimerEvent: {}
+[16.654325] (-) TimerEvent: {}
+[16.754648] (-) TimerEvent: {}
+[16.854957] (-) TimerEvent: {}
+[16.955259] (-) TimerEvent: {}
+[17.055589] (-) TimerEvent: {}
+[17.155927] (-) TimerEvent: {}
+[17.256249] (-) TimerEvent: {}
+[17.356638] (-) TimerEvent: {}
+[17.456924] (-) TimerEvent: {}
+[17.557205] (-) TimerEvent: {}
+[17.657489] (-) TimerEvent: {}
+[17.757755] (-) TimerEvent: {}
+[17.777157] (banyu_bt) StdoutLine: {'line': b'[ 75%] \x1b[32m\x1b[1mLinking CXX static library libbanyu_bt_nodes.a\x1b[0m\n'}
+[17.857921] (-) TimerEvent: {}
+[17.958251] (-) TimerEvent: {}
+[18.058545] (-) TimerEvent: {}
+[18.158849] (-) TimerEvent: {}
+[18.170316] (banyu_bt) StdoutLine: {'line': b'[ 75%] Built target banyu_bt_nodes\n'}
+[18.210822] (banyu_bt) StdoutLine: {'line': b'[ 87%] \x1b[32mBuilding CXX object CMakeFiles/bt_runner.dir/src/bt_runner.cpp.o\x1b[0m\n'}
+[18.258946] (-) TimerEvent: {}
+[18.359186] (-) TimerEvent: {}
+[18.459447] (-) TimerEvent: {}
+[18.559739] (-) TimerEvent: {}
+[18.660076] (-) TimerEvent: {}
+[18.760392] (-) TimerEvent: {}
+[18.860754] (-) TimerEvent: {}
+[18.961065] (-) TimerEvent: {}
+[19.061342] (-) TimerEvent: {}
+[19.161614] (-) TimerEvent: {}
+[19.261954] (-) TimerEvent: {}
+[19.362230] (-) TimerEvent: {}
+[19.462798] (-) TimerEvent: {}
+[19.563068] (-) TimerEvent: {}
+[19.663431] (-) TimerEvent: {}
+[19.763753] (-) TimerEvent: {}
+[19.864056] (-) TimerEvent: {}
+[19.964321] (-) TimerEvent: {}
+[20.064617] (-) TimerEvent: {}
+[20.164887] (-) TimerEvent: {}
+[20.265207] (-) TimerEvent: {}
+[20.365608] (-) TimerEvent: {}
+[20.465880] (-) TimerEvent: {}
+[20.566131] (-) TimerEvent: {}
+[20.666598] (-) TimerEvent: {}
+[20.766901] (-) TimerEvent: {}
+[20.867213] (-) TimerEvent: {}
+[20.967526] (-) TimerEvent: {}
+[21.067827] (-) TimerEvent: {}
+[21.168131] (-) TimerEvent: {}
+[21.268458] (-) TimerEvent: {}
+[21.368792] (-) TimerEvent: {}
+[21.469123] (-) TimerEvent: {}
+[21.569826] (-) TimerEvent: {}
+[21.670137] (-) TimerEvent: {}
+[21.770468] (-) TimerEvent: {}
+[21.870782] (-) TimerEvent: {}
+[21.971144] (-) TimerEvent: {}
+[22.071688] (-) TimerEvent: {}
+[22.172006] (-) TimerEvent: {}
+[22.272327] (-) TimerEvent: {}
+[22.372705] (-) TimerEvent: {}
+[22.473009] (-) TimerEvent: {}
+[22.573305] (-) TimerEvent: {}
+[22.673615] (-) TimerEvent: {}
+[22.773915] (-) TimerEvent: {}
+[22.874258] (-) TimerEvent: {}
+[22.974591] (-) TimerEvent: {}
+[23.074895] (-) TimerEvent: {}
+[23.175208] (-) TimerEvent: {}
+[23.275536] (-) TimerEvent: {}
+[23.375911] (-) TimerEvent: {}
+[23.476258] (-) TimerEvent: {}
+[23.576580] (-) TimerEvent: {}
+[23.676880] (-) TimerEvent: {}
+[23.777230] (-) TimerEvent: {}
+[23.878110] (-) TimerEvent: {}
+[23.978391] (-) TimerEvent: {}
+[24.078693] (-) TimerEvent: {}
+[24.178966] (-) TimerEvent: {}
+[24.279212] (-) TimerEvent: {}
+[24.379547] (-) TimerEvent: {}
+[24.479887] (-) TimerEvent: {}
+[24.580707] (-) TimerEvent: {}
+[24.680982] (-) TimerEvent: {}
+[24.781669] (-) TimerEvent: {}
+[24.881968] (-) TimerEvent: {}
+[24.982247] (-) TimerEvent: {}
+[25.082615] (-) TimerEvent: {}
+[25.182928] (-) TimerEvent: {}
+[25.283285] (-) TimerEvent: {}
+[25.383636] (-) TimerEvent: {}
+[25.483969] (-) TimerEvent: {}
+[25.584232] (-) TimerEvent: {}
+[25.684523] (-) TimerEvent: {}
+[25.784826] (-) TimerEvent: {}
+[25.885137] (-) TimerEvent: {}
+[25.985477] (-) TimerEvent: {}
+[26.085765] (-) TimerEvent: {}
+[26.186007] (-) TimerEvent: {}
+[26.286315] (-) TimerEvent: {}
+[26.386594] (-) TimerEvent: {}
+[26.486998] (-) TimerEvent: {}
+[26.587716] (-) TimerEvent: {}
+[26.688033] (-) TimerEvent: {}
+[26.788360] (-) TimerEvent: {}
+[26.889009] (-) TimerEvent: {}
+[26.989319] (-) TimerEvent: {}
+[27.090004] (-) TimerEvent: {}
+[27.190683] (-) TimerEvent: {}
+[27.290961] (-) TimerEvent: {}
+[27.391301] (-) TimerEvent: {}
+[27.492029] (-) TimerEvent: {}
+[27.592334] (-) TimerEvent: {}
+[27.692923] (-) TimerEvent: {}
+[27.793498] (-) TimerEvent: {}
+[27.893806] (-) TimerEvent: {}
+[27.994466] (-) TimerEvent: {}
+[28.094762] (-) TimerEvent: {}
+[28.195024] (-) TimerEvent: {}
+[28.295382] (-) TimerEvent: {}
+[28.396184] (-) TimerEvent: {}
+[28.497120] (-) TimerEvent: {}
+[28.598005] (-) TimerEvent: {}
+[28.698276] (-) TimerEvent: {}
+[28.798561] (-) TimerEvent: {}
+[28.898820] (-) TimerEvent: {}
+[28.999133] (-) TimerEvent: {}
+[29.099471] (-) TimerEvent: {}
+[29.199752] (-) TimerEvent: {}
+[29.300069] (-) TimerEvent: {}
+[29.400366] (-) TimerEvent: {}
+[29.500710] (-) TimerEvent: {}
+[29.601048] (-) TimerEvent: {}
+[29.701331] (-) TimerEvent: {}
+[29.801642] (-) TimerEvent: {}
+[29.901935] (-) TimerEvent: {}
+[29.957161] (banyu_bt) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable bt_runner\x1b[0m\n'}
+[30.002085] (-) TimerEvent: {}
+[30.102504] (-) TimerEvent: {}
+[30.202843] (-) TimerEvent: {}
+[30.303198] (-) TimerEvent: {}
+[30.403581] (-) TimerEvent: {}
+[30.503880] (-) TimerEvent: {}
+[30.604220] (-) TimerEvent: {}
+[30.704643] (-) TimerEvent: {}
+[30.804951] (-) TimerEvent: {}
+[30.905304] (-) TimerEvent: {}
+[31.005586] (-) TimerEvent: {}
+[31.105856] (-) TimerEvent: {}
+[31.202522] (banyu_bt) StdoutLine: {'line': b'[100%] Built target bt_runner\n'}
+[31.205932] (-) TimerEvent: {}
+[31.215781] (banyu_bt) CommandEnded: {'returncode': 0}
+[31.218624] (banyu_bt) JobProgress: {'identifier': 'banyu_bt', 'progress': 'install'}
+[31.230345] (banyu_bt) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/leonardy/WS-ROS2-MINI-ROV/build/banyu_bt'], 'cwd': '/home/leonardy/WS-ROS2-MINI-ROV/build/banyu_bt', 'env': OrderedDict({'GZ_SIM_SYSTEM_PLUGIN_PATH': '/home/leonardy/ardupilot_gazebo/build:/home/leonardy/vrx_ws/install/vrx_gz/lib', 'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'XDG_ACTIVATION_TOKEN': 'gnome-shell/Terminator/3932-0-leonnzz-Laptop_TIME258415', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'BLE_SESSION_ID': '1797659709.039802/5444', 'GZ_SIM_RESOURCE_PATH': '/home/leonardy/ardupilot_gazebo/models:/home/leonardy/ardupilot_gazebo/worlds:/home/leonardy/vrx_ws/install/vrx_gz/share/vrx_gz/models/tmp:/home/leonardy/vrx_ws/install/vrx_gz/share/vrx_gz/models:/home/leonardy/vrx_ws/install/vrx_gz/share/vrx_gz/worlds/2023_phase2:/home/leonardy/vrx_ws/install/vrx_gz/share/vrx_gz/worlds/2023_practice:/home/leonardy/vrx_ws/install/vrx_gz/share/vrx_gz/worlds:/home/leonardy/vrx_ws/install/wamv_description/share/wamv_description/models:/home/leonardy/vrx_ws/install/vrx_gazebo/share/vrx_gazebo/models:/home/leonardy/vrx_ws/install/vrx_gazebo/share/:/opt/ros/jazzy/share', 'USER': 'leonardy', 'ANTIGRAVITY_SOURCE_METADATA': '{"tool":{"conversationId":"beb4f2fc-4a96-4965-b913-70378e5ec815","stepIndex":1014,"toolCall":{"id":"call_5360053768202425429","name":"run_command","argumentsJson":"{\\"CommandLine\\":\\"source /opt/ros/jazzy/setup.bash \\\\u0026\\\\u0026 cd /home/leonardy/WS-ROS2-MINI-ROV \\\\u0026\\\\u0026 MAKEFLAGS=-j4 colcon build --packages-select banyu_bt --symlink-install \\\\u0026\\\\u0026 echo \\\\\\"=== DRYRUN ===\\\\\\" \\\\u0026\\\\u0026 source install/setup.bash \\\\u0026\\\\u0026 timeout 4 ros2 run banyu_bt bt_runner --ros-args --params-file /home/leonardy/WS-ROS2-MINI-ROV/src/banyu_bt/config/bt_params.yaml; echo \\\\\\"DRYRUN_EXIT=$?\\\\\\"\\",\\"NotificationTimeoutSeconds\\":120,\\"WaitMsBeforeAsync\\":10000,\\"toolSummary\\":\\"Build and dry-run banyu_bt\\"}"}},"conversationId":"beb4f2fc-4a96-4965-b913-70378e5ec815","stepIndex":1014,"rootConversationId":"beb4f2fc-4a96-4965-b913-70378e5ec815","contentKind":"CONTENT_KIND_CONVERSATION"}', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'GIT_EDITOR': 'false', 'XDG_SESSION_TYPE': 'x11', 'ANTIGRAVITY_AGENTAPI_EXE': '/home/leonardy/.local/bin/agy.1797659721913081966.old', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/home/leonardy/vrx_ws/install/vrx_gz/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/leonardy', 'OLDPWD': '/home/leonardy', 'DESKTOP_SESSION': 'ubuntu', 'NVM_BIN': '/home/leonardy/.nvm/versions/node/v24.22.0/bin', 'NVM_INC': '/home/leonardy/.nvm/versions/node/v24.22.0/include/node', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/terminator.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'PAGER': 'cat', 'MANAGERPID': '3501', 'MAKEFLAGS': '-j4', 'SYSTEMD_EXEC_PID': '3932', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f', 'ANTIGRAVITY_AGENT': '1', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '5431', 'NVM_DIR': '/home/leonardy/.nvm', '_colcon_cd_root': '/opt/ros/jazzy/', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/leonardy/perception_ws/install:/home/leonardy/vrx_ws/install', 'ROS_DISTRO': 'jazzy', 'ANTIGRAVITY_ROOT_CONVERSATION_ID': 'beb4f2fc-4a96-4965-b913-70378e5ec815', 'LOGNAME': 'leonardy', 'JOURNAL_STREAM': '10:13187', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'leonardy', 'TERM': 'dumb', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ANTIGRAVITY_APP_DATA_DIR': '/home/leonardy/.gemini/antigravity-cli', 'WINDOWPATH': '2', 'ANTIGRAVITY_LS_VERSION': 'cli-1.6.0', 'PATH': '/home/leonardy/.gemini/antigravity-cli/bin:/home/leonardy/.opencode/bin:/home/leonardy/.local/bin:/home/leonardy/.nvm/versions/node/v24.22.0/bin:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/leonardy/.local/bin:/usr/lib/ccache:/home/leonardy/ardupilot/Tools/autotest:/opt/gcc-arm-none-eabi-10-2020-q4-major/bin:/home/leonardy/venv-ardupilot/bin:/home/leonardy/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/leonnzz-Laptop:@/tmp/.ICE-unix/3901,unix/leonnzz-Laptop:/tmp/.ICE-unix/3901', 'INVOCATION_ID': '686d4efc653841b8b9e234d94f1002ef', '_ble_util_fdlist_cloexec': '', 'XDG_MENU_PREFIX': 'gnome-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':1', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'ANTIGRAVITY_CONVERSATION_ID': 'beb4f2fc-4a96-4965-b913-70378e5ec815', 'VIRTUAL_ENV_PROMPT': '(venv-ardupilot)', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_vision:/home/leonardy/perception_ws/install/barunastra_perception:/home/leonardy/vrx_ws/install/vrx_gz:/home/leonardy/vrx_ws/install/wamv_gazebo:/home/leonardy/vrx_ws/install/wamv_description:/home/leonardy/vrx_ws/install/vrx_ros:/home/leonardy/vrx_ws/install/vrx_gazebo:/opt/ros/jazzy', 'ANTIGRAVITY_PROJECT_ID': 'default-cli-project', 'SHELL': '/bin/bash', 'ANTIGRAVITY_LS_ADDRESS': 'localhost:43691', 'TERMINATOR_UUID': 'urn:uuid:f57e15e8-f7ed-45a4-9e7d-dcf4d691f608', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LINENO': '1', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', 'VIRTUAL_ENV': '/home/leonardy/venv-ardupilot', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'GIT_PAGER': 'cat', 'bleopt_connect_tty': '1', 'QT_IM_MODULE': 'ibus', 'ANTIGRAVITY_TRAJECTORY_ID': '7286104b-4afe-4c50-bd12-728f70f913c3', 'PWD': '/home/leonardy/WS-ROS2-MINI-ROV/build/banyu_bt', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'NVM_CD_FLAGS': '', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', '_ble_util_fdvars_export': '', 'PYTHONPATH': '/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_vision/lib/python3.12/site-packages:/home/leonardy/perception_ws/build/barunastra_perception:/home/leonardy/perception_ws/install/barunastra_perception/lib/python3.12/site-packages:/home/leonardy/vrx_ws/install/vrx_gz/lib/python3.12/site-packages:/home/leonardy/vrx_ws/install/vrx_gazebo/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'MANPATH': '/home/leonardy/.nvm/versions/node/v24.22.0/share/man:', 'VTE_VERSION': '7600', 'ANTIGRAVITY_CSRF_TOKEN': '47f7fc51-6f05-4213-bbce-6406bc989273', 'CMAKE_PREFIX_PATH': '/home/leonardy/vrx_ws/install/vrx_gz:/home/leonardy/vrx_ws/install/wamv_gazebo:/home/leonardy/vrx_ws/install/wamv_description:/home/leonardy/vrx_ws/install/vrx_ros:/home/leonardy/vrx_ws/install/vrx_gazebo:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy'}), 'shell': False}
+[31.240122] (banyu_bt) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[31.240610] (banyu_bt) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[31.242110] (banyu_bt) StdoutLine: {'line': b'-- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/lib/banyu_bt/bt_runner\n'}
+[31.243563] (banyu_bt) StdoutLine: {'line': b'-- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/include/banyu_bt/depth_nodes.hpp\n'}
+[31.243756] (banyu_bt) StdoutLine: {'line': b'-- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/include/banyu_bt/mission_context.hpp\n'}
+[31.243999] (banyu_bt) StdoutLine: {'line': b'-- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/include/banyu_bt/motion_nodes.hpp\n'}
+[31.244242] (banyu_bt) StdoutLine: {'line': b'-- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/include/banyu_bt/servo_nodes.hpp\n'}
+[31.244446] (banyu_bt) StdoutLine: {'line': b'-- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/include/banyu_bt/vision_nodes.hpp\n'}
+[31.245268] (banyu_bt) StdoutLine: {'line': b'-- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/trees/misi_auto.xml\n'}
+[31.245794] (banyu_bt) StdoutLine: {'line': b'-- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/config/bt_params.yaml\n'}
+[31.246661] (banyu_bt) StdoutLine: {'line': b'-- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/launch/__pycache__/bt_mission.launch.cpython-312.pyc\n'}
+[31.246879] (banyu_bt) StdoutLine: {'line': b'-- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/launch/bt_mission.launch.py\n'}
+[31.247470] (banyu_bt) StdoutLine: {'line': b'-- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/ament_index/resource_index/package_run_dependencies/banyu_bt\n'}
+[31.247821] (banyu_bt) StdoutLine: {'line': b'-- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/ament_index/resource_index/parent_prefix_path/banyu_bt\n'}
+[31.248160] (banyu_bt) StdoutLine: {'line': b'-- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/environment/ament_prefix_path.sh\n'}
+[31.248401] (banyu_bt) StdoutLine: {'line': b'-- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/environment/ament_prefix_path.dsv\n'}
+[31.248642] (banyu_bt) StdoutLine: {'line': b'-- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/environment/path.sh\n'}
+[31.248863] (banyu_bt) StdoutLine: {'line': b'-- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/environment/path.dsv\n'}
+[31.249084] (banyu_bt) StdoutLine: {'line': b'-- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/local_setup.bash\n'}
+[31.249321] (banyu_bt) StdoutLine: {'line': b'-- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/local_setup.sh\n'}
+[31.249559] (banyu_bt) StdoutLine: {'line': b'-- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/local_setup.zsh\n'}
+[31.249793] (banyu_bt) StdoutLine: {'line': b'-- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/local_setup.dsv\n'}
+[31.249876] (banyu_bt) StdoutLine: {'line': b'-- Symlinking: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/package.dsv\n'}
+[31.259808] (banyu_bt) StdoutLine: {'line': b'-- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/ament_index/resource_index/packages/banyu_bt\n'}
+[31.260247] (banyu_bt) StdoutLine: {'line': b'-- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[31.260461] (banyu_bt) StdoutLine: {'line': b'-- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[31.260747] (banyu_bt) StdoutLine: {'line': b'-- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/cmake/banyu_btConfig.cmake\n'}
+[31.260956] (banyu_bt) StdoutLine: {'line': b'-- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/cmake/banyu_btConfig-version.cmake\n'}
+[31.261131] (banyu_bt) StdoutLine: {'line': b'-- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/package.xml\n'}
+[31.262756] (banyu_bt) CommandEnded: {'returncode': 0}
+[31.278389] (banyu_bt) JobEnded: {'identifier': 'banyu_bt', 'rc': 0}
+[31.279159] (-) EventReactorShutdown: {}

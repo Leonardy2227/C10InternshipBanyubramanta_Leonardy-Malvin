@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['qr_code']
+
+roboflow:
+  workspace: leonardys-workspace
+  project: qr-detection-0blbi
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/leonardys-workspace/qr-detection-0blbi/dataset/1

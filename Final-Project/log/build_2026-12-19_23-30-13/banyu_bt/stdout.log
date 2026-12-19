@@ -1,0 +1,72 @@
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/lib/ccache/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/lib/ccache/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found Python3: /home/leonardy/venv-ardupilot/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found rclcpp: 28.1.22 (/opt/ros/jazzy/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+-- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 8.4.4 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found behaviortree_cpp: 4.11.0 (/opt/ros/jazzy/share/behaviortree_cpp/cmake)
+-- Found geometry_msgs: 5.3.8 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+-- Found sensor_msgs: 5.3.8 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+-- Found mavros_msgs: 2.16.0 (/opt/ros/jazzy/share/mavros_msgs/cmake)
+-- Found tf2_msgs: 0.36.23 (/opt/ros/jazzy/share/tf2_msgs/cmake)
+-- Configuring done (3.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/build/banyu_bt
+[ 25%] [32mBuilding CXX object CMakeFiles/banyu_bt_nodes.dir/src/mission_context.cpp.o[0m
+[ 25%] [32mBuilding CXX object CMakeFiles/banyu_bt_nodes.dir/src/vision_nodes.cpp.o[0m
+[ 37%] [32mBuilding CXX object CMakeFiles/banyu_bt_nodes.dir/src/motion_nodes.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/banyu_bt_nodes.dir/src/servo_nodes.cpp.o[0m
+[ 62%] [32mBuilding CXX object CMakeFiles/banyu_bt_nodes.dir/src/depth_nodes.cpp.o[0m
+[ 75%] [32m[1mLinking CXX static library libbanyu_bt_nodes.a[0m
+[ 75%] Built target banyu_bt_nodes
+[ 87%] [32mBuilding CXX object CMakeFiles/bt_runner.dir/src/bt_runner.cpp.o[0m
+[100%] [32m[1mLinking CXX executable bt_runner[0m
+[100%] Built target bt_runner
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/install/banyu_bt/lib/banyu_bt/bt_runner
+-- Symlinking: /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/install/banyu_bt/include/banyu_bt/depth_nodes.hpp
+-- Symlinking: /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/install/banyu_bt/include/banyu_bt/mission_context.hpp
+-- Symlinking: /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/install/banyu_bt/include/banyu_bt/motion_nodes.hpp
+-- Symlinking: /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/install/banyu_bt/include/banyu_bt/servo_nodes.hpp
+-- Symlinking: /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/install/banyu_bt/include/banyu_bt/vision_nodes.hpp
+-- Symlinking: /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/trees/misi_auto.xml
+-- Symlinking: /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/config/bt_params.yaml
+-- Symlinking: /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/launch/__pycache__/bt_mission.launch.cpython-312.pyc
+-- Symlinking: /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/launch/bt_mission.launch.py
+-- Symlinking: /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/install/banyu_bt/share/ament_index/resource_index/package_run_dependencies/banyu_bt
+-- Symlinking: /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/install/banyu_bt/share/ament_index/resource_index/parent_prefix_path/banyu_bt
+-- Symlinking: /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/environment/ament_prefix_path.sh
+-- Symlinking: /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/environment/ament_prefix_path.dsv
+-- Symlinking: /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/environment/path.sh
+-- Symlinking: /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/environment/path.dsv
+-- Symlinking: /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/local_setup.bash
+-- Symlinking: /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/local_setup.sh
+-- Symlinking: /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/local_setup.zsh
+-- Symlinking: /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/local_setup.dsv
+-- Symlinking: /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/package.dsv
+-- Symlinking: /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/install/banyu_bt/share/ament_index/resource_index/packages/banyu_bt
+-- Symlinking: /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Symlinking: /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Symlinking: /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/cmake/banyu_btConfig.cmake
+-- Symlinking: /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/cmake/banyu_btConfig-version.cmake
+-- Symlinking: /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/package.xml

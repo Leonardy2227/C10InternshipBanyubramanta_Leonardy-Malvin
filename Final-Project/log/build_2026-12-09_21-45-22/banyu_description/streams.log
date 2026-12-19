@@ -1,0 +1,52 @@
+[0.035s] Invoking command in '/home/leonardy/WS-ROS2-MINI-ROV/build/banyu_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(venv-ardupilot) /usr/bin/cmake /home/leonardy/WS-ROS2-MINI-ROV/src/banyu_description -DCMAKE_INSTALL_PREFIX=/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_description
+[0.075s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.661s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.941s] -- Configuring done (0.9s)
+[0.955s] -- Generating done (0.0s)
+[0.960s] -- Build files have been written to: /home/leonardy/WS-ROS2-MINI-ROV/build/banyu_description
+[0.967s] Invoked command in '/home/leonardy/WS-ROS2-MINI-ROV/build/banyu_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(venv-ardupilot) /usr/bin/cmake /home/leonardy/WS-ROS2-MINI-ROV/src/banyu_description -DCMAKE_INSTALL_PREFIX=/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_description
+[0.970s] Invoking command in '/home/leonardy/WS-ROS2-MINI-ROV/build/banyu_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(venv-ardupilot) /usr/bin/cmake --build /home/leonardy/WS-ROS2-MINI-ROV/build/banyu_description -- -j16 -l16
+[1.091s] Invoked command in '/home/leonardy/WS-ROS2-MINI-ROV/build/banyu_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(venv-ardupilot) /usr/bin/cmake --build /home/leonardy/WS-ROS2-MINI-ROV/build/banyu_description -- -j16 -l16
+[1.126s] Invoking command in '/home/leonardy/WS-ROS2-MINI-ROV/build/banyu_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(venv-ardupilot) /usr/bin/cmake --install /home/leonardy/WS-ROS2-MINI-ROV/build/banyu_description
+[1.150s] -- Install configuration: ""
+[1.151s] -- Execute custom install script
+[1.154s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_description/share/banyu_description/launch/sim.launch.py
+[1.155s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_description/share/banyu_description/launch/sim_autonomous.launch.py
+[1.156s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_description/share/banyu_description/meshes/backdrop_hitam.stl
+[1.157s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_description/share/banyu_description/meshes/comp_pipe.stl
+[1.157s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_description/share/banyu_description/meshes/payload.dae
+[1.158s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_description/share/banyu_description/meshes/pipa.stl
+[1.158s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_description/share/banyu_description/meshes/rov/base_link_2.dae
+[1.159s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_description/share/banyu_description/meshes/rov/servo.stl
+[1.160s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_description/share/banyu_description/meshes/rov/suction_cup.stl
+[1.160s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_description/share/banyu_description/meshes/rov/thruster.dae
+[1.161s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_description/share/banyu_description/urdf/backdrop_hitam.sdf
+[1.162s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_description/share/banyu_description/urdf/box.sdf
+[1.163s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_description/share/banyu_description/urdf/comp_pipe.sdf
+[1.163s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_description/share/banyu_description/urdf/gripper.xacro
+[1.163s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_description/share/banyu_description/urdf/kolam_kki.sdf
+[1.164s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_description/share/banyu_description/urdf/payload.sdf
+[1.164s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_description/share/banyu_description/urdf/pipa.sdf
+[1.165s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_description/share/banyu_description/urdf/suction.xacro
+[1.166s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_description/share/banyu_description/urdf/vaquita.xacro
+[1.166s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_description/share/banyu_description/urdf/wall_qr_A.sdf
+[1.167s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_description/share/banyu_description/urdf/wall_qr_B.sdf
+[1.167s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_description/share/banyu_description/urdf/wall_qr_C.sdf
+[1.168s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_description/share/banyu_description/urdf/wall_qr_D.sdf
+[1.169s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_description/share/banyu_description/worlds/world.sdf
+[1.170s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_description/share/ament_index/resource_index/package_run_dependencies/banyu_description
+[1.171s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_description/share/ament_index/resource_index/parent_prefix_path/banyu_description
+[1.172s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_description/share/banyu_description/environment/ament_prefix_path.sh
+[1.172s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_description/share/banyu_description/environment/ament_prefix_path.dsv
+[1.172s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_description/share/banyu_description/environment/path.sh
+[1.173s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_description/share/banyu_description/environment/path.dsv
+[1.173s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_description/share/banyu_description/local_setup.bash
+[1.174s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_description/share/banyu_description/local_setup.sh
+[1.174s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_description/share/banyu_description/local_setup.zsh
+[1.174s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_description/share/banyu_description/local_setup.dsv
+[1.175s] -- Symlinking: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_description/share/banyu_description/package.dsv
+[1.204s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_description/share/ament_index/resource_index/packages/banyu_description
+[1.205s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_description/share/banyu_description/cmake/banyu_descriptionConfig.cmake
+[1.205s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_description/share/banyu_description/cmake/banyu_descriptionConfig-version.cmake
+[1.206s] -- Up-to-date symlink: /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_description/share/banyu_description/package.xml
+[1.211s] Invoked command in '/home/leonardy/WS-ROS2-MINI-ROV/build/banyu_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(venv-ardupilot) /usr/bin/cmake --install /home/leonardy/WS-ROS2-MINI-ROV/build/banyu_description

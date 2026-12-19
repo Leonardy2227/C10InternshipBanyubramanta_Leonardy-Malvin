@@ -1,0 +1,55 @@
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/lib/ccache/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/lib/ccache/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found Python3: /home/leonardy/venv-ardupilot/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Found rclcpp: 28.1.22 (/opt/ros/jazzy/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+-- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 8.4.4 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found behaviortree_cpp: 4.11.0 (/opt/ros/jazzy/share/behaviortree_cpp/cmake)
+-- Found geometry_msgs: 5.3.8 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+-- Found sensor_msgs: 5.3.8 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+-- Configuring done (2.3s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/leonardy/WS-ROS2-MINI-ROV/build/banyu_bt
+[ 62%] Building CXX object CMakeFiles/banyu_bt_nodes.dir/src/vision_nodes.cpp.o
+[ 62%] Building CXX object CMakeFiles/banyu_bt_nodes.dir/src/depth_nodes.cpp.o
+[ 62%] Building CXX object CMakeFiles/banyu_bt_nodes.dir/src/mission_context.cpp.o
+[ 62%] Building CXX object CMakeFiles/banyu_bt_nodes.dir/src/servo_nodes.cpp.o
+[ 62%] Building CXX object CMakeFiles/banyu_bt_nodes.dir/src/motion_nodes.cpp.o
+[ 75%] Linking CXX static library libbanyu_bt_nodes.a
+[ 75%] Built target banyu_bt_nodes
+[ 87%] Building CXX object CMakeFiles/bt_runner.dir/src/bt_runner.cpp.o
+/home/leonardy/WS-ROS2-MINI-ROV/src/banyu_bt/src/bt_runner.cpp: In instantiation of ‘T banyu_bt::{anonymous}::getParam(rclcpp::Node&, const std::string&, const T&) [with T = std::__cxx11::basic_string<char>; std::string = std::__cxx11::basic_string<char>]’:
+/home/leonardy/WS-ROS2-MINI-ROV/src/banyu_bt/src/bt_runner.cpp:61:42:   required from here
+/home/leonardy/WS-ROS2-MINI-ROV/src/banyu_bt/src/bt_runner.cpp:44:47: error: ‘class std::__cxx11::basic_string<char>’ has no member named ‘get’
+   44 |   return node.declare_parameter<T>(name, def).get();
+      |          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~
+/home/leonardy/WS-ROS2-MINI-ROV/src/banyu_bt/src/bt_runner.cpp: In instantiation of ‘T banyu_bt::{anonymous}::getParam(rclcpp::Node&, const std::string&, const T&) [with T = std::vector<std::__cxx11::basic_string<char> >; std::string = std::__cxx11::basic_string<char>]’:
+/home/leonardy/WS-ROS2-MINI-ROV/src/banyu_bt/src/bt_runner.cpp:78:39:   required from here
+/home/leonardy/WS-ROS2-MINI-ROV/src/banyu_bt/src/bt_runner.cpp:44:47: error: ‘class std::vector<std::__cxx11::basic_string<char> >’ has no member named ‘get’
+/home/leonardy/WS-ROS2-MINI-ROV/src/banyu_bt/src/bt_runner.cpp: In instantiation of ‘T banyu_bt::{anonymous}::getParam(rclcpp::Node&, const std::string&, const T&) [with T = double; std::string = std::__cxx11::basic_string<char>]’:
+/home/leonardy/WS-ROS2-MINI-ROV/src/banyu_bt/src/bt_runner.cpp:79:31:   required from here
+/home/leonardy/WS-ROS2-MINI-ROV/src/banyu_bt/src/bt_runner.cpp:44:47: error: request for member ‘get’ in ‘(& node)->rclcpp::Node::declare_parameter<double>((* & name), (* & def), rcl_interfaces::msg::ParameterDescriptor_<std::allocator<void> >(rosidl_runtime_cpp::MessageInitialization::ALL), 0)’, which is of non-class type ‘double’
+/home/leonardy/WS-ROS2-MINI-ROV/src/banyu_bt/src/bt_runner.cpp: In instantiation of ‘T banyu_bt::{anonymous}::getParam(rclcpp::Node&, const std::string&, const T&) [with T = int; std::string = std::__cxx11::basic_string<char>]’:
+/home/leonardy/WS-ROS2-MINI-ROV/src/banyu_bt/src/bt_runner.cpp:80:32:   required from here
+/home/leonardy/WS-ROS2-MINI-ROV/src/banyu_bt/src/bt_runner.cpp:44:47: error: request for member ‘get’ in ‘(& node)->rclcpp::Node::declare_parameter<int>((* & name), (* & def), rcl_interfaces::msg::ParameterDescriptor_<std::allocator<void> >(rosidl_runtime_cpp::MessageInitialization::ALL), 0)’, which is of non-class type ‘long int’
+gmake[2]: *** [CMakeFiles/bt_runner.dir/build.make:76: CMakeFiles/bt_runner.dir/src/bt_runner.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/bt_runner.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

@@ -1,0 +1,17 @@
+/home/leonardy/WS-ROS2-MINI-ROV/src/banyu_bt/src/bt_runner.cpp: In instantiation of ‘T banyu_bt::{anonymous}::getParam(rclcpp::Node&, const std::string&, const T&) [with T = std::__cxx11::basic_string<char>; std::string = std::__cxx11::basic_string<char>]’:
+/home/leonardy/WS-ROS2-MINI-ROV/src/banyu_bt/src/bt_runner.cpp:61:42:   required from here
+/home/leonardy/WS-ROS2-MINI-ROV/src/banyu_bt/src/bt_runner.cpp:44:47: error: ‘class std::__cxx11::basic_string<char>’ has no member named ‘get’
+   44 |   return node.declare_parameter<T>(name, def).get();
+      |          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~
+/home/leonardy/WS-ROS2-MINI-ROV/src/banyu_bt/src/bt_runner.cpp: In instantiation of ‘T banyu_bt::{anonymous}::getParam(rclcpp::Node&, const std::string&, const T&) [with T = std::vector<std::__cxx11::basic_string<char> >; std::string = std::__cxx11::basic_string<char>]’:
+/home/leonardy/WS-ROS2-MINI-ROV/src/banyu_bt/src/bt_runner.cpp:78:39:   required from here
+/home/leonardy/WS-ROS2-MINI-ROV/src/banyu_bt/src/bt_runner.cpp:44:47: error: ‘class std::vector<std::__cxx11::basic_string<char> >’ has no member named ‘get’
+/home/leonardy/WS-ROS2-MINI-ROV/src/banyu_bt/src/bt_runner.cpp: In instantiation of ‘T banyu_bt::{anonymous}::getParam(rclcpp::Node&, const std::string&, const T&) [with T = double; std::string = std::__cxx11::basic_string<char>]’:
+/home/leonardy/WS-ROS2-MINI-ROV/src/banyu_bt/src/bt_runner.cpp:79:31:   required from here
+/home/leonardy/WS-ROS2-MINI-ROV/src/banyu_bt/src/bt_runner.cpp:44:47: error: request for member ‘get’ in ‘(& node)->rclcpp::Node::declare_parameter<double>((* & name), (* & def), rcl_interfaces::msg::ParameterDescriptor_<std::allocator<void> >(rosidl_runtime_cpp::MessageInitialization::ALL), 0)’, which is of non-class type ‘double’
+/home/leonardy/WS-ROS2-MINI-ROV/src/banyu_bt/src/bt_runner.cpp: In instantiation of ‘T banyu_bt::{anonymous}::getParam(rclcpp::Node&, const std::string&, const T&) [with T = int; std::string = std::__cxx11::basic_string<char>]’:
+/home/leonardy/WS-ROS2-MINI-ROV/src/banyu_bt/src/bt_runner.cpp:80:32:   required from here
+/home/leonardy/WS-ROS2-MINI-ROV/src/banyu_bt/src/bt_runner.cpp:44:47: error: request for member ‘get’ in ‘(& node)->rclcpp::Node::declare_parameter<int>((* & name), (* & def), rcl_interfaces::msg::ParameterDescriptor_<std::allocator<void> >(rosidl_runtime_cpp::MessageInitialization::ALL), 0)’, which is of non-class type ‘long int’
+gmake[2]: *** [CMakeFiles/bt_runner.dir/build.make:76: CMakeFiles/bt_runner.dir/src/bt_runner.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/bt_runner.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

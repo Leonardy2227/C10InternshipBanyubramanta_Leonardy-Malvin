@@ -1,0 +1,1 @@
+/home/leonardy/WS-ROS2-MINI-ROV/build/banyu_description/ament_cmake_environment_hooks/local_setup.sh
