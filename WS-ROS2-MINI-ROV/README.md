@@ -184,18 +184,24 @@ Package ini berisikan behavior tree untuk sistem autonomous berbasis
 Disini, saya melakukan training robot untuk mengenali huruf A, QR code, dan pipa, dengan rincian sebagai berikut:
 ### Huruf A: 
 - Dataset: 54 gambar
-- Dokumentasi:
-- Hasil confusion matrix:
+- Dokumentasi: <img width="1920" height="1920" alt="train_batch2" src="https://github.com/user-attachments/assets/a8979c12-3596-4a08-9b53-740288d23aa7" />
+
+- Hasil confusion matrix:<img width="3000" height="2250" alt="confusion_matrix" src="https://github.com/user-attachments/assets/8aaa71eb-e5a0-4388-ae0b-f4d387b69284" />
+
 
 ### QR code: 
 - Dataset: 40 gambar
-- Dokumentasi:
-- Hasil confusion matrix:
+- Dokumentasi: <img width="1920" height="1920" alt="train_batch2" src="https://github.com/user-attachments/assets/50c437bc-fb03-4359-a661-ec8aa3ba87f8" />
+
+- Hasil confusion matrix:<img width="3000" height="2250" alt="confusion_matrix" src="https://github.com/user-attachments/assets/0144f651-ddd8-4617-9b0d-c86e1582dfcc" />
+
 
 ### Pipa:
 - Dataset: 51 gambar
-- Dokumentasi:
-- Hasil confusion matrix:
+- Dokumentasi:     <img width="1920" height="1920" alt="train_batch2" src="https://github.com/user-attachments/assets/4aa6fdd3-df7d-402e-a400-454f3e663668" />
+
+- Hasil confusion matrix: <img width="3000" height="2250" alt="confusion_matrix" src="https://github.com/user-attachments/assets/d7284a1d-5585-41b3-8c41-ef337550e668" />
+
 
 ## BEHAVIOR TREE
 Algortima secara garis besar:
@@ -216,7 +222,10 @@ Algortima secara garis besar:
 
 ## DOCUMENTATION
 Tampilan Simulasi + Robot ROV:
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7bd1c14a-1546-4fb0-acf6-3556456d6875" />
 
 Video testing robot (manual):
+https://drive.google.com/file/d/1ArweoGHBzvYfUOYAkXKiecVXoNBBGXsE/view?usp=sharing
 
 Video testing robot (autonomous):
+https://drive.google.com/file/d/1g4TEtNu1Is70ueotuJCDVFc32yZ8D2Z9/view?usp=sharing
