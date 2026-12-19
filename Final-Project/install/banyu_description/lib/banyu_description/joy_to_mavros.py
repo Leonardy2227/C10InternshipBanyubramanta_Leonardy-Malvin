@@ -1,1 +1,1 @@
-/home/leonardy/WS-ROS2-MINI-ROV/src/banyu_description/scripts/joy_to_mavros.py
+/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/src/banyu_description/scripts/joy_to_mavros.py

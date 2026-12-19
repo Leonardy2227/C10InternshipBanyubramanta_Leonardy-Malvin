@@ -1,1 +1,1 @@
-/home/leonardy/WS-ROS2-MINI-ROV/src/banyu_description/scripts/sim_suction_manager.py
+/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/src/banyu_description/scripts/sim_suction_manager.py

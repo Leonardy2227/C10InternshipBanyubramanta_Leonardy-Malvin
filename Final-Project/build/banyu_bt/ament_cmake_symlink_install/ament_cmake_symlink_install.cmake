@@ -23,7 +23,7 @@ function(ament_cmake_symlink_install_directory cmake_current_source_dir)
 
   # make destination absolute path and ensure that it exists
   if(NOT IS_ABSOLUTE "${ARG_DESTINATION}")
-    set(ARG_DESTINATION "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/install/banyu_bt/${ARG_DESTINATION}")
+    set(ARG_DESTINATION "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/install/banyu_bt/${ARG_DESTINATION}")
   endif()
   if(NOT EXISTS "${ARG_DESTINATION}")
     file(MAKE_DIRECTORY "${ARG_DESTINATION}")
@@ -128,7 +128,7 @@ function(ament_cmake_symlink_install_files cmake_current_source_dir)
 
   # make destination an absolute path and ensure that it exists
   if(NOT IS_ABSOLUTE "${ARG_DESTINATION}")
-    set(ARG_DESTINATION "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/install/banyu_bt/${ARG_DESTINATION}")
+    set(ARG_DESTINATION "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/install/banyu_bt/${ARG_DESTINATION}")
   endif()
   if(NOT EXISTS "${ARG_DESTINATION}")
     file(MAKE_DIRECTORY "${ARG_DESTINATION}")
@@ -186,7 +186,7 @@ function(ament_cmake_symlink_install_programs cmake_current_source_dir)
 
   # make destination an absolute path and ensure that it exists
   if(NOT IS_ABSOLUTE "${ARG_DESTINATION}")
-    set(ARG_DESTINATION "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/install/banyu_bt/${ARG_DESTINATION}")
+    set(ARG_DESTINATION "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/install/banyu_bt/${ARG_DESTINATION}")
   endif()
   if(NOT EXISTS "${ARG_DESTINATION}")
     file(MAKE_DIRECTORY "${ARG_DESTINATION}")
@@ -256,7 +256,7 @@ function(ament_cmake_symlink_install_targets)
 
     # make destination an absolute path and ensure that it exists
     if(NOT IS_ABSOLUTE "${destination}")
-      set(destination "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/install/banyu_bt/${destination}")
+      set(destination "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/install/banyu_bt/${destination}")
     endif()
     if(NOT EXISTS "${destination}")
       file(MAKE_DIRECTORY "${destination}")
@@ -316,58 +316,58 @@ message(STATUS "Execute custom install script")
 # begin of custom install code
 
 # install("TARGETS" "bt_runner" "DESTINATION" "lib/banyu_bt")
-include("/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/build/banyu_bt/ament_cmake_symlink_install_targets_0_${CMAKE_INSTALL_CONFIG_NAME}.cmake")
+include("/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/build/banyu_bt/ament_cmake_symlink_install_targets_0_${CMAKE_INSTALL_CONFIG_NAME}.cmake")
 
 # install(DIRECTORY "include/" "DESTINATION" "include")
-ament_cmake_symlink_install_directory("/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/src/banyu_bt" DIRECTORY "include/" "DESTINATION" "include")
+ament_cmake_symlink_install_directory("/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/src/banyu_bt" DIRECTORY "include/" "DESTINATION" "include")
 
 # install(DIRECTORY "trees" "config" "launch" "DESTINATION" "share/banyu_bt")
-ament_cmake_symlink_install_directory("/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/src/banyu_bt" DIRECTORY "trees" "config" "launch" "DESTINATION" "share/banyu_bt")
+ament_cmake_symlink_install_directory("/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/src/banyu_bt" DIRECTORY "trees" "config" "launch" "DESTINATION" "share/banyu_bt")
 
-# install(FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/build/banyu_bt/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/banyu_bt" "DESTINATION" "share/ament_index/resource_index/package_run_dependencies")
-ament_cmake_symlink_install_files("/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/src/banyu_bt" FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/build/banyu_bt/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/banyu_bt" "DESTINATION" "share/ament_index/resource_index/package_run_dependencies")
+# install(FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/build/banyu_bt/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/banyu_bt" "DESTINATION" "share/ament_index/resource_index/package_run_dependencies")
+ament_cmake_symlink_install_files("/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/src/banyu_bt" FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/build/banyu_bt/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/banyu_bt" "DESTINATION" "share/ament_index/resource_index/package_run_dependencies")
 
-# install(FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/build/banyu_bt/ament_cmake_index/share/ament_index/resource_index/parent_prefix_path/banyu_bt" "DESTINATION" "share/ament_index/resource_index/parent_prefix_path")
-ament_cmake_symlink_install_files("/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/src/banyu_bt" FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/build/banyu_bt/ament_cmake_index/share/ament_index/resource_index/parent_prefix_path/banyu_bt" "DESTINATION" "share/ament_index/resource_index/parent_prefix_path")
+# install(FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/build/banyu_bt/ament_cmake_index/share/ament_index/resource_index/parent_prefix_path/banyu_bt" "DESTINATION" "share/ament_index/resource_index/parent_prefix_path")
+ament_cmake_symlink_install_files("/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/src/banyu_bt" FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/build/banyu_bt/ament_cmake_index/share/ament_index/resource_index/parent_prefix_path/banyu_bt" "DESTINATION" "share/ament_index/resource_index/parent_prefix_path")
 
 # install(FILES "/opt/ros/jazzy/share/ament_cmake_core/cmake/environment_hooks/environment/ament_prefix_path.sh" "DESTINATION" "share/banyu_bt/environment")
-ament_cmake_symlink_install_files("/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/src/banyu_bt" FILES "/opt/ros/jazzy/share/ament_cmake_core/cmake/environment_hooks/environment/ament_prefix_path.sh" "DESTINATION" "share/banyu_bt/environment")
+ament_cmake_symlink_install_files("/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/src/banyu_bt" FILES "/opt/ros/jazzy/share/ament_cmake_core/cmake/environment_hooks/environment/ament_prefix_path.sh" "DESTINATION" "share/banyu_bt/environment")
 
-# install(FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/build/banyu_bt/ament_cmake_environment_hooks/ament_prefix_path.dsv" "DESTINATION" "share/banyu_bt/environment")
-ament_cmake_symlink_install_files("/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/src/banyu_bt" FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/build/banyu_bt/ament_cmake_environment_hooks/ament_prefix_path.dsv" "DESTINATION" "share/banyu_bt/environment")
+# install(FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/build/banyu_bt/ament_cmake_environment_hooks/ament_prefix_path.dsv" "DESTINATION" "share/banyu_bt/environment")
+ament_cmake_symlink_install_files("/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/src/banyu_bt" FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/build/banyu_bt/ament_cmake_environment_hooks/ament_prefix_path.dsv" "DESTINATION" "share/banyu_bt/environment")
 
 # install(FILES "/opt/ros/jazzy/share/ament_cmake_core/cmake/environment_hooks/environment/path.sh" "DESTINATION" "share/banyu_bt/environment")
-ament_cmake_symlink_install_files("/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/src/banyu_bt" FILES "/opt/ros/jazzy/share/ament_cmake_core/cmake/environment_hooks/environment/path.sh" "DESTINATION" "share/banyu_bt/environment")
+ament_cmake_symlink_install_files("/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/src/banyu_bt" FILES "/opt/ros/jazzy/share/ament_cmake_core/cmake/environment_hooks/environment/path.sh" "DESTINATION" "share/banyu_bt/environment")
 
-# install(FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/build/banyu_bt/ament_cmake_environment_hooks/path.dsv" "DESTINATION" "share/banyu_bt/environment")
-ament_cmake_symlink_install_files("/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/src/banyu_bt" FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/build/banyu_bt/ament_cmake_environment_hooks/path.dsv" "DESTINATION" "share/banyu_bt/environment")
+# install(FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/build/banyu_bt/ament_cmake_environment_hooks/path.dsv" "DESTINATION" "share/banyu_bt/environment")
+ament_cmake_symlink_install_files("/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/src/banyu_bt" FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/build/banyu_bt/ament_cmake_environment_hooks/path.dsv" "DESTINATION" "share/banyu_bt/environment")
 
-# install(FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/build/banyu_bt/ament_cmake_environment_hooks/local_setup.bash" "DESTINATION" "share/banyu_bt")
-ament_cmake_symlink_install_files("/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/src/banyu_bt" FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/build/banyu_bt/ament_cmake_environment_hooks/local_setup.bash" "DESTINATION" "share/banyu_bt")
+# install(FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/build/banyu_bt/ament_cmake_environment_hooks/local_setup.bash" "DESTINATION" "share/banyu_bt")
+ament_cmake_symlink_install_files("/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/src/banyu_bt" FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/build/banyu_bt/ament_cmake_environment_hooks/local_setup.bash" "DESTINATION" "share/banyu_bt")
 
-# install(FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/build/banyu_bt/ament_cmake_environment_hooks/local_setup.sh" "DESTINATION" "share/banyu_bt")
-ament_cmake_symlink_install_files("/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/src/banyu_bt" FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/build/banyu_bt/ament_cmake_environment_hooks/local_setup.sh" "DESTINATION" "share/banyu_bt")
+# install(FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/build/banyu_bt/ament_cmake_environment_hooks/local_setup.sh" "DESTINATION" "share/banyu_bt")
+ament_cmake_symlink_install_files("/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/src/banyu_bt" FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/build/banyu_bt/ament_cmake_environment_hooks/local_setup.sh" "DESTINATION" "share/banyu_bt")
 
-# install(FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/build/banyu_bt/ament_cmake_environment_hooks/local_setup.zsh" "DESTINATION" "share/banyu_bt")
-ament_cmake_symlink_install_files("/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/src/banyu_bt" FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/build/banyu_bt/ament_cmake_environment_hooks/local_setup.zsh" "DESTINATION" "share/banyu_bt")
+# install(FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/build/banyu_bt/ament_cmake_environment_hooks/local_setup.zsh" "DESTINATION" "share/banyu_bt")
+ament_cmake_symlink_install_files("/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/src/banyu_bt" FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/build/banyu_bt/ament_cmake_environment_hooks/local_setup.zsh" "DESTINATION" "share/banyu_bt")
 
-# install(FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/build/banyu_bt/ament_cmake_environment_hooks/local_setup.dsv" "DESTINATION" "share/banyu_bt")
-ament_cmake_symlink_install_files("/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/src/banyu_bt" FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/build/banyu_bt/ament_cmake_environment_hooks/local_setup.dsv" "DESTINATION" "share/banyu_bt")
+# install(FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/build/banyu_bt/ament_cmake_environment_hooks/local_setup.dsv" "DESTINATION" "share/banyu_bt")
+ament_cmake_symlink_install_files("/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/src/banyu_bt" FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/build/banyu_bt/ament_cmake_environment_hooks/local_setup.dsv" "DESTINATION" "share/banyu_bt")
 
-# install(FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/build/banyu_bt/ament_cmake_environment_hooks/package.dsv" "DESTINATION" "share/banyu_bt")
-ament_cmake_symlink_install_files("/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/src/banyu_bt" FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/build/banyu_bt/ament_cmake_environment_hooks/package.dsv" "DESTINATION" "share/banyu_bt")
+# install(FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/build/banyu_bt/ament_cmake_environment_hooks/package.dsv" "DESTINATION" "share/banyu_bt")
+ament_cmake_symlink_install_files("/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/src/banyu_bt" FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/build/banyu_bt/ament_cmake_environment_hooks/package.dsv" "DESTINATION" "share/banyu_bt")
 
-# install(FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/build/banyu_bt/ament_cmake_index/share/ament_index/resource_index/packages/banyu_bt" "DESTINATION" "share/ament_index/resource_index/packages")
-ament_cmake_symlink_install_files("/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/src/banyu_bt" FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/build/banyu_bt/ament_cmake_index/share/ament_index/resource_index/packages/banyu_bt" "DESTINATION" "share/ament_index/resource_index/packages")
+# install(FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/build/banyu_bt/ament_cmake_index/share/ament_index/resource_index/packages/banyu_bt" "DESTINATION" "share/ament_index/resource_index/packages")
+ament_cmake_symlink_install_files("/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/src/banyu_bt" FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/build/banyu_bt/ament_cmake_index/share/ament_index/resource_index/packages/banyu_bt" "DESTINATION" "share/ament_index/resource_index/packages")
 
-# install(FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/build/banyu_bt/ament_cmake_export_include_directories/ament_cmake_export_include_directories-extras.cmake" "DESTINATION" "share/banyu_bt/cmake")
-ament_cmake_symlink_install_files("/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/src/banyu_bt" FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/build/banyu_bt/ament_cmake_export_include_directories/ament_cmake_export_include_directories-extras.cmake" "DESTINATION" "share/banyu_bt/cmake")
+# install(FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/build/banyu_bt/ament_cmake_export_include_directories/ament_cmake_export_include_directories-extras.cmake" "DESTINATION" "share/banyu_bt/cmake")
+ament_cmake_symlink_install_files("/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/src/banyu_bt" FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/build/banyu_bt/ament_cmake_export_include_directories/ament_cmake_export_include_directories-extras.cmake" "DESTINATION" "share/banyu_bt/cmake")
 
-# install(FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/build/banyu_bt/ament_cmake_export_dependencies/ament_cmake_export_dependencies-extras.cmake" "DESTINATION" "share/banyu_bt/cmake")
-ament_cmake_symlink_install_files("/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/src/banyu_bt" FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/build/banyu_bt/ament_cmake_export_dependencies/ament_cmake_export_dependencies-extras.cmake" "DESTINATION" "share/banyu_bt/cmake")
+# install(FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/build/banyu_bt/ament_cmake_export_dependencies/ament_cmake_export_dependencies-extras.cmake" "DESTINATION" "share/banyu_bt/cmake")
+ament_cmake_symlink_install_files("/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/src/banyu_bt" FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/build/banyu_bt/ament_cmake_export_dependencies/ament_cmake_export_dependencies-extras.cmake" "DESTINATION" "share/banyu_bt/cmake")
 
-# install(FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/build/banyu_bt/ament_cmake_core/banyu_btConfig.cmake" "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/build/banyu_bt/ament_cmake_core/banyu_btConfig-version.cmake" "DESTINATION" "share/banyu_bt/cmake")
-ament_cmake_symlink_install_files("/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/src/banyu_bt" FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/build/banyu_bt/ament_cmake_core/banyu_btConfig.cmake" "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/build/banyu_bt/ament_cmake_core/banyu_btConfig-version.cmake" "DESTINATION" "share/banyu_bt/cmake")
+# install(FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/build/banyu_bt/ament_cmake_core/banyu_btConfig.cmake" "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/build/banyu_bt/ament_cmake_core/banyu_btConfig-version.cmake" "DESTINATION" "share/banyu_bt/cmake")
+ament_cmake_symlink_install_files("/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/src/banyu_bt" FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/build/banyu_bt/ament_cmake_core/banyu_btConfig.cmake" "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/build/banyu_bt/ament_cmake_core/banyu_btConfig-version.cmake" "DESTINATION" "share/banyu_bt/cmake")
 
-# install(FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/src/banyu_bt/package.xml" "DESTINATION" "share/banyu_bt")
-ament_cmake_symlink_install_files("/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/src/banyu_bt" FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/src/banyu_bt/package.xml" "DESTINATION" "share/banyu_bt")
+# install(FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/src/banyu_bt/package.xml" "DESTINATION" "share/banyu_bt")
+ament_cmake_symlink_install_files("/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/src/banyu_bt" FILES "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/src/banyu_bt/package.xml" "DESTINATION" "share/banyu_bt")

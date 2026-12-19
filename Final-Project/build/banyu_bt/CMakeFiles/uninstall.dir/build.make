@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/src/banyu_bt
+CMAKE_SOURCE_DIR = /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/src/banyu_bt
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/build/banyu_bt
+CMAKE_BINARY_DIR = /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/build/banyu_bt
 
 # Utility rule file for uninstall.
 
@@ -78,6 +78,6 @@ CMakeFiles/uninstall.dir/clean:
 .PHONY : CMakeFiles/uninstall.dir/clean
 
 CMakeFiles/uninstall.dir/depend:
-	cd /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/build/banyu_bt && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/src/banyu_bt /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/src/banyu_bt /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/build/banyu_bt /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/build/banyu_bt /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/build/banyu_bt/CMakeFiles/uninstall.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/build/banyu_bt && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/src/banyu_bt /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/src/banyu_bt /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/build/banyu_bt /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/build/banyu_bt /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/build/banyu_bt/CMakeFiles/uninstall.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/uninstall.dir/depend
 

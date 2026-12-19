@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/leonardy/WS-ROS2-MINI-ROV/src/banyu_description
+CMAKE_SOURCE_DIR = /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/src/banyu_description
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/leonardy/WS-ROS2-MINI-ROV/build/banyu_description
+CMAKE_BINARY_DIR = /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/build/banyu_description
 
 # Utility rule file for uninstall.
 
@@ -78,6 +78,6 @@ CMakeFiles/uninstall.dir/clean:
 .PHONY : CMakeFiles/uninstall.dir/clean
 
 CMakeFiles/uninstall.dir/depend:
-	cd /home/leonardy/WS-ROS2-MINI-ROV/build/banyu_description && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/leonardy/WS-ROS2-MINI-ROV/src/banyu_description /home/leonardy/WS-ROS2-MINI-ROV/src/banyu_description /home/leonardy/WS-ROS2-MINI-ROV/build/banyu_description /home/leonardy/WS-ROS2-MINI-ROV/build/banyu_description /home/leonardy/WS-ROS2-MINI-ROV/build/banyu_description/CMakeFiles/uninstall.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/build/banyu_description && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/src/banyu_description /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/src/banyu_description /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/build/banyu_description /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/build/banyu_description /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/build/banyu_description/CMakeFiles/uninstall.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/uninstall.dir/depend
 

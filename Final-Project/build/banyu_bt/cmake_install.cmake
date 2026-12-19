@@ -1,8 +1,8 @@
-# Install script for directory: /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/src/banyu_bt
+# Install script for directory: /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/src/banyu_bt
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
-  set(CMAKE_INSTALL_PREFIX "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/install/banyu_bt")
+  set(CMAKE_INSTALL_PREFIX "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/install/banyu_bt")
 endif()
 string(REGEX REPLACE "/$" "" CMAKE_INSTALL_PREFIX "${CMAKE_INSTALL_PREFIX}")
 
@@ -43,7 +43,7 @@ if(NOT DEFINED CMAKE_OBJDUMP)
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
-  include("/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/build/banyu_bt/ament_cmake_symlink_install/ament_cmake_symlink_install.cmake")
+  include("/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/build/banyu_bt/ament_cmake_symlink_install/ament_cmake_symlink_install.cmake")
 endif()
 
 if(CMAKE_INSTALL_COMPONENT)
@@ -54,5 +54,5 @@ endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
-file(WRITE "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/WS-ROS2-MINI-ROV/build/banyu_bt/${CMAKE_INSTALL_MANIFEST}"
+file(WRITE "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/Final-Project/build/banyu_bt/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
