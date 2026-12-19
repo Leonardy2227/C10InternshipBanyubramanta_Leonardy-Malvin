@@ -1,0 +1,31 @@
+[2.293s] Invoking command in '/home/leonardy/WS-ROS2-MINI-ROV/src/banyu_vision': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/leonardy/WS-ROS2-MINI-ROV/build/banyu_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_vision/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-ardupilot) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/banyu_vision build --build-base /home/leonardy/WS-ROS2-MINI-ROV/build/banyu_vision/build install --record /home/leonardy/WS-ROS2-MINI-ROV/build/banyu_vision/install.log --install-scripts $base/lib/banyu_vision --single-version-externally-managed install_data
+[3.122s] running egg_info
+[3.193s] writing ../../build/banyu_vision/banyu_vision.egg-info/PKG-INFO
+[3.194s] writing dependency_links to ../../build/banyu_vision/banyu_vision.egg-info/dependency_links.txt
+[3.194s] writing entry points to ../../build/banyu_vision/banyu_vision.egg-info/entry_points.txt
+[3.195s] writing requirements to ../../build/banyu_vision/banyu_vision.egg-info/requires.txt
+[3.195s] writing top-level names to ../../build/banyu_vision/banyu_vision.egg-info/top_level.txt
+[3.337s] reading manifest file '../../build/banyu_vision/banyu_vision.egg-info/SOURCES.txt'
+[3.339s] writing manifest file '../../build/banyu_vision/banyu_vision.egg-info/SOURCES.txt'
+[3.339s] running build
+[3.339s] running build_py
+[3.339s] copying banyu_vision/qr_detection.py -> /home/leonardy/WS-ROS2-MINI-ROV/build/banyu_vision/build/lib/banyu_vision
+[3.340s] copying banyu_vision/__init__.py -> /home/leonardy/WS-ROS2-MINI-ROV/build/banyu_vision/build/lib/banyu_vision
+[3.341s] copying banyu_vision/letter_detection.py -> /home/leonardy/WS-ROS2-MINI-ROV/build/banyu_vision/build/lib/banyu_vision
+[3.341s] copying banyu_vision/rov_detection.py -> /home/leonardy/WS-ROS2-MINI-ROV/build/banyu_vision/build/lib/banyu_vision
+[3.341s] running install
+[3.351s] running install_lib
+[3.419s] copying /home/leonardy/WS-ROS2-MINI-ROV/build/banyu_vision/build/lib/banyu_vision/qr_detection.py -> /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_vision/lib/python3.12/site-packages/banyu_vision
+[3.423s] byte-compiling /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_vision/lib/python3.12/site-packages/banyu_vision/qr_detection.py to qr_detection.cpython-312.pyc
+[3.428s] running install_data
+[3.430s] copying resource/banyu_vision -> /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_vision/share/ament_index/resource_index/packages
+[3.432s] copying package.xml -> /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_vision/share/banyu_vision
+[3.433s] running install_egg_info
+[3.505s] removing '/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_vision/lib/python3.12/site-packages/banyu_vision-0.0.0-py3.12.egg-info' (and everything under it)
+[3.506s] Copying ../../build/banyu_vision/banyu_vision.egg-info to /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_vision/lib/python3.12/site-packages/banyu_vision-0.0.0-py3.12.egg-info
+[3.509s] running install_scripts
+[3.884s] Installing letter_detection script to /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_vision/lib/banyu_vision
+[3.885s] Installing qr_detection script to /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_vision/lib/banyu_vision
+[3.885s] Installing rov_detection script to /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_vision/lib/banyu_vision
+[3.885s] writing list of installed files to '/home/leonardy/WS-ROS2-MINI-ROV/build/banyu_vision/install.log'
+[4.003s] Invoked command in '/home/leonardy/WS-ROS2-MINI-ROV/src/banyu_vision' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/leonardy/WS-ROS2-MINI-ROV/build/banyu_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_vision/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-ardupilot) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/banyu_vision build --build-base /home/leonardy/WS-ROS2-MINI-ROV/build/banyu_vision/build install --record /home/leonardy/WS-ROS2-MINI-ROV/build/banyu_vision/install.log --install-scripts $base/lib/banyu_vision --single-version-externally-managed install_data

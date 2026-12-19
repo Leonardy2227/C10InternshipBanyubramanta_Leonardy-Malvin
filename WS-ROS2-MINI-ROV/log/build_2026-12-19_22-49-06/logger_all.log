@@ -1,0 +1,766 @@
+[0.614s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-select', 'banyu_bt', '--symlink-install']
+[0.615s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['banyu_bt'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7e82c3c89430>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7e82c3c887a0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7e82c3c887a0>>)
+[0.740s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.741s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.741s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.742s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.742s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.742s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.742s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/leonardy/WS-ROS2-MINI-ROV'
+[0.743s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.744s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.744s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.744s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.744s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.744s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.744s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.745s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.745s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.853s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.853s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.853s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.853s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.853s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.854s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.854s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.854s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.855s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.855s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.855s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.856s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.856s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.856s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.856s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.856s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.857s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.857s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.857s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.857s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.857s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.857s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.857s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.858s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.858s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.858s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.858s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.858s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.859s] Level 1:colcon.colcon_core.package_identification:_identify(src/banyu_bt) by extensions ['ignore', 'ignore_ament_install']
+[0.859s] Level 1:colcon.colcon_core.package_identification:_identify(src/banyu_bt) by extension 'ignore'
+[0.859s] Level 1:colcon.colcon_core.package_identification:_identify(src/banyu_bt) by extension 'ignore_ament_install'
+[0.859s] Level 1:colcon.colcon_core.package_identification:_identify(src/banyu_bt) by extensions ['colcon_pkg']
+[0.859s] Level 1:colcon.colcon_core.package_identification:_identify(src/banyu_bt) by extension 'colcon_pkg'
+[0.860s] Level 1:colcon.colcon_core.package_identification:_identify(src/banyu_bt) by extensions ['colcon_meta']
+[0.860s] Level 1:colcon.colcon_core.package_identification:_identify(src/banyu_bt) by extension 'colcon_meta'
+[0.860s] Level 1:colcon.colcon_core.package_identification:_identify(src/banyu_bt) by extensions ['ros']
+[0.860s] Level 1:colcon.colcon_core.package_identification:_identify(src/banyu_bt) by extension 'ros'
+[0.867s] DEBUG:colcon.colcon_core.package_identification:Package 'src/banyu_bt' with type 'ros.ament_cmake' and name 'banyu_bt'
+[0.868s] Level 1:colcon.colcon_core.package_identification:_identify(src/banyu_description) by extensions ['ignore', 'ignore_ament_install']
+[0.868s] Level 1:colcon.colcon_core.package_identification:_identify(src/banyu_description) by extension 'ignore'
+[0.868s] Level 1:colcon.colcon_core.package_identification:_identify(src/banyu_description) by extension 'ignore_ament_install'
+[0.868s] Level 1:colcon.colcon_core.package_identification:_identify(src/banyu_description) by extensions ['colcon_pkg']
+[0.868s] Level 1:colcon.colcon_core.package_identification:_identify(src/banyu_description) by extension 'colcon_pkg'
+[0.868s] Level 1:colcon.colcon_core.package_identification:_identify(src/banyu_description) by extensions ['colcon_meta']
+[0.868s] Level 1:colcon.colcon_core.package_identification:_identify(src/banyu_description) by extension 'colcon_meta'
+[0.868s] Level 1:colcon.colcon_core.package_identification:_identify(src/banyu_description) by extensions ['ros']
+[0.868s] Level 1:colcon.colcon_core.package_identification:_identify(src/banyu_description) by extension 'ros'
+[0.870s] DEBUG:colcon.colcon_core.package_identification:Package 'src/banyu_description' with type 'ros.ament_cmake' and name 'banyu_description'
+[0.870s] Level 1:colcon.colcon_core.package_identification:_identify(src/banyu_vision) by extensions ['ignore', 'ignore_ament_install']
+[0.870s] Level 1:colcon.colcon_core.package_identification:_identify(src/banyu_vision) by extension 'ignore'
+[0.870s] Level 1:colcon.colcon_core.package_identification:_identify(src/banyu_vision) by extension 'ignore_ament_install'
+[0.871s] Level 1:colcon.colcon_core.package_identification:_identify(src/banyu_vision) by extensions ['colcon_pkg']
+[0.871s] Level 1:colcon.colcon_core.package_identification:_identify(src/banyu_vision) by extension 'colcon_pkg'
+[0.871s] Level 1:colcon.colcon_core.package_identification:_identify(src/banyu_vision) by extensions ['colcon_meta']
+[0.871s] Level 1:colcon.colcon_core.package_identification:_identify(src/banyu_vision) by extension 'colcon_meta'
+[0.871s] Level 1:colcon.colcon_core.package_identification:_identify(src/banyu_vision) by extensions ['ros']
+[0.871s] Level 1:colcon.colcon_core.package_identification:_identify(src/banyu_vision) by extension 'ros'
+[0.874s] DEBUG:colcon.colcon_core.package_identification:Package 'src/banyu_vision' with type 'ros.ament_python' and name 'banyu_vision'
+[0.874s] Level 1:colcon.colcon_core.package_identification:_identify(training) by extensions ['ignore', 'ignore_ament_install']
+[0.875s] Level 1:colcon.colcon_core.package_identification:_identify(training) by extension 'ignore'
+[0.875s] Level 1:colcon.colcon_core.package_identification:_identify(training) by extension 'ignore_ament_install'
+[0.875s] Level 1:colcon.colcon_core.package_identification:_identify(training) by extensions ['colcon_pkg']
+[0.875s] Level 1:colcon.colcon_core.package_identification:_identify(training) by extension 'colcon_pkg'
+[0.875s] Level 1:colcon.colcon_core.package_identification:_identify(training) by extensions ['colcon_meta']
+[0.875s] Level 1:colcon.colcon_core.package_identification:_identify(training) by extension 'colcon_meta'
+[0.875s] Level 1:colcon.colcon_core.package_identification:_identify(training) by extensions ['ros']
+[0.875s] Level 1:colcon.colcon_core.package_identification:_identify(training) by extension 'ros'
+[0.875s] Level 1:colcon.colcon_core.package_identification:_identify(training) by extensions ['cmake', 'python']
+[0.875s] Level 1:colcon.colcon_core.package_identification:_identify(training) by extension 'cmake'
+[0.876s] Level 1:colcon.colcon_core.package_identification:_identify(training) by extension 'python'
+[0.876s] Level 1:colcon.colcon_core.package_identification:_identify(training) by extensions ['python_setup_py']
+[0.876s] Level 1:colcon.colcon_core.package_identification:_identify(training) by extension 'python_setup_py'
+[0.876s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection) by extensions ['ignore', 'ignore_ament_install']
+[0.876s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection) by extension 'ignore'
+[0.876s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection) by extension 'ignore_ament_install'
+[0.876s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection) by extensions ['colcon_pkg']
+[0.877s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection) by extension 'colcon_pkg'
+[0.877s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection) by extensions ['colcon_meta']
+[0.877s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection) by extension 'colcon_meta'
+[0.877s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection) by extensions ['ros']
+[0.877s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection) by extension 'ros'
+[0.877s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection) by extensions ['cmake', 'python']
+[0.877s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection) by extension 'cmake'
+[0.877s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection) by extension 'python'
+[0.877s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection) by extensions ['python_setup_py']
+[0.878s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection) by extension 'python_setup_py'
+[0.878s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset) by extensions ['ignore', 'ignore_ament_install']
+[0.879s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset) by extension 'ignore'
+[0.879s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset) by extension 'ignore_ament_install'
+[0.879s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset) by extensions ['colcon_pkg']
+[0.879s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset) by extension 'colcon_pkg'
+[0.879s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset) by extensions ['colcon_meta']
+[0.879s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset) by extension 'colcon_meta'
+[0.879s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset) by extensions ['ros']
+[0.879s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset) by extension 'ros'
+[0.880s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset) by extensions ['cmake', 'python']
+[0.880s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset) by extension 'cmake'
+[0.880s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset) by extension 'python'
+[0.880s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset) by extensions ['python_setup_py']
+[0.880s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset) by extension 'python_setup_py'
+[0.880s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/test) by extensions ['ignore', 'ignore_ament_install']
+[0.881s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/test) by extension 'ignore'
+[0.881s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/test) by extension 'ignore_ament_install'
+[0.881s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/test) by extensions ['colcon_pkg']
+[0.881s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/test) by extension 'colcon_pkg'
+[0.881s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/test) by extensions ['colcon_meta']
+[0.881s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/test) by extension 'colcon_meta'
+[0.881s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/test) by extensions ['ros']
+[0.881s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/test) by extension 'ros'
+[0.881s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/test) by extensions ['cmake', 'python']
+[0.881s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/test) by extension 'cmake'
+[0.881s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/test) by extension 'python'
+[0.881s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/test) by extensions ['python_setup_py']
+[0.881s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/test) by extension 'python_setup_py'
+[0.882s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/test/images) by extensions ['ignore', 'ignore_ament_install']
+[0.882s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/test/images) by extension 'ignore'
+[0.882s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/test/images) by extension 'ignore_ament_install'
+[0.882s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/test/images) by extensions ['colcon_pkg']
+[0.882s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/test/images) by extension 'colcon_pkg'
+[0.882s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/test/images) by extensions ['colcon_meta']
+[0.882s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/test/images) by extension 'colcon_meta'
+[0.883s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/test/images) by extensions ['ros']
+[0.883s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/test/images) by extension 'ros'
+[0.883s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/test/images) by extensions ['cmake', 'python']
+[0.883s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/test/images) by extension 'cmake'
+[0.883s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/test/images) by extension 'python'
+[0.883s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/test/images) by extensions ['python_setup_py']
+[0.883s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/test/images) by extension 'python_setup_py'
+[0.883s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/test/labels) by extensions ['ignore', 'ignore_ament_install']
+[0.883s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/test/labels) by extension 'ignore'
+[0.883s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/test/labels) by extension 'ignore_ament_install'
+[0.883s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/test/labels) by extensions ['colcon_pkg']
+[0.883s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/test/labels) by extension 'colcon_pkg'
+[0.884s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/test/labels) by extensions ['colcon_meta']
+[0.884s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/test/labels) by extension 'colcon_meta'
+[0.884s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/test/labels) by extensions ['ros']
+[0.884s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/test/labels) by extension 'ros'
+[0.884s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/test/labels) by extensions ['cmake', 'python']
+[0.884s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/test/labels) by extension 'cmake'
+[0.884s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/test/labels) by extension 'python'
+[0.884s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/test/labels) by extensions ['python_setup_py']
+[0.884s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/test/labels) by extension 'python_setup_py'
+[0.884s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/train) by extensions ['ignore', 'ignore_ament_install']
+[0.884s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/train) by extension 'ignore'
+[0.885s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/train) by extension 'ignore_ament_install'
+[0.885s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/train) by extensions ['colcon_pkg']
+[0.885s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/train) by extension 'colcon_pkg'
+[0.885s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/train) by extensions ['colcon_meta']
+[0.885s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/train) by extension 'colcon_meta'
+[0.885s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/train) by extensions ['ros']
+[0.885s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/train) by extension 'ros'
+[0.885s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/train) by extensions ['cmake', 'python']
+[0.885s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/train) by extension 'cmake'
+[0.885s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/train) by extension 'python'
+[0.885s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/train) by extensions ['python_setup_py']
+[0.885s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/train) by extension 'python_setup_py'
+[0.886s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/train/images) by extensions ['ignore', 'ignore_ament_install']
+[0.886s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/train/images) by extension 'ignore'
+[0.886s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/train/images) by extension 'ignore_ament_install'
+[0.886s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/train/images) by extensions ['colcon_pkg']
+[0.886s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/train/images) by extension 'colcon_pkg'
+[0.886s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/train/images) by extensions ['colcon_meta']
+[0.886s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/train/images) by extension 'colcon_meta'
+[0.886s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/train/images) by extensions ['ros']
+[0.886s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/train/images) by extension 'ros'
+[0.886s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/train/images) by extensions ['cmake', 'python']
+[0.886s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/train/images) by extension 'cmake'
+[0.886s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/train/images) by extension 'python'
+[0.886s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/train/images) by extensions ['python_setup_py']
+[0.886s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/train/images) by extension 'python_setup_py'
+[0.887s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/train/labels) by extensions ['ignore', 'ignore_ament_install']
+[0.887s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/train/labels) by extension 'ignore'
+[0.887s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/train/labels) by extension 'ignore_ament_install'
+[0.887s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/train/labels) by extensions ['colcon_pkg']
+[0.887s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/train/labels) by extension 'colcon_pkg'
+[0.887s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/train/labels) by extensions ['colcon_meta']
+[0.887s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/train/labels) by extension 'colcon_meta'
+[0.887s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/train/labels) by extensions ['ros']
+[0.887s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/train/labels) by extension 'ros'
+[0.887s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/train/labels) by extensions ['cmake', 'python']
+[0.887s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/train/labels) by extension 'cmake'
+[0.887s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/train/labels) by extension 'python'
+[0.887s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/train/labels) by extensions ['python_setup_py']
+[0.887s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/train/labels) by extension 'python_setup_py'
+[0.888s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/valid) by extensions ['ignore', 'ignore_ament_install']
+[0.888s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/valid) by extension 'ignore'
+[0.888s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/valid) by extension 'ignore_ament_install'
+[0.888s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/valid) by extensions ['colcon_pkg']
+[0.888s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/valid) by extension 'colcon_pkg'
+[0.888s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/valid) by extensions ['colcon_meta']
+[0.888s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/valid) by extension 'colcon_meta'
+[0.888s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/valid) by extensions ['ros']
+[0.888s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/valid) by extension 'ros'
+[0.889s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/valid) by extensions ['cmake', 'python']
+[0.889s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/valid) by extension 'cmake'
+[0.889s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/valid) by extension 'python'
+[0.889s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/valid) by extensions ['python_setup_py']
+[0.889s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/valid) by extension 'python_setup_py'
+[0.889s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/valid/images) by extensions ['ignore', 'ignore_ament_install']
+[0.889s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/valid/images) by extension 'ignore'
+[0.890s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/valid/images) by extension 'ignore_ament_install'
+[0.890s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/valid/images) by extensions ['colcon_pkg']
+[0.890s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/valid/images) by extension 'colcon_pkg'
+[0.890s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/valid/images) by extensions ['colcon_meta']
+[0.890s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/valid/images) by extension 'colcon_meta'
+[0.890s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/valid/images) by extensions ['ros']
+[0.890s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/valid/images) by extension 'ros'
+[0.890s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/valid/images) by extensions ['cmake', 'python']
+[0.890s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/valid/images) by extension 'cmake'
+[0.890s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/valid/images) by extension 'python'
+[0.890s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/valid/images) by extensions ['python_setup_py']
+[0.890s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/valid/images) by extension 'python_setup_py'
+[0.891s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/valid/labels) by extensions ['ignore', 'ignore_ament_install']
+[0.891s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/valid/labels) by extension 'ignore'
+[0.891s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/valid/labels) by extension 'ignore_ament_install'
+[0.891s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/valid/labels) by extensions ['colcon_pkg']
+[0.891s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/valid/labels) by extension 'colcon_pkg'
+[0.891s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/valid/labels) by extensions ['colcon_meta']
+[0.891s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/valid/labels) by extension 'colcon_meta'
+[0.891s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/valid/labels) by extensions ['ros']
+[0.891s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/valid/labels) by extension 'ros'
+[0.892s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/valid/labels) by extensions ['cmake', 'python']
+[0.892s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/valid/labels) by extension 'cmake'
+[0.892s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/valid/labels) by extension 'python'
+[0.892s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/valid/labels) by extensions ['python_setup_py']
+[0.892s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/dataset/valid/labels) by extension 'python_setup_py'
+[0.893s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/runs) by extensions ['ignore', 'ignore_ament_install']
+[0.893s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/runs) by extension 'ignore'
+[0.893s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/runs) by extension 'ignore_ament_install'
+[0.893s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/runs) by extensions ['colcon_pkg']
+[0.893s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/runs) by extension 'colcon_pkg'
+[0.893s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/runs) by extensions ['colcon_meta']
+[0.893s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/runs) by extension 'colcon_meta'
+[0.893s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/runs) by extensions ['ros']
+[0.894s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/runs) by extension 'ros'
+[0.894s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/runs) by extensions ['cmake', 'python']
+[0.894s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/runs) by extension 'cmake'
+[0.894s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/runs) by extension 'python'
+[0.894s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/runs) by extensions ['python_setup_py']
+[0.894s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/runs) by extension 'python_setup_py'
+[0.894s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/runs/detect) by extensions ['ignore', 'ignore_ament_install']
+[0.895s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/runs/detect) by extension 'ignore'
+[0.895s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/runs/detect) by extension 'ignore_ament_install'
+[0.895s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/runs/detect) by extensions ['colcon_pkg']
+[0.895s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/runs/detect) by extension 'colcon_pkg'
+[0.895s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/runs/detect) by extensions ['colcon_meta']
+[0.895s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/runs/detect) by extension 'colcon_meta'
+[0.895s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/runs/detect) by extensions ['ros']
+[0.895s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/runs/detect) by extension 'ros'
+[0.895s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/runs/detect) by extensions ['cmake', 'python']
+[0.895s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/runs/detect) by extension 'cmake'
+[0.895s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/runs/detect) by extension 'python'
+[0.895s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/runs/detect) by extensions ['python_setup_py']
+[0.895s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/runs/detect) by extension 'python_setup_py'
+[0.896s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/runs/detect/weights) by extensions ['ignore', 'ignore_ament_install']
+[0.896s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/runs/detect/weights) by extension 'ignore'
+[0.896s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/runs/detect/weights) by extension 'ignore_ament_install'
+[0.896s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/runs/detect/weights) by extensions ['colcon_pkg']
+[0.896s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/runs/detect/weights) by extension 'colcon_pkg'
+[0.896s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/runs/detect/weights) by extensions ['colcon_meta']
+[0.897s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/runs/detect/weights) by extension 'colcon_meta'
+[0.897s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/runs/detect/weights) by extensions ['ros']
+[0.897s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/runs/detect/weights) by extension 'ros'
+[0.897s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/runs/detect/weights) by extensions ['cmake', 'python']
+[0.897s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/runs/detect/weights) by extension 'cmake'
+[0.897s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/runs/detect/weights) by extension 'python'
+[0.897s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/runs/detect/weights) by extensions ['python_setup_py']
+[0.897s] Level 1:colcon.colcon_core.package_identification:_identify(training/huruf_detection/runs/detect/weights) by extension 'python_setup_py'
+[0.898s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection) by extensions ['ignore', 'ignore_ament_install']
+[0.898s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection) by extension 'ignore'
+[0.898s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection) by extension 'ignore_ament_install'
+[0.899s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection) by extensions ['colcon_pkg']
+[0.899s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection) by extension 'colcon_pkg'
+[0.899s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection) by extensions ['colcon_meta']
+[0.899s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection) by extension 'colcon_meta'
+[0.899s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection) by extensions ['ros']
+[0.899s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection) by extension 'ros'
+[0.899s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection) by extensions ['cmake', 'python']
+[0.899s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection) by extension 'cmake'
+[0.900s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection) by extension 'python'
+[0.900s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection) by extensions ['python_setup_py']
+[0.900s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection) by extension 'python_setup_py'
+[0.900s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset) by extensions ['ignore', 'ignore_ament_install']
+[0.900s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset) by extension 'ignore'
+[0.901s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset) by extension 'ignore_ament_install'
+[0.901s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset) by extensions ['colcon_pkg']
+[0.901s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset) by extension 'colcon_pkg'
+[0.901s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset) by extensions ['colcon_meta']
+[0.901s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset) by extension 'colcon_meta'
+[0.901s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset) by extensions ['ros']
+[0.901s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset) by extension 'ros'
+[0.901s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset) by extensions ['cmake', 'python']
+[0.902s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset) by extension 'cmake'
+[0.902s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset) by extension 'python'
+[0.902s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset) by extensions ['python_setup_py']
+[0.902s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset) by extension 'python_setup_py'
+[0.902s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/test) by extensions ['ignore', 'ignore_ament_install']
+[0.903s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/test) by extension 'ignore'
+[0.903s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/test) by extension 'ignore_ament_install'
+[0.903s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/test) by extensions ['colcon_pkg']
+[0.903s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/test) by extension 'colcon_pkg'
+[0.903s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/test) by extensions ['colcon_meta']
+[0.903s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/test) by extension 'colcon_meta'
+[0.903s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/test) by extensions ['ros']
+[0.903s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/test) by extension 'ros'
+[0.903s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/test) by extensions ['cmake', 'python']
+[0.903s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/test) by extension 'cmake'
+[0.903s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/test) by extension 'python'
+[0.904s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/test) by extensions ['python_setup_py']
+[0.904s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/test) by extension 'python_setup_py'
+[0.904s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/test/images) by extensions ['ignore', 'ignore_ament_install']
+[0.904s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/test/images) by extension 'ignore'
+[0.905s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/test/images) by extension 'ignore_ament_install'
+[0.905s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/test/images) by extensions ['colcon_pkg']
+[0.905s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/test/images) by extension 'colcon_pkg'
+[0.905s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/test/images) by extensions ['colcon_meta']
+[0.905s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/test/images) by extension 'colcon_meta'
+[0.905s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/test/images) by extensions ['ros']
+[0.905s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/test/images) by extension 'ros'
+[0.905s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/test/images) by extensions ['cmake', 'python']
+[0.905s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/test/images) by extension 'cmake'
+[0.906s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/test/images) by extension 'python'
+[0.906s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/test/images) by extensions ['python_setup_py']
+[0.906s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/test/images) by extension 'python_setup_py'
+[0.906s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/test/labels) by extensions ['ignore', 'ignore_ament_install']
+[0.907s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/test/labels) by extension 'ignore'
+[0.907s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/test/labels) by extension 'ignore_ament_install'
+[0.907s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/test/labels) by extensions ['colcon_pkg']
+[0.907s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/test/labels) by extension 'colcon_pkg'
+[0.908s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/test/labels) by extensions ['colcon_meta']
+[0.908s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/test/labels) by extension 'colcon_meta'
+[0.908s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/test/labels) by extensions ['ros']
+[0.908s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/test/labels) by extension 'ros'
+[0.908s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/test/labels) by extensions ['cmake', 'python']
+[0.909s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/test/labels) by extension 'cmake'
+[0.909s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/test/labels) by extension 'python'
+[0.909s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/test/labels) by extensions ['python_setup_py']
+[0.909s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/test/labels) by extension 'python_setup_py'
+[0.909s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/train) by extensions ['ignore', 'ignore_ament_install']
+[0.909s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/train) by extension 'ignore'
+[0.910s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/train) by extension 'ignore_ament_install'
+[0.910s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/train) by extensions ['colcon_pkg']
+[0.910s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/train) by extension 'colcon_pkg'
+[0.910s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/train) by extensions ['colcon_meta']
+[0.910s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/train) by extension 'colcon_meta'
+[0.910s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/train) by extensions ['ros']
+[0.910s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/train) by extension 'ros'
+[0.910s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/train) by extensions ['cmake', 'python']
+[0.910s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/train) by extension 'cmake'
+[0.910s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/train) by extension 'python'
+[0.910s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/train) by extensions ['python_setup_py']
+[0.910s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/train) by extension 'python_setup_py'
+[0.911s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/train/images) by extensions ['ignore', 'ignore_ament_install']
+[0.911s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/train/images) by extension 'ignore'
+[0.911s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/train/images) by extension 'ignore_ament_install'
+[0.911s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/train/images) by extensions ['colcon_pkg']
+[0.911s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/train/images) by extension 'colcon_pkg'
+[0.911s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/train/images) by extensions ['colcon_meta']
+[0.911s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/train/images) by extension 'colcon_meta'
+[0.911s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/train/images) by extensions ['ros']
+[0.911s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/train/images) by extension 'ros'
+[0.912s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/train/images) by extensions ['cmake', 'python']
+[0.912s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/train/images) by extension 'cmake'
+[0.912s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/train/images) by extension 'python'
+[0.912s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/train/images) by extensions ['python_setup_py']
+[0.912s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/train/images) by extension 'python_setup_py'
+[0.912s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/train/labels) by extensions ['ignore', 'ignore_ament_install']
+[0.913s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/train/labels) by extension 'ignore'
+[0.913s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/train/labels) by extension 'ignore_ament_install'
+[0.913s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/train/labels) by extensions ['colcon_pkg']
+[0.913s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/train/labels) by extension 'colcon_pkg'
+[0.913s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/train/labels) by extensions ['colcon_meta']
+[0.913s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/train/labels) by extension 'colcon_meta'
+[0.913s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/train/labels) by extensions ['ros']
+[0.913s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/train/labels) by extension 'ros'
+[0.913s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/train/labels) by extensions ['cmake', 'python']
+[0.913s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/train/labels) by extension 'cmake'
+[0.914s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/train/labels) by extension 'python'
+[0.914s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/train/labels) by extensions ['python_setup_py']
+[0.914s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/train/labels) by extension 'python_setup_py'
+[0.914s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/valid) by extensions ['ignore', 'ignore_ament_install']
+[0.914s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/valid) by extension 'ignore'
+[0.915s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/valid) by extension 'ignore_ament_install'
+[0.915s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/valid) by extensions ['colcon_pkg']
+[0.915s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/valid) by extension 'colcon_pkg'
+[0.915s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/valid) by extensions ['colcon_meta']
+[0.915s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/valid) by extension 'colcon_meta'
+[0.915s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/valid) by extensions ['ros']
+[0.915s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/valid) by extension 'ros'
+[0.915s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/valid) by extensions ['cmake', 'python']
+[0.915s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/valid) by extension 'cmake'
+[0.915s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/valid) by extension 'python'
+[0.916s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/valid) by extensions ['python_setup_py']
+[0.916s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/valid) by extension 'python_setup_py'
+[0.916s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/valid/images) by extensions ['ignore', 'ignore_ament_install']
+[0.917s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/valid/images) by extension 'ignore'
+[0.917s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/valid/images) by extension 'ignore_ament_install'
+[0.917s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/valid/images) by extensions ['colcon_pkg']
+[0.917s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/valid/images) by extension 'colcon_pkg'
+[0.918s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/valid/images) by extensions ['colcon_meta']
+[0.918s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/valid/images) by extension 'colcon_meta'
+[0.918s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/valid/images) by extensions ['ros']
+[0.918s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/valid/images) by extension 'ros'
+[0.918s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/valid/images) by extensions ['cmake', 'python']
+[0.918s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/valid/images) by extension 'cmake'
+[0.918s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/valid/images) by extension 'python'
+[0.918s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/valid/images) by extensions ['python_setup_py']
+[0.918s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/valid/images) by extension 'python_setup_py'
+[0.919s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/valid/labels) by extensions ['ignore', 'ignore_ament_install']
+[0.919s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/valid/labels) by extension 'ignore'
+[0.919s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/valid/labels) by extension 'ignore_ament_install'
+[0.919s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/valid/labels) by extensions ['colcon_pkg']
+[0.919s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/valid/labels) by extension 'colcon_pkg'
+[0.919s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/valid/labels) by extensions ['colcon_meta']
+[0.919s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/valid/labels) by extension 'colcon_meta'
+[0.919s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/valid/labels) by extensions ['ros']
+[0.920s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/valid/labels) by extension 'ros'
+[0.920s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/valid/labels) by extensions ['cmake', 'python']
+[0.920s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/valid/labels) by extension 'cmake'
+[0.920s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/valid/labels) by extension 'python'
+[0.920s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/valid/labels) by extensions ['python_setup_py']
+[0.920s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/dataset/valid/labels) by extension 'python_setup_py'
+[0.920s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/runs) by extensions ['ignore', 'ignore_ament_install']
+[0.921s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/runs) by extension 'ignore'
+[0.921s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/runs) by extension 'ignore_ament_install'
+[0.921s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/runs) by extensions ['colcon_pkg']
+[0.921s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/runs) by extension 'colcon_pkg'
+[0.921s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/runs) by extensions ['colcon_meta']
+[0.921s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/runs) by extension 'colcon_meta'
+[0.921s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/runs) by extensions ['ros']
+[0.921s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/runs) by extension 'ros'
+[0.921s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/runs) by extensions ['cmake', 'python']
+[0.921s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/runs) by extension 'cmake'
+[0.921s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/runs) by extension 'python'
+[0.921s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/runs) by extensions ['python_setup_py']
+[0.921s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/runs) by extension 'python_setup_py'
+[0.922s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/runs/detect) by extensions ['ignore', 'ignore_ament_install']
+[0.922s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/runs/detect) by extension 'ignore'
+[0.922s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/runs/detect) by extension 'ignore_ament_install'
+[0.922s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/runs/detect) by extensions ['colcon_pkg']
+[0.922s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/runs/detect) by extension 'colcon_pkg'
+[0.922s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/runs/detect) by extensions ['colcon_meta']
+[0.922s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/runs/detect) by extension 'colcon_meta'
+[0.922s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/runs/detect) by extensions ['ros']
+[0.923s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/runs/detect) by extension 'ros'
+[0.923s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/runs/detect) by extensions ['cmake', 'python']
+[0.923s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/runs/detect) by extension 'cmake'
+[0.923s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/runs/detect) by extension 'python'
+[0.923s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/runs/detect) by extensions ['python_setup_py']
+[0.923s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/runs/detect) by extension 'python_setup_py'
+[0.923s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/runs/detect/weights) by extensions ['ignore', 'ignore_ament_install']
+[0.923s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/runs/detect/weights) by extension 'ignore'
+[0.924s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/runs/detect/weights) by extension 'ignore_ament_install'
+[0.924s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/runs/detect/weights) by extensions ['colcon_pkg']
+[0.924s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/runs/detect/weights) by extension 'colcon_pkg'
+[0.924s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/runs/detect/weights) by extensions ['colcon_meta']
+[0.924s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/runs/detect/weights) by extension 'colcon_meta'
+[0.924s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/runs/detect/weights) by extensions ['ros']
+[0.924s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/runs/detect/weights) by extension 'ros'
+[0.924s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/runs/detect/weights) by extensions ['cmake', 'python']
+[0.924s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/runs/detect/weights) by extension 'cmake'
+[0.924s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/runs/detect/weights) by extension 'python'
+[0.925s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/runs/detect/weights) by extensions ['python_setup_py']
+[0.925s] Level 1:colcon.colcon_core.package_identification:_identify(training/pipe_detection/runs/detect/weights) by extension 'python_setup_py'
+[0.925s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection) by extensions ['ignore', 'ignore_ament_install']
+[0.925s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection) by extension 'ignore'
+[0.925s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection) by extension 'ignore_ament_install'
+[0.926s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection) by extensions ['colcon_pkg']
+[0.926s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection) by extension 'colcon_pkg'
+[0.926s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection) by extensions ['colcon_meta']
+[0.926s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection) by extension 'colcon_meta'
+[0.926s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection) by extensions ['ros']
+[0.926s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection) by extension 'ros'
+[0.926s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection) by extensions ['cmake', 'python']
+[0.926s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection) by extension 'cmake'
+[0.926s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection) by extension 'python'
+[0.926s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection) by extensions ['python_setup_py']
+[0.926s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection) by extension 'python_setup_py'
+[0.926s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset) by extensions ['ignore', 'ignore_ament_install']
+[0.927s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset) by extension 'ignore'
+[0.927s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset) by extension 'ignore_ament_install'
+[0.927s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset) by extensions ['colcon_pkg']
+[0.927s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset) by extension 'colcon_pkg'
+[0.927s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset) by extensions ['colcon_meta']
+[0.927s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset) by extension 'colcon_meta'
+[0.927s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset) by extensions ['ros']
+[0.927s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset) by extension 'ros'
+[0.927s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset) by extensions ['cmake', 'python']
+[0.927s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset) by extension 'cmake'
+[0.927s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset) by extension 'python'
+[0.927s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset) by extensions ['python_setup_py']
+[0.927s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset) by extension 'python_setup_py'
+[0.928s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/test) by extensions ['ignore', 'ignore_ament_install']
+[0.928s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/test) by extension 'ignore'
+[0.928s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/test) by extension 'ignore_ament_install'
+[0.928s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/test) by extensions ['colcon_pkg']
+[0.928s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/test) by extension 'colcon_pkg'
+[0.928s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/test) by extensions ['colcon_meta']
+[0.928s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/test) by extension 'colcon_meta'
+[0.928s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/test) by extensions ['ros']
+[0.928s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/test) by extension 'ros'
+[0.929s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/test) by extensions ['cmake', 'python']
+[0.929s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/test) by extension 'cmake'
+[0.929s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/test) by extension 'python'
+[0.929s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/test) by extensions ['python_setup_py']
+[0.929s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/test) by extension 'python_setup_py'
+[0.929s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/test/images) by extensions ['ignore', 'ignore_ament_install']
+[0.930s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/test/images) by extension 'ignore'
+[0.930s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/test/images) by extension 'ignore_ament_install'
+[0.930s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/test/images) by extensions ['colcon_pkg']
+[0.931s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/test/images) by extension 'colcon_pkg'
+[0.931s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/test/images) by extensions ['colcon_meta']
+[0.931s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/test/images) by extension 'colcon_meta'
+[0.931s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/test/images) by extensions ['ros']
+[0.932s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/test/images) by extension 'ros'
+[0.932s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/test/images) by extensions ['cmake', 'python']
+[0.932s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/test/images) by extension 'cmake'
+[0.932s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/test/images) by extension 'python'
+[0.933s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/test/images) by extensions ['python_setup_py']
+[0.933s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/test/images) by extension 'python_setup_py'
+[0.933s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/test/labels) by extensions ['ignore', 'ignore_ament_install']
+[0.934s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/test/labels) by extension 'ignore'
+[0.934s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/test/labels) by extension 'ignore_ament_install'
+[0.934s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/test/labels) by extensions ['colcon_pkg']
+[0.934s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/test/labels) by extension 'colcon_pkg'
+[0.934s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/test/labels) by extensions ['colcon_meta']
+[0.934s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/test/labels) by extension 'colcon_meta'
+[0.934s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/test/labels) by extensions ['ros']
+[0.935s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/test/labels) by extension 'ros'
+[0.935s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/test/labels) by extensions ['cmake', 'python']
+[0.935s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/test/labels) by extension 'cmake'
+[0.935s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/test/labels) by extension 'python'
+[0.935s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/test/labels) by extensions ['python_setup_py']
+[0.935s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/test/labels) by extension 'python_setup_py'
+[0.936s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/train) by extensions ['ignore', 'ignore_ament_install']
+[0.936s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/train) by extension 'ignore'
+[0.936s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/train) by extension 'ignore_ament_install'
+[0.936s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/train) by extensions ['colcon_pkg']
+[0.937s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/train) by extension 'colcon_pkg'
+[0.937s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/train) by extensions ['colcon_meta']
+[0.937s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/train) by extension 'colcon_meta'
+[0.937s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/train) by extensions ['ros']
+[0.937s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/train) by extension 'ros'
+[0.937s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/train) by extensions ['cmake', 'python']
+[0.937s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/train) by extension 'cmake'
+[0.937s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/train) by extension 'python'
+[0.937s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/train) by extensions ['python_setup_py']
+[0.938s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/train) by extension 'python_setup_py'
+[0.938s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/train/images) by extensions ['ignore', 'ignore_ament_install']
+[0.939s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/train/images) by extension 'ignore'
+[0.939s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/train/images) by extension 'ignore_ament_install'
+[0.939s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/train/images) by extensions ['colcon_pkg']
+[0.939s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/train/images) by extension 'colcon_pkg'
+[0.939s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/train/images) by extensions ['colcon_meta']
+[0.939s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/train/images) by extension 'colcon_meta'
+[0.939s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/train/images) by extensions ['ros']
+[0.939s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/train/images) by extension 'ros'
+[0.939s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/train/images) by extensions ['cmake', 'python']
+[0.939s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/train/images) by extension 'cmake'
+[0.940s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/train/images) by extension 'python'
+[0.940s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/train/images) by extensions ['python_setup_py']
+[0.940s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/train/images) by extension 'python_setup_py'
+[0.940s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/train/labels) by extensions ['ignore', 'ignore_ament_install']
+[0.941s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/train/labels) by extension 'ignore'
+[0.941s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/train/labels) by extension 'ignore_ament_install'
+[0.941s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/train/labels) by extensions ['colcon_pkg']
+[0.941s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/train/labels) by extension 'colcon_pkg'
+[0.941s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/train/labels) by extensions ['colcon_meta']
+[0.941s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/train/labels) by extension 'colcon_meta'
+[0.941s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/train/labels) by extensions ['ros']
+[0.941s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/train/labels) by extension 'ros'
+[0.941s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/train/labels) by extensions ['cmake', 'python']
+[0.942s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/train/labels) by extension 'cmake'
+[0.942s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/train/labels) by extension 'python'
+[0.942s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/train/labels) by extensions ['python_setup_py']
+[0.942s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/train/labels) by extension 'python_setup_py'
+[0.943s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/valid) by extensions ['ignore', 'ignore_ament_install']
+[0.943s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/valid) by extension 'ignore'
+[0.943s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/valid) by extension 'ignore_ament_install'
+[0.943s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/valid) by extensions ['colcon_pkg']
+[0.943s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/valid) by extension 'colcon_pkg'
+[0.943s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/valid) by extensions ['colcon_meta']
+[0.943s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/valid) by extension 'colcon_meta'
+[0.943s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/valid) by extensions ['ros']
+[0.943s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/valid) by extension 'ros'
+[0.944s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/valid) by extensions ['cmake', 'python']
+[0.944s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/valid) by extension 'cmake'
+[0.944s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/valid) by extension 'python'
+[0.944s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/valid) by extensions ['python_setup_py']
+[0.944s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/valid) by extension 'python_setup_py'
+[0.945s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/valid/images) by extensions ['ignore', 'ignore_ament_install']
+[0.945s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/valid/images) by extension 'ignore'
+[0.945s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/valid/images) by extension 'ignore_ament_install'
+[0.946s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/valid/images) by extensions ['colcon_pkg']
+[0.946s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/valid/images) by extension 'colcon_pkg'
+[0.946s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/valid/images) by extensions ['colcon_meta']
+[0.946s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/valid/images) by extension 'colcon_meta'
+[0.946s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/valid/images) by extensions ['ros']
+[0.946s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/valid/images) by extension 'ros'
+[0.946s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/valid/images) by extensions ['cmake', 'python']
+[0.946s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/valid/images) by extension 'cmake'
+[0.946s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/valid/images) by extension 'python'
+[0.946s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/valid/images) by extensions ['python_setup_py']
+[0.947s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/valid/images) by extension 'python_setup_py'
+[0.947s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/valid/labels) by extensions ['ignore', 'ignore_ament_install']
+[0.947s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/valid/labels) by extension 'ignore'
+[0.948s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/valid/labels) by extension 'ignore_ament_install'
+[0.948s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/valid/labels) by extensions ['colcon_pkg']
+[0.948s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/valid/labels) by extension 'colcon_pkg'
+[0.948s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/valid/labels) by extensions ['colcon_meta']
+[0.948s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/valid/labels) by extension 'colcon_meta'
+[0.948s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/valid/labels) by extensions ['ros']
+[0.948s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/valid/labels) by extension 'ros'
+[0.948s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/valid/labels) by extensions ['cmake', 'python']
+[0.948s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/valid/labels) by extension 'cmake'
+[0.948s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/valid/labels) by extension 'python'
+[0.948s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/valid/labels) by extensions ['python_setup_py']
+[0.948s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/dataset/valid/labels) by extension 'python_setup_py'
+[0.949s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/runs) by extensions ['ignore', 'ignore_ament_install']
+[0.949s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/runs) by extension 'ignore'
+[0.949s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/runs) by extension 'ignore_ament_install'
+[0.950s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/runs) by extensions ['colcon_pkg']
+[0.950s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/runs) by extension 'colcon_pkg'
+[0.950s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/runs) by extensions ['colcon_meta']
+[0.950s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/runs) by extension 'colcon_meta'
+[0.950s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/runs) by extensions ['ros']
+[0.950s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/runs) by extension 'ros'
+[0.950s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/runs) by extensions ['cmake', 'python']
+[0.950s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/runs) by extension 'cmake'
+[0.951s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/runs) by extension 'python'
+[0.951s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/runs) by extensions ['python_setup_py']
+[0.951s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/runs) by extension 'python_setup_py'
+[0.951s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/runs/detect) by extensions ['ignore', 'ignore_ament_install']
+[0.952s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/runs/detect) by extension 'ignore'
+[0.952s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/runs/detect) by extension 'ignore_ament_install'
+[0.952s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/runs/detect) by extensions ['colcon_pkg']
+[0.952s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/runs/detect) by extension 'colcon_pkg'
+[0.952s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/runs/detect) by extensions ['colcon_meta']
+[0.952s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/runs/detect) by extension 'colcon_meta'
+[0.953s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/runs/detect) by extensions ['ros']
+[0.953s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/runs/detect) by extension 'ros'
+[0.953s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/runs/detect) by extensions ['cmake', 'python']
+[0.953s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/runs/detect) by extension 'cmake'
+[0.953s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/runs/detect) by extension 'python'
+[0.953s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/runs/detect) by extensions ['python_setup_py']
+[0.953s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/runs/detect) by extension 'python_setup_py'
+[0.954s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/runs/detect/weights) by extensions ['ignore', 'ignore_ament_install']
+[0.954s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/runs/detect/weights) by extension 'ignore'
+[0.954s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/runs/detect/weights) by extension 'ignore_ament_install'
+[0.954s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/runs/detect/weights) by extensions ['colcon_pkg']
+[0.955s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/runs/detect/weights) by extension 'colcon_pkg'
+[0.955s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/runs/detect/weights) by extensions ['colcon_meta']
+[0.955s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/runs/detect/weights) by extension 'colcon_meta'
+[0.955s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/runs/detect/weights) by extensions ['ros']
+[0.955s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/runs/detect/weights) by extension 'ros'
+[0.955s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/runs/detect/weights) by extensions ['cmake', 'python']
+[0.955s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/runs/detect/weights) by extension 'cmake'
+[0.955s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/runs/detect/weights) by extension 'python'
+[0.956s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/runs/detect/weights) by extensions ['python_setup_py']
+[0.956s] Level 1:colcon.colcon_core.package_identification:_identify(training/qr_detection/runs/detect/weights) by extension 'python_setup_py'
+[0.956s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.956s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.956s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.956s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.956s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[1.008s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'banyu_vision' in 'src/banyu_vision'
+[1.008s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'banyu_description' in 'src/banyu_description'
+[1.010s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[1.010s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[1.026s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/leonardy/perception_ws/install
+[1.036s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 5 installed packages in /home/leonardy/vrx_ws/install
+[1.040s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 404 installed packages in /opt/ros/jazzy
+[1.047s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[1.190s] Level 5:colcon.colcon_core.verb:set package 'banyu_bt' build argument 'cmake_args' from command line to 'None'
+[1.190s] Level 5:colcon.colcon_core.verb:set package 'banyu_bt' build argument 'cmake_target' from command line to 'None'
+[1.190s] Level 5:colcon.colcon_core.verb:set package 'banyu_bt' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.190s] Level 5:colcon.colcon_core.verb:set package 'banyu_bt' build argument 'cmake_clean_cache' from command line to 'False'
+[1.190s] Level 5:colcon.colcon_core.verb:set package 'banyu_bt' build argument 'cmake_clean_first' from command line to 'False'
+[1.190s] Level 5:colcon.colcon_core.verb:set package 'banyu_bt' build argument 'cmake_force_configure' from command line to 'False'
+[1.190s] Level 5:colcon.colcon_core.verb:set package 'banyu_bt' build argument 'ament_cmake_args' from command line to 'None'
+[1.190s] Level 5:colcon.colcon_core.verb:set package 'banyu_bt' build argument 'catkin_cmake_args' from command line to 'None'
+[1.190s] Level 5:colcon.colcon_core.verb:set package 'banyu_bt' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.190s] DEBUG:colcon.colcon_core.verb:Building package 'banyu_bt' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/leonardy/WS-ROS2-MINI-ROV/build/banyu_bt', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt', 'merge_install': False, 'path': '/home/leonardy/WS-ROS2-MINI-ROV/src/banyu_bt', 'symlink_install': True, 'test_result_base': None}
+[1.190s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[1.193s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[1.195s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/leonardy/WS-ROS2-MINI-ROV/src/banyu_bt' with build type 'ament_cmake'
+[1.195s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/leonardy/WS-ROS2-MINI-ROV/src/banyu_bt'
+[1.212s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[1.213s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.213s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.253s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/leonardy/WS-ROS2-MINI-ROV/build/banyu_bt': AMENT_PREFIX_PATH=/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_vision:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_vision/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-ardupilot) /usr/bin/cmake --build /home/leonardy/WS-ROS2-MINI-ROV/build/banyu_bt -- -j16 -l16
+[30.745s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/leonardy/WS-ROS2-MINI-ROV/build/banyu_bt' returned '0': AMENT_PREFIX_PATH=/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_vision:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_vision/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-ardupilot) /usr/bin/cmake --build /home/leonardy/WS-ROS2-MINI-ROV/build/banyu_bt -- -j16 -l16
+[30.773s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/leonardy/WS-ROS2-MINI-ROV/build/banyu_bt': AMENT_PREFIX_PATH=/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_vision:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_vision/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-ardupilot) /usr/bin/cmake --install /home/leonardy/WS-ROS2-MINI-ROV/build/banyu_bt
+[30.854s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(banyu_bt)
+[30.856s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/leonardy/WS-ROS2-MINI-ROV/build/banyu_bt' returned '0': AMENT_PREFIX_PATH=/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_vision:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_vision/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-ardupilot) /usr/bin/cmake --install /home/leonardy/WS-ROS2-MINI-ROV/build/banyu_bt
+[30.872s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt' for CMake module files
+[30.873s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt' for CMake config files
+[30.873s] Level 1:colcon.colcon_core.shell:create_environment_hook('banyu_bt', 'cmake_prefix_path')
+[30.873s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/hook/cmake_prefix_path.ps1'
+[30.875s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/hook/cmake_prefix_path.dsv'
+[30.877s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/hook/cmake_prefix_path.sh'
+[30.878s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/lib'
+[30.879s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/bin'
+[30.879s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/lib/pkgconfig/banyu_bt.pc'
+[30.879s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/lib/python3.12/site-packages'
+[30.880s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/bin'
+[30.880s] INFO:colcon.colcon_core.shell:Creating package script '/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/package.ps1'
+[30.881s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/package.dsv'
+[30.882s] INFO:colcon.colcon_core.shell:Creating package script '/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/package.sh'
+[30.885s] INFO:colcon.colcon_core.shell:Creating package script '/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/package.bash'
+[30.890s] INFO:colcon.colcon_core.shell:Creating package script '/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/package.zsh'
+[30.893s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/colcon-core/packages/banyu_bt)
+[30.895s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(banyu_bt)
+[30.895s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt' for CMake module files
+[30.896s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt' for CMake config files
+[30.896s] Level 1:colcon.colcon_core.shell:create_environment_hook('banyu_bt', 'cmake_prefix_path')
+[30.897s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/hook/cmake_prefix_path.ps1'
+[30.898s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/hook/cmake_prefix_path.dsv'
+[30.899s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/hook/cmake_prefix_path.sh'
+[30.900s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/lib'
+[30.900s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/bin'
+[30.900s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/lib/pkgconfig/banyu_bt.pc'
+[30.901s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/lib/python3.12/site-packages'
+[30.901s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/bin'
+[30.902s] INFO:colcon.colcon_core.shell:Creating package script '/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/package.ps1'
+[30.904s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/package.dsv'
+[30.904s] INFO:colcon.colcon_core.shell:Creating package script '/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/package.sh'
+[30.905s] INFO:colcon.colcon_core.shell:Creating package script '/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/package.bash'
+[30.906s] INFO:colcon.colcon_core.shell:Creating package script '/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/banyu_bt/package.zsh'
+[30.907s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt/share/colcon-core/packages/banyu_bt)
+[30.907s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[30.908s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[30.909s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[30.909s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[30.937s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[30.938s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[30.938s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[30.985s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[30.986s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/leonardy/WS-ROS2-MINI-ROV/install/local_setup.ps1'
+[30.989s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/leonardy/WS-ROS2-MINI-ROV/install/_local_setup_util_ps1.py'
+[30.991s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/leonardy/WS-ROS2-MINI-ROV/install/setup.ps1'
+[31.001s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/leonardy/WS-ROS2-MINI-ROV/install/local_setup.sh'
+[31.004s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/leonardy/WS-ROS2-MINI-ROV/install/_local_setup_util_sh.py'
+[31.007s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/leonardy/WS-ROS2-MINI-ROV/install/setup.sh'
+[31.013s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/leonardy/WS-ROS2-MINI-ROV/install/local_setup.bash'
+[31.015s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/leonardy/WS-ROS2-MINI-ROV/install/setup.bash'
+[31.018s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/leonardy/WS-ROS2-MINI-ROV/install/local_setup.zsh'
+[31.020s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/leonardy/WS-ROS2-MINI-ROV/install/setup.zsh'

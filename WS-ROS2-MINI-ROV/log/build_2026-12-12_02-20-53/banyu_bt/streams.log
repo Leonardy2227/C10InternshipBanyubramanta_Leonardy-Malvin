@@ -1,0 +1,59 @@
+[0.013s] Invoking command in '/home/leonardy/WS-ROS2-MINI-ROV/build/banyu_bt': AMENT_PREFIX_PATH=/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_vision:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_vision/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-ardupilot) /usr/bin/cmake /home/leonardy/WS-ROS2-MINI-ROV/src/banyu_bt -DCMAKE_INSTALL_PREFIX=/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt
+[0.128s] -- The C compiler identification is GNU 13.3.0
+[0.249s] -- The CXX compiler identification is GNU 13.3.0
+[0.293s] -- Detecting C compiler ABI info
+[0.462s] -- Detecting C compiler ABI info - done
+[0.473s] -- Check for working C compiler: /usr/lib/ccache/cc - skipped
+[0.473s] -- Detecting C compile features
+[0.474s] -- Detecting C compile features - done
+[0.498s] -- Detecting CXX compiler ABI info
+[0.667s] -- Detecting CXX compiler ABI info - done
+[0.679s] -- Check for working CXX compiler: /usr/lib/ccache/c++ - skipped
+[0.679s] -- Detecting CXX compile features
+[0.680s] -- Detecting CXX compile features - done
+[0.687s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.962s] -- Found Python3: /home/leonardy/venv-ardupilot/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.211s] -- Found rclcpp: 28.1.22 (/opt/ros/jazzy/share/rclcpp/cmake)
+[1.300s] -- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.328s] -- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.362s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.404s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.548s] -- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.555s] -- Found rmw_fastrtps_cpp: 8.4.4 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.739s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[1.781s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[1.822s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.970s] -- Found behaviortree_cpp: 4.11.0 (/opt/ros/jazzy/share/behaviortree_cpp/cmake)
+[1.980s] -- Found geometry_msgs: 5.3.8 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[2.034s] -- Found sensor_msgs: 5.3.8 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[2.295s] -- Configuring done (2.3s)
+[2.322s] -- Generating done (0.0s)
+[2.332s] -- Build files have been written to: /home/leonardy/WS-ROS2-MINI-ROV/build/banyu_bt
+[2.356s] Invoked command in '/home/leonardy/WS-ROS2-MINI-ROV/build/banyu_bt' returned '0': AMENT_PREFIX_PATH=/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_vision:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_vision/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-ardupilot) /usr/bin/cmake /home/leonardy/WS-ROS2-MINI-ROV/src/banyu_bt -DCMAKE_INSTALL_PREFIX=/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_bt
+[2.357s] Invoking command in '/home/leonardy/WS-ROS2-MINI-ROV/build/banyu_bt': AMENT_PREFIX_PATH=/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_vision:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_vision/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-ardupilot) /usr/bin/cmake --build /home/leonardy/WS-ROS2-MINI-ROV/build/banyu_bt -- -j16 -l16
+[2.459s] [ 62%] Building CXX object CMakeFiles/banyu_bt_nodes.dir/src/vision_nodes.cpp.o
+[2.459s] [ 62%] Building CXX object CMakeFiles/banyu_bt_nodes.dir/src/depth_nodes.cpp.o
+[2.460s] [ 62%] Building CXX object CMakeFiles/banyu_bt_nodes.dir/src/mission_context.cpp.o
+[2.460s] [ 62%] Building CXX object CMakeFiles/banyu_bt_nodes.dir/src/servo_nodes.cpp.o
+[2.460s] [ 62%] Building CXX object CMakeFiles/banyu_bt_nodes.dir/src/motion_nodes.cpp.o
+[32.490s] [ 75%] Linking CXX static library libbanyu_bt_nodes.a
+[33.017s] [ 75%] Built target banyu_bt_nodes
+[33.057s] [ 87%] Building CXX object CMakeFiles/bt_runner.dir/src/bt_runner.cpp.o
+[46.173s] /home/leonardy/WS-ROS2-MINI-ROV/src/banyu_bt/src/bt_runner.cpp: In instantiation of ‘T banyu_bt::{anonymous}::getParam(rclcpp::Node&, const std::string&, const T&) [with T = std::__cxx11::basic_string<char>; std::string = std::__cxx11::basic_string<char>]’:
+[46.174s] /home/leonardy/WS-ROS2-MINI-ROV/src/banyu_bt/src/bt_runner.cpp:61:42:   required from here
+[46.174s] /home/leonardy/WS-ROS2-MINI-ROV/src/banyu_bt/src/bt_runner.cpp:44:47: error: ‘class std::__cxx11::basic_string<char>’ has no member named ‘get’
+[46.174s]    44 |   return node.declare_parameter<T>(name, def).get();
+[46.174s]       |          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~
+[46.174s] /home/leonardy/WS-ROS2-MINI-ROV/src/banyu_bt/src/bt_runner.cpp: In instantiation of ‘T banyu_bt::{anonymous}::getParam(rclcpp::Node&, const std::string&, const T&) [with T = std::vector<std::__cxx11::basic_string<char> >; std::string = std::__cxx11::basic_string<char>]’:
+[46.174s] /home/leonardy/WS-ROS2-MINI-ROV/src/banyu_bt/src/bt_runner.cpp:78:39:   required from here
+[46.174s] /home/leonardy/WS-ROS2-MINI-ROV/src/banyu_bt/src/bt_runner.cpp:44:47: error: ‘class std::vector<std::__cxx11::basic_string<char> >’ has no member named ‘get’
+[46.174s] /home/leonardy/WS-ROS2-MINI-ROV/src/banyu_bt/src/bt_runner.cpp: In instantiation of ‘T banyu_bt::{anonymous}::getParam(rclcpp::Node&, const std::string&, const T&) [with T = double; std::string = std::__cxx11::basic_string<char>]’:
+[46.174s] /home/leonardy/WS-ROS2-MINI-ROV/src/banyu_bt/src/bt_runner.cpp:79:31:   required from here
+[46.174s] /home/leonardy/WS-ROS2-MINI-ROV/src/banyu_bt/src/bt_runner.cpp:44:47: error: request for member ‘get’ in ‘(& node)->rclcpp::Node::declare_parameter<double>((* & name), (* & def), rcl_interfaces::msg::ParameterDescriptor_<std::allocator<void> >(rosidl_runtime_cpp::MessageInitialization::ALL), 0)’, which is of non-class type ‘double’
+[46.175s] /home/leonardy/WS-ROS2-MINI-ROV/src/banyu_bt/src/bt_runner.cpp: In instantiation of ‘T banyu_bt::{anonymous}::getParam(rclcpp::Node&, const std::string&, const T&) [with T = int; std::string = std::__cxx11::basic_string<char>]’:
+[46.175s] /home/leonardy/WS-ROS2-MINI-ROV/src/banyu_bt/src/bt_runner.cpp:80:32:   required from here
+[46.175s] /home/leonardy/WS-ROS2-MINI-ROV/src/banyu_bt/src/bt_runner.cpp:44:47: error: request for member ‘get’ in ‘(& node)->rclcpp::Node::declare_parameter<int>((* & name), (* & def), rcl_interfaces::msg::ParameterDescriptor_<std::allocator<void> >(rosidl_runtime_cpp::MessageInitialization::ALL), 0)’, which is of non-class type ‘long int’
+[46.176s] gmake[2]: *** [CMakeFiles/bt_runner.dir/build.make:76: CMakeFiles/bt_runner.dir/src/bt_runner.cpp.o] Error 1
+[46.176s] gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/bt_runner.dir/all] Error 2
+[46.177s] gmake: *** [Makefile:146: all] Error 2
+[46.181s] Invoked command in '/home/leonardy/WS-ROS2-MINI-ROV/build/banyu_bt' returned '2': AMENT_PREFIX_PATH=/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_vision:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_vision/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-ardupilot) /usr/bin/cmake --build /home/leonardy/WS-ROS2-MINI-ROV/build/banyu_bt -- -j16 -l16

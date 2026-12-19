@@ -1,0 +1,63 @@
+[0.011s] Invoking command in '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/build/controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(venv-ardupilot) /usr/bin/cmake /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/ROS2/src/controller -DCMAKE_INSTALL_PREFIX=/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller
+[0.121s] -- The C compiler identification is GNU 13.3.0
+[0.185s] -- The CXX compiler identification is GNU 13.3.0
+[0.214s] -- Detecting C compiler ABI info
+[0.317s] -- Detecting C compiler ABI info - done
+[0.324s] -- Check for working C compiler: /usr/lib/ccache/cc - skipped
+[0.325s] -- Detecting C compile features
+[0.325s] -- Detecting C compile features - done
+[0.339s] -- Detecting CXX compiler ABI info
+[0.443s] -- Detecting CXX compiler ABI info - done
+[0.451s] -- Check for working CXX compiler: /usr/lib/ccache/c++ - skipped
+[0.451s] -- Detecting CXX compile features
+[0.451s] -- Detecting CXX compile features - done
+[0.481s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.628s] -- Found Python3: /home/leonardy/venv-ardupilot/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.777s] -- Found rclcpp: 28.1.22 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.846s] -- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.868s] -- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.896s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.923s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.033s] -- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.040s] -- Found rmw_fastrtps_cpp: 8.4.4 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.173s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[1.195s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[1.220s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.327s] -- Found sensor_msgs: 5.3.8 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[1.401s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[1.534s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.534s] -- Configured cppcheck include dirs: 
+[1.534s] -- Configured cppcheck exclude dirs and/or files: 
+[1.535s] -- Added test 'lint_cmake' to check CMake code style
+[1.536s] -- Added test 'uncrustify' to check C / C++ code style
+[1.536s] -- Configured uncrustify additional arguments: 
+[1.537s] -- Added test 'xmllint' to check XML markup files
+[1.539s] -- Configuring done (1.5s)
+[1.550s] -- Generating done (0.0s)
+[1.555s] -- Build files have been written to: /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/build/controller
+[1.566s] Invoked command in '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/build/controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(venv-ardupilot) /usr/bin/cmake /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/ROS2/src/controller -DCMAKE_INSTALL_PREFIX=/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller
+[1.567s] Invoking command in '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/build/controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(venv-ardupilot) /usr/bin/cmake --build /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/build/controller -- -j16 -l16
+[1.628s] [ 50%] [32mBuilding CXX object CMakeFiles/controller.dir/src/controller.cpp.o[0m
+[8.630s] [100%] [32m[1mLinking CXX executable controller[0m
+[8.935s] [100%] Built target controller
+[8.948s] Invoked command in '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/build/controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(venv-ardupilot) /usr/bin/cmake --build /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/build/controller -- -j16 -l16
+[8.960s] Invoking command in '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/build/controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(venv-ardupilot) /usr/bin/cmake --install /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/build/controller
+[8.970s] -- Install configuration: ""
+[8.971s] -- Installing: /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller/lib/controller/controller
+[8.975s] -- Set non-toolchain portion of runtime path of "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller/lib/controller/controller" to ""
+[8.975s] -- Installing: /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller/share/ament_index/resource_index/package_run_dependencies/controller
+[8.975s] -- Installing: /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller/share/ament_index/resource_index/parent_prefix_path/controller
+[8.975s] -- Installing: /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller/share/controller/environment/ament_prefix_path.sh
+[8.975s] -- Installing: /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller/share/controller/environment/ament_prefix_path.dsv
+[8.975s] -- Installing: /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller/share/controller/environment/path.sh
+[8.975s] -- Installing: /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller/share/controller/environment/path.dsv
+[8.975s] -- Installing: /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller/share/controller/local_setup.bash
+[8.975s] -- Installing: /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller/share/controller/local_setup.sh
+[8.976s] -- Installing: /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller/share/controller/local_setup.zsh
+[8.976s] -- Installing: /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller/share/controller/local_setup.dsv
+[8.976s] -- Installing: /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller/share/controller/package.dsv
+[8.976s] -- Installing: /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller/share/ament_index/resource_index/packages/controller
+[8.976s] -- Installing: /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller/share/controller/cmake/controllerConfig.cmake
+[8.977s] -- Installing: /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller/share/controller/cmake/controllerConfig-version.cmake
+[8.977s] -- Installing: /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller/share/controller/package.xml
+[8.979s] Invoked command in '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/build/controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(venv-ardupilot) /usr/bin/cmake --install /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/build/controller

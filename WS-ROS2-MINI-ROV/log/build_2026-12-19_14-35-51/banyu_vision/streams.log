@@ -1,0 +1,22 @@
+[1.206s] Invoking command in '/home/leonardy/WS-ROS2-MINI-ROV/build/banyu_vision': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/leonardy/WS-ROS2-MINI-ROV/build/banyu_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_vision/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-ardupilot) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/leonardy/WS-ROS2-MINI-ROV/build/banyu_vision/build --no-deps symlink_data --force
+[1.515s] running develop
+[1.721s] running egg_info
+[1.740s] writing banyu_vision.egg-info/PKG-INFO
+[1.741s] writing dependency_links to banyu_vision.egg-info/dependency_links.txt
+[1.742s] writing entry points to banyu_vision.egg-info/entry_points.txt
+[1.742s] writing requirements to banyu_vision.egg-info/requires.txt
+[1.742s] writing top-level names to banyu_vision.egg-info/top_level.txt
+[1.780s] reading manifest file 'banyu_vision.egg-info/SOURCES.txt'
+[1.782s] writing manifest file 'banyu_vision.egg-info/SOURCES.txt'
+[1.801s] running build_ext
+[1.801s] Creating /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_vision/lib/python3.12/site-packages/banyu-vision.egg-link (link to .)
+[1.802s] Installing letter_detection script to /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_vision/lib/banyu_vision
+[1.802s] Installing pipe_detection script to /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_vision/lib/banyu_vision
+[1.802s] Installing qr_detection script to /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_vision/lib/banyu_vision
+[1.802s] Installing rov_detection script to /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_vision/lib/banyu_vision
+[1.802s] 
+[1.802s] Installed /home/leonardy/WS-ROS2-MINI-ROV/build/banyu_vision
+[1.802s] running symlink_data
+[1.803s] symbolically linking /home/leonardy/WS-ROS2-MINI-ROV/build/banyu_vision/resource/banyu_vision -> /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_vision/share/ament_index/resource_index/packages
+[1.803s] symbolically linking /home/leonardy/WS-ROS2-MINI-ROV/build/banyu_vision/package.xml -> /home/leonardy/WS-ROS2-MINI-ROV/install/banyu_vision/share/banyu_vision
+[1.835s] Invoked command in '/home/leonardy/WS-ROS2-MINI-ROV/build/banyu_vision' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/leonardy/WS-ROS2-MINI-ROV/build/banyu_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/leonardy/WS-ROS2-MINI-ROV/install/banyu_vision/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-ardupilot) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/leonardy/WS-ROS2-MINI-ROV/build/banyu_vision/build --no-deps symlink_data --force

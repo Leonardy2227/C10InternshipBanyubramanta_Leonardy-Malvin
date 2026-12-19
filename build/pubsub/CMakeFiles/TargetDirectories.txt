@@ -1,0 +1,11 @@
+/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/build/pubsub/CMakeFiles/uninstall.dir
+/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/build/pubsub/CMakeFiles/pubsub_uninstall.dir
+/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/build/pubsub/CMakeFiles/pub.dir
+/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/build/pubsub/CMakeFiles/sub.dir
+/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/build/pubsub/CMakeFiles/test.dir
+/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/build/pubsub/CMakeFiles/edit_cache.dir
+/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/build/pubsub/CMakeFiles/rebuild_cache.dir
+/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/build/pubsub/CMakeFiles/list_install_components.dir
+/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/build/pubsub/CMakeFiles/install.dir
+/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/build/pubsub/CMakeFiles/install/local.dir
+/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/build/pubsub/CMakeFiles/install/strip.dir

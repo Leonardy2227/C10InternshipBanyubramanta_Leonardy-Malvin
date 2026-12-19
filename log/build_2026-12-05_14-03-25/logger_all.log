@@ -1,0 +1,202 @@
+[0.106s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-select', 'controller']
+[0.106s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['controller'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7aea087a9070>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7aea088c5c10>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7aea088c5c10>>)
+[0.137s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.137s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.137s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.137s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.137s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.137s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.137s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin'
+[0.137s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.137s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.137s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.137s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.137s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.137s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.137s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.137s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.137s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2) by extensions ['ignore', 'ignore_ament_install']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2) by extension 'ignore'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2) by extension 'ignore_ament_install'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2) by extensions ['colcon_pkg']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2) by extension 'colcon_pkg'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2) by extensions ['colcon_meta']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2) by extension 'colcon_meta'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2) by extensions ['ros']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2) by extension 'ros'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2) by extensions ['cmake', 'python']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2) by extension 'cmake'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2) by extension 'python'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2) by extensions ['python_setup_py']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2) by extension 'python_setup_py'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src) by extensions ['ignore', 'ignore_ament_install']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src) by extension 'ignore'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src) by extension 'ignore_ament_install'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src) by extensions ['colcon_pkg']
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src) by extension 'colcon_pkg'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src) by extensions ['colcon_meta']
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src) by extension 'colcon_meta'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src) by extensions ['ros']
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src) by extension 'ros'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src) by extensions ['cmake', 'python']
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src) by extension 'cmake'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src) by extension 'python'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src) by extensions ['python_setup_py']
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src) by extension 'python_setup_py'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src/calculator) by extensions ['ignore', 'ignore_ament_install']
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src/calculator) by extension 'ignore'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src/calculator) by extension 'ignore_ament_install'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src/calculator) by extensions ['colcon_pkg']
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src/calculator) by extension 'colcon_pkg'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src/calculator) by extensions ['colcon_meta']
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src/calculator) by extension 'colcon_meta'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src/calculator) by extensions ['ros']
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src/calculator) by extension 'ros'
+[0.162s] DEBUG:colcon.colcon_core.package_identification:Package 'ROS2/src/calculator' with type 'ros.ament_cmake' and name 'calculator'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src/controller) by extensions ['ignore', 'ignore_ament_install']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src/controller) by extension 'ignore'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src/controller) by extension 'ignore_ament_install'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src/controller) by extensions ['colcon_pkg']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src/controller) by extension 'colcon_pkg'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src/controller) by extensions ['colcon_meta']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src/controller) by extension 'colcon_meta'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src/controller) by extensions ['ros']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src/controller) by extension 'ros'
+[0.163s] DEBUG:colcon.colcon_core.package_identification:Package 'ROS2/src/controller' with type 'ros.ament_cmake' and name 'controller'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src/fibonacci) by extensions ['ignore', 'ignore_ament_install']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src/fibonacci) by extension 'ignore'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src/fibonacci) by extension 'ignore_ament_install'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src/fibonacci) by extensions ['colcon_pkg']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src/fibonacci) by extension 'colcon_pkg'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src/fibonacci) by extensions ['colcon_meta']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src/fibonacci) by extension 'colcon_meta'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src/fibonacci) by extensions ['ros']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src/fibonacci) by extension 'ros'
+[0.163s] DEBUG:colcon.colcon_core.package_identification:Package 'ROS2/src/fibonacci' with type 'ros.ament_cmake' and name 'fibonacci'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src/interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src/interfaces) by extension 'ignore'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src/interfaces) by extension 'ignore_ament_install'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src/interfaces) by extensions ['colcon_pkg']
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src/interfaces) by extension 'colcon_pkg'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src/interfaces) by extensions ['colcon_meta']
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src/interfaces) by extension 'colcon_meta'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src/interfaces) by extensions ['ros']
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src/interfaces) by extension 'ros'
+[0.164s] DEBUG:colcon.colcon_core.package_identification:Package 'ROS2/src/interfaces' with type 'ros.ament_cmake' and name 'interfaces'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src/pubsub) by extensions ['ignore', 'ignore_ament_install']
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src/pubsub) by extension 'ignore'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src/pubsub) by extension 'ignore_ament_install'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src/pubsub) by extensions ['colcon_pkg']
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src/pubsub) by extension 'colcon_pkg'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src/pubsub) by extensions ['colcon_meta']
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src/pubsub) by extension 'colcon_meta'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src/pubsub) by extensions ['ros']
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(ROS2/src/pubsub) by extension 'ros'
+[0.165s] DEBUG:colcon.colcon_core.package_identification:Package 'ROS2/src/pubsub' with type 'ros.ament_cmake' and name 'pubsub'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.165s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.165s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.165s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.165s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.165s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.180s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'interfaces' in 'ROS2/src/interfaces'
+[0.181s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'pubsub' in 'ROS2/src/pubsub'
+[0.181s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'calculator' in 'ROS2/src/calculator'
+[0.181s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'fibonacci' in 'ROS2/src/fibonacci'
+[0.181s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.181s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.183s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/leonardy/perception_ws/install
+[0.183s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 5 installed packages in /home/leonardy/vrx_ws/install
+[0.185s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 403 installed packages in /opt/ros/jazzy
+[0.186s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.232s] Level 5:colcon.colcon_core.verb:set package 'controller' build argument 'cmake_args' from command line to 'None'
+[0.232s] Level 5:colcon.colcon_core.verb:set package 'controller' build argument 'cmake_target' from command line to 'None'
+[0.232s] Level 5:colcon.colcon_core.verb:set package 'controller' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.232s] Level 5:colcon.colcon_core.verb:set package 'controller' build argument 'cmake_clean_cache' from command line to 'False'
+[0.232s] Level 5:colcon.colcon_core.verb:set package 'controller' build argument 'cmake_clean_first' from command line to 'False'
+[0.232s] Level 5:colcon.colcon_core.verb:set package 'controller' build argument 'cmake_force_configure' from command line to 'False'
+[0.232s] Level 5:colcon.colcon_core.verb:set package 'controller' build argument 'ament_cmake_args' from command line to 'None'
+[0.232s] Level 5:colcon.colcon_core.verb:set package 'controller' build argument 'catkin_cmake_args' from command line to 'None'
+[0.232s] Level 5:colcon.colcon_core.verb:set package 'controller' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.232s] DEBUG:colcon.colcon_core.verb:Building package 'controller' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/build/controller', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller', 'merge_install': False, 'path': '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/ROS2/src/controller', 'symlink_install': False, 'test_result_base': None}
+[0.233s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.233s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.233s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/ROS2/src/controller' with build type 'ament_cmake'
+[0.234s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/ROS2/src/controller'
+[0.235s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.235s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.236s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.245s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/build/controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(venv-ardupilot) /usr/bin/cmake /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/ROS2/src/controller -DCMAKE_INSTALL_PREFIX=/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller
+[1.800s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/build/controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(venv-ardupilot) /usr/bin/cmake /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/ROS2/src/controller -DCMAKE_INSTALL_PREFIX=/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller
+[1.802s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/build/controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(venv-ardupilot) /usr/bin/cmake --build /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/build/controller -- -j16 -l16
+[9.182s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/build/controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(venv-ardupilot) /usr/bin/cmake --build /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/build/controller -- -j16 -l16
+[9.194s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/build/controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(venv-ardupilot) /usr/bin/cmake --install /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/build/controller
+[9.212s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(controller)
+[9.213s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/build/controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/leonardy/perception_ws/install/barunastra_perception:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(venv-ardupilot) /usr/bin/cmake --install /home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/build/controller
+[9.214s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller' for CMake module files
+[9.214s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller' for CMake config files
+[9.215s] Level 1:colcon.colcon_core.shell:create_environment_hook('controller', 'cmake_prefix_path')
+[9.215s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller/share/controller/hook/cmake_prefix_path.ps1'
+[9.215s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller/share/controller/hook/cmake_prefix_path.dsv'
+[9.215s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller/share/controller/hook/cmake_prefix_path.sh'
+[9.216s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller/lib'
+[9.216s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller/bin'
+[9.216s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller/lib/pkgconfig/controller.pc'
+[9.216s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller/lib/python3.12/site-packages'
+[9.217s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller/bin'
+[9.217s] INFO:colcon.colcon_core.shell:Creating package script '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller/share/controller/package.ps1'
+[9.217s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller/share/controller/package.dsv'
+[9.218s] INFO:colcon.colcon_core.shell:Creating package script '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller/share/controller/package.sh'
+[9.219s] INFO:colcon.colcon_core.shell:Creating package script '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller/share/controller/package.bash'
+[9.220s] INFO:colcon.colcon_core.shell:Creating package script '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller/share/controller/package.zsh'
+[9.221s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller/share/colcon-core/packages/controller)
+[9.222s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(controller)
+[9.222s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller' for CMake module files
+[9.223s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller' for CMake config files
+[9.223s] Level 1:colcon.colcon_core.shell:create_environment_hook('controller', 'cmake_prefix_path')
+[9.223s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller/share/controller/hook/cmake_prefix_path.ps1'
+[9.224s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller/share/controller/hook/cmake_prefix_path.dsv'
+[9.225s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller/share/controller/hook/cmake_prefix_path.sh'
+[9.226s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller/lib'
+[9.227s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller/bin'
+[9.227s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller/lib/pkgconfig/controller.pc'
+[9.227s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller/lib/python3.12/site-packages'
+[9.227s] Level 1:colcon.colcon_core.environment:checking '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller/bin'
+[9.228s] INFO:colcon.colcon_core.shell:Creating package script '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller/share/controller/package.ps1'
+[9.229s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller/share/controller/package.dsv'
+[9.229s] INFO:colcon.colcon_core.shell:Creating package script '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller/share/controller/package.sh'
+[9.230s] INFO:colcon.colcon_core.shell:Creating package script '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller/share/controller/package.bash'
+[9.230s] INFO:colcon.colcon_core.shell:Creating package script '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller/share/controller/package.zsh'
+[9.231s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/controller/share/colcon-core/packages/controller)
+[9.231s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[9.232s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[9.232s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[9.232s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[9.242s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[9.242s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[9.242s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[9.261s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[9.262s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/local_setup.ps1'
+[9.263s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/_local_setup_util_ps1.py'
+[9.263s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/setup.ps1'
+[9.265s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/local_setup.sh'
+[9.265s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/_local_setup_util_sh.py'
+[9.265s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/setup.sh'
+[9.266s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/local_setup.bash'
+[9.267s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/setup.bash'
+[9.268s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/local_setup.zsh'
+[9.268s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/install/setup.zsh'
