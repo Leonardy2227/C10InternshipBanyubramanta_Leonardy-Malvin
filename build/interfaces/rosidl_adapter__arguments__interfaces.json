@@ -1,7 +1,0 @@
-{
-  "package_name": "interfaces",
-  "non_idl_tuples": [
-    "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/ROS2/src/interfaces:srv/Add.srv",
-    "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/ROS2/src/interfaces:action/Fibonacci.action"
-  ]
-}

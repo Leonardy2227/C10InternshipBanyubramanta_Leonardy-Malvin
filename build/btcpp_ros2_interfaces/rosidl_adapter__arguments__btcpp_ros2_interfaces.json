@@ -1,9 +1,0 @@
-{
-  "package_name": "btcpp_ros2_interfaces",
-  "non_idl_tuples": [
-    "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/BehaviourTree/src/BehaviorTree.ROS2/btcpp_ros2_interfaces:msg/NodeStatus.msg",
-    "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/BehaviourTree/src/BehaviorTree.ROS2/btcpp_ros2_interfaces:srv/GetTrees.srv",
-    "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/BehaviourTree/src/BehaviorTree.ROS2/btcpp_ros2_interfaces:action/ExecuteTree.action",
-    "/home/leonardy/C10InternshipBanyubramanta_Leonardy-Malvin/BehaviourTree/src/BehaviorTree.ROS2/btcpp_ros2_interfaces:action/Sleep.action"
-  ]
-}
