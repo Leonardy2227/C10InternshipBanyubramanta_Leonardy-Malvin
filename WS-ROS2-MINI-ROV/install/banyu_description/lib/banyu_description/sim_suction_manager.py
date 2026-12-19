@@ -1,1 +1,0 @@
-/home/leonardy/WS-ROS2-MINI-ROV/src/banyu_description/scripts/sim_suction_manager.py

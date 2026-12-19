@@ -1,9 +1,0 @@
-/home/leonardy/WS-ROS2-MINI-ROV/build/banyu_description/CMakeFiles/uninstall.dir
-/home/leonardy/WS-ROS2-MINI-ROV/build/banyu_description/CMakeFiles/banyu_description_uninstall.dir
-/home/leonardy/WS-ROS2-MINI-ROV/build/banyu_description/CMakeFiles/test.dir
-/home/leonardy/WS-ROS2-MINI-ROV/build/banyu_description/CMakeFiles/edit_cache.dir
-/home/leonardy/WS-ROS2-MINI-ROV/build/banyu_description/CMakeFiles/rebuild_cache.dir
-/home/leonardy/WS-ROS2-MINI-ROV/build/banyu_description/CMakeFiles/list_install_components.dir
-/home/leonardy/WS-ROS2-MINI-ROV/build/banyu_description/CMakeFiles/install.dir
-/home/leonardy/WS-ROS2-MINI-ROV/build/banyu_description/CMakeFiles/install/local.dir
-/home/leonardy/WS-ROS2-MINI-ROV/build/banyu_description/CMakeFiles/install/strip.dir

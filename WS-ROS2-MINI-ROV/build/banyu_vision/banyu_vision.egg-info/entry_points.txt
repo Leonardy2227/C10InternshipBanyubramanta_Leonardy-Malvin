@@ -1,5 +1,0 @@
-[console_scripts]
-letter_detection = banyu_vision.letter_detection:main
-pipe_detection = banyu_vision.pipe_detection:main
-qr_detection = banyu_vision.qr_detection:main
-rov_detection = banyu_vision.rov_detection:main
